@@ -2,61 +2,6 @@
   "sg-news-automation": {
     "suggested": [
       {
-        "title": "HIGHLIGHTS | Proteas vs Australia | 3rd Test | Day 1",
-        "url": "https://www.youtube.com/watch?v=6H6fZywmNPQ",
-        "views": 2049620,
-        "upload_date": null,
-        "rank": 6,
-        "source": "youtube",
-        "score": 2049.62,
-        "fetched_at": "2026-11-04T02:11:22Z",
-        "score_type": "views_or_search_rank_heuristic"
-      },
-      {
-        "title": "South Africa vs India 5th ODI Match 2018 | Full Match highlights",
-        "url": "https://www.youtube.com/watch?v=mIiZTW0Ue5c",
-        "views": 1568277,
-        "upload_date": null,
-        "rank": 8,
-        "source": "youtube",
-        "score": 1568.277,
-        "fetched_at": "2026-11-04T02:11:22Z",
-        "score_type": "views_or_search_rank_heuristic"
-      },
-      {
-        "title": "India vs New Zealand ODI Match Full Highlights 2026",
-        "url": "https://www.youtube.com/watch?v=sYihKVV7zWQ",
-        "views": 733859,
-        "upload_date": null,
-        "rank": 0,
-        "source": "youtube",
-        "score": 733.859,
-        "fetched_at": "2026-11-04T02:11:22Z",
-        "score_type": "views_or_search_rank_heuristic"
-      },
-      {
-        "title": "Biratnagar Kings vs Janakpur Bolts | Match 12 Highlights | NPL Season 3",
-        "url": "https://www.youtube.com/watch?v=kXeTIg44sYI",
-        "views": 456424,
-        "upload_date": null,
-        "rank": 4,
-        "source": "youtube",
-        "score": 456.424,
-        "fetched_at": "2026-11-04T02:11:22Z",
-        "score_type": "views_or_search_rank_heuristic"
-      },
-      {
-        "title": "इन 3 'निकम्मों' को नहीं हटाओगे तो ऐसे ही 'नाक फिर कटाओगे'! 'फिसड्डियों' को हटाओ, Team India को बचाओ!",
-        "url": "https://www.youtube.com/watch?v=ahlAKqj8JOM",
-        "views": 287733,
-        "upload_date": null,
-        "rank": 7,
-        "source": "youtube",
-        "score": 287.733,
-        "fetched_at": "2026-11-04T02:11:22Z",
-        "score_type": "views_or_search_rank_heuristic"
-      },
-      {
         "title": "Full Match Highlights | Afghanistan vs Zimbabwe | Match 3 | T20I Series 2026 | ACB | M9T1T",
         "url": "https://www.youtube.com/watch?v=S6A5uHIvVpY",
         "views": 271221,
@@ -2200,128 +2145,128 @@
         "score": 197.005,
         "score_type": "views_or_search_rank_heuristic",
         "fetched_at": "2026-12-02T14:28:01Z"
+      },
+      {
+        "title": "Australia v England 2026-27 | Fifth T20I",
+        "url": "https://www.youtube.com/watch?v=MnzjY7oXXKI",
+        "views": 3128255,
+        "upload_date": null,
+        "rank": 0,
+        "source": "youtube",
+        "score": 3128.255,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-03T05:06:32Z"
+      },
+      {
+        "title": "🔴AAJ KA AGENDA: After Gambhir's explosive statements, will the ODI dressing room fall apart?",
+        "url": "https://www.youtube.com/watch?v=yuEeR-cby20",
+        "views": 410892,
+        "upload_date": null,
+        "rank": 3,
+        "source": "youtube",
+        "score": 410.892,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-03T05:06:32Z"
+      },
+      {
+        "title": "India Vs Afghanistan, 2nd T20 Highlight : 5 World Record | Abhishek Sharma | Sanju Samson | Win |",
+        "url": "https://www.youtube.com/watch?v=77AeN9ncnxA",
+        "views": 303476,
+        "upload_date": null,
+        "rank": 0,
+        "source": "youtube",
+        "score": 303.476,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-03T05:06:32Z"
+      },
+      {
+        "title": "Gautam Gambhir को हटाएगी BCCI, Team India New Coach की लिस्ट | Gavaskar | Dhoni | Nehra | Laxman",
+        "url": "https://www.youtube.com/watch?v=gE-nUiRhnys",
+        "views": 174928,
+        "upload_date": null,
+        "rank": 6,
+        "source": "youtube",
+        "score": 174.928,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-03T05:06:32Z"
+      },
+      {
+        "title": "IPL NEWS : Bumrah RETURN Update - RCB undervalued? 😳 | Pat Cummins Return Update | IPL 2026",
+        "url": "https://www.youtube.com/watch?v=YV67Xjej-O0",
+        "views": 172612,
+        "upload_date": null,
+        "rank": 7,
+        "source": "youtube",
+        "score": 172.612,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-03T05:06:32Z"
       }
     ],
     "uploaded": [],
     "latest": [
       {
-        "title": "Australia v England 2026-27 | Fourth T20I",
-        "url": "https://www.youtube.com/watch?v=vGJPYPS4UrQ",
-        "views": 5101870,
-        "upload_date": null,
-        "rank": 1,
-        "source": "youtube",
-        "score": 5101.87,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-02T14:28:01Z"
-      },
-      {
-        "title": "CSK IPL Auction 2026 💛 | Chennai Super Kings Players Picks | Kartik Sharma & Prasant Veer ₹14.20 Cr!",
-        "url": "https://www.youtube.com/watch?v=05CagofM3Yo",
-        "views": 2169957,
-        "upload_date": null,
-        "rank": 9,
-        "source": "youtube",
-        "score": 2169.957,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-02T14:28:01Z"
-      },
-      {
-        "title": "Highlights | South Africa vs Bangladesh | 1st ODI | Bangladesh tour of South Africa 2026",
-        "url": "https://www.youtube.com/watch?v=0440Hq7ZfZs",
-        "views": 357350,
+        "title": "Australia v England 2026-27 | Fifth T20I",
+        "url": "https://www.youtube.com/watch?v=MnzjY7oXXKI",
+        "views": 3128255,
         "upload_date": null,
         "rank": 0,
         "source": "youtube",
-        "score": 357.35,
+        "score": 3128.255,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-02T14:28:01Z"
+        "fetched_at": "2026-12-03T05:06:32Z"
       },
       {
-        "title": "🔴AAJ KA AGENDA: Is 303 Possible for Team India's Lions, or Should They Prepare for a Draw? Where ...",
-        "url": "https://www.youtube.com/watch?v=lk58n8zHCrA",
-        "views": 271731,
-        "upload_date": null,
-        "rank": 8,
-        "source": "youtube",
-        "score": 271.731,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-02T14:28:01Z"
-      },
-      {
-        "title": "🔴BREAKING: Sunil Gavaskar Says Will Respond To Gautam Gambhir After BGT | Sports Tak",
-        "url": "https://www.youtube.com/watch?v=MrQDwbOAKHg",
-        "views": 197005,
+        "title": "🔴AAJ KA AGENDA: After Gambhir's explosive statements, will the ODI dressing room fall apart?",
+        "url": "https://www.youtube.com/watch?v=yuEeR-cby20",
+        "views": 410892,
         "upload_date": null,
         "rank": 3,
         "source": "youtube",
-        "score": 197.005,
+        "score": 410.892,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-02T14:28:01Z"
+        "fetched_at": "2026-12-03T05:06:32Z"
+      },
+      {
+        "title": "India Vs Afghanistan, 2nd T20 Highlight : 5 World Record | Abhishek Sharma | Sanju Samson | Win |",
+        "url": "https://www.youtube.com/watch?v=77AeN9ncnxA",
+        "views": 303476,
+        "upload_date": null,
+        "rank": 0,
+        "source": "youtube",
+        "score": 303.476,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-03T05:06:32Z"
+      },
+      {
+        "title": "Gautam Gambhir को हटाएगी BCCI, Team India New Coach की लिस्ट | Gavaskar | Dhoni | Nehra | Laxman",
+        "url": "https://www.youtube.com/watch?v=gE-nUiRhnys",
+        "views": 174928,
+        "upload_date": null,
+        "rank": 6,
+        "source": "youtube",
+        "score": 174.928,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-03T05:06:32Z"
+      },
+      {
+        "title": "IPL NEWS : Bumrah RETURN Update - RCB undervalued? 😳 | Pat Cummins Return Update | IPL 2026",
+        "url": "https://www.youtube.com/watch?v=YV67Xjej-O0",
+        "views": 172612,
+        "upload_date": null,
+        "rank": 7,
+        "source": "youtube",
+        "score": 172.612,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-03T05:06:32Z"
       }
     ],
-    "updated_at": "2026-12-02T14:28:01Z",
+    "updated_at": "2026-12-03T05:06:32Z",
     "source_counts": {
       "youtube": 40
     }
   },
   "tech-review-bot": {
     "suggested": [
-      {
-        "title": "I Bought 10 Products With The FUNNIEST Amazon Reviews!",
-        "url": "https://www.youtube.com/watch?v=f7g6a0xseGM",
-        "views": 3091870,
-        "upload_date": null,
-        "rank": 5,
-        "source": "youtube",
-        "score": 3091.87,
-        "fetched_at": "2026-11-03T04:00:21Z",
-        "score_type": "views_or_search_rank_heuristic"
-      },
-      {
-        "title": "Samsung Galaxy S26 Ultra Unboxing & First Impressions!",
-        "url": "https://www.youtube.com/watch?v=LQXgi_DFcN8",
-        "views": 840108,
-        "upload_date": null,
-        "rank": 6,
-        "source": "youtube",
-        "score": 840.108,
-        "fetched_at": "2026-11-03T04:00:21Z",
-        "score_type": "views_or_search_rank_heuristic"
-      },
-      {
-        "title": "Top 8+ Crazy Tech Gadgets You Must Buy! ⚡ From ₹499 | August 2026",
-        "url": "https://www.youtube.com/watch?v=59RZ6b8gSCE",
-        "views": 575362,
-        "upload_date": null,
-        "rank": 4,
-        "source": "youtube",
-        "score": 575.362,
-        "fetched_at": "2026-11-03T04:00:21Z",
-        "score_type": "views_or_search_rank_heuristic"
-      },
-      {
-        "title": "Unboxing the Galaxy S25 Ultra | ASMR + Oops Moments",
-        "url": "https://www.youtube.com/watch?v=4W4449VHvXw",
-        "views": 471367,
-        "upload_date": null,
-        "rank": 5,
-        "source": "youtube",
-        "score": 471.367,
-        "fetched_at": "2026-11-03T04:00:21Z",
-        "score_type": "views_or_search_rank_heuristic"
-      },
-      {
-        "title": "So This is Peak Smartphone",
-        "url": "https://www.youtube.com/watch?v=c347oYQO57A",
-        "views": 6064049,
-        "upload_date": null,
-        "rank": 4,
-        "source": "youtube",
-        "score": 6064.049,
-        "fetched_at": "2026-11-04T02:11:34Z",
-        "score_type": "views_or_search_rank_heuristic"
-      },
       {
         "title": "I Bought the WORST 100 Amazon Products",
         "url": "https://www.youtube.com/watch?v=QdAeqjzlFNI",
@@ -4466,128 +4411,128 @@
         "score": 1.213,
         "score_type": "views_or_search_rank_heuristic",
         "fetched_at": "2026-12-02T14:28:11Z"
+      },
+      {
+        "title": "✨️ iPhone 15 ✨️ 📱| Aesthetic Unboxing & Customization  🎀📦🌸 (ASMR)",
+        "url": "https://www.youtube.com/watch?v=vOPACW8L2Xw",
+        "views": 2936030,
+        "upload_date": null,
+        "rank": 4,
+        "source": "youtube",
+        "score": 2936.03,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-03T05:06:45Z"
+      },
+      {
+        "title": "Unboxing The Nothing Phone (3a) Lite...",
+        "url": "https://www.youtube.com/watch?v=_ff2YOncpCo",
+        "views": 1255569,
+        "upload_date": null,
+        "rank": 6,
+        "source": "youtube",
+        "score": 1255.569,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-03T05:06:45Z"
+      },
+      {
+        "title": "Meta's New AI Gadget: Can It Make Smartphones Less Essential? | The Palki Sharma Show | IGR",
+        "url": "https://www.youtube.com/watch?v=P0yVDZP54XM",
+        "views": 193620,
+        "upload_date": null,
+        "rank": 2,
+        "source": "youtube",
+        "score": 193.62,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-03T05:06:45Z"
+      },
+      {
+        "title": "Another Indian trash smartphone?",
+        "url": "https://www.youtube.com/watch?v=rknT9TsPxG4",
+        "views": 87705,
+        "upload_date": null,
+        "rank": 3,
+        "source": "youtube",
+        "score": 87.705,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-03T05:06:45Z"
+      },
+      {
+        "title": "December 2026 Android Drop – HUGE New Features for ALL Android Phones!",
+        "url": "https://www.youtube.com/watch?v=PlQ_Dnr_gMo",
+        "views": 0,
+        "upload_date": null,
+        "rank": 2,
+        "source": "youtube",
+        "score": 0.08,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-03T05:06:45Z"
       }
     ],
     "uploaded": [],
     "latest": [
       {
-        "title": "Silver iPhone 17 Pro | Satisfying ASMR Unboxing",
-        "url": "https://www.youtube.com/watch?v=FGwvWbaLVw4",
-        "views": 1578555,
+        "title": "✨️ iPhone 15 ✨️ 📱| Aesthetic Unboxing & Customization  🎀📦🌸 (ASMR)",
+        "url": "https://www.youtube.com/watch?v=vOPACW8L2Xw",
+        "views": 2936030,
+        "upload_date": null,
+        "rank": 4,
+        "source": "youtube",
+        "score": 2936.03,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-03T05:06:45Z"
+      },
+      {
+        "title": "Unboxing The Nothing Phone (3a) Lite...",
+        "url": "https://www.youtube.com/watch?v=_ff2YOncpCo",
+        "views": 1255569,
         "upload_date": null,
         "rank": 6,
         "source": "youtube",
-        "score": 1578.555,
+        "score": 1255.569,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-02T14:28:11Z"
+        "fetched_at": "2026-12-03T05:06:45Z"
       },
       {
-        "title": "💰 Flipkart Buy Buy 2026 - Samsung S25, Pixel 11, Moto & Nothing Phone Deals! 📱",
-        "url": "https://www.youtube.com/watch?v=BveKGK3CzkQ",
-        "views": 36875,
+        "title": "Meta's New AI Gadget: Can It Make Smartphones Less Essential? | The Palki Sharma Show | IGR",
+        "url": "https://www.youtube.com/watch?v=P0yVDZP54XM",
+        "views": 193620,
         "upload_date": null,
-        "rank": 7,
+        "rank": 2,
         "source": "youtube",
-        "score": 36.875,
+        "score": 193.62,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-02T14:28:11Z"
+        "fetched_at": "2026-12-03T05:06:45Z"
       },
       {
-        "title": "POCO X8 Pro 🟡 unboxing & camera test",
-        "url": "https://www.youtube.com/watch?v=iPKgsSrHclU",
-        "views": 20898,
+        "title": "Another Indian trash smartphone?",
+        "url": "https://www.youtube.com/watch?v=rknT9TsPxG4",
+        "views": 87705,
         "upload_date": null,
         "rank": 3,
         "source": "youtube",
-        "score": 20.898,
+        "score": 87.705,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-02T14:28:11Z"
+        "fetched_at": "2026-12-03T05:06:45Z"
       },
       {
-        "title": "Top 5 Best Phone Under 20000 in 2026 | Best Mobile under 20K in Flipkart & Amazon",
-        "url": "https://www.youtube.com/watch?v=-UVYE2_NJ3I",
-        "views": 2435,
+        "title": "December 2026 Android Drop – HUGE New Features for ALL Android Phones!",
+        "url": "https://www.youtube.com/watch?v=PlQ_Dnr_gMo",
+        "views": 0,
         "upload_date": null,
-        "rank": 6,
+        "rank": 2,
         "source": "youtube",
-        "score": 2.435,
+        "score": 0.08,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-02T14:28:11Z"
-      },
-      {
-        "title": "OPPO Find X10 Pro Max Unboxing: With Hasselblad Teleconverter Kit!",
-        "url": "https://www.youtube.com/watch?v=PWx3ZxeDiuQ",
-        "views": 1213,
-        "upload_date": null,
-        "rank": 5,
-        "source": "youtube",
-        "score": 1.213,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-02T14:28:11Z"
+        "fetched_at": "2026-12-03T05:06:45Z"
       }
     ],
-    "updated_at": "2026-12-02T14:28:11Z",
+    "updated_at": "2026-12-03T05:06:45Z",
     "source_counts": {
       "youtube": 40
     }
   },
   "bg-auto-job-bot": {
     "suggested": [
-      {
-        "title": "Complete Strategy for UPSC 2026/2027 |  Dr. Tanu Jain Ma'am | Tathastu ICS | UPSC EXAM",
-        "url": "https://www.youtube.com/watch?v=B7Y6Sfyvb_o",
-        "views": 775159,
-        "upload_date": null,
-        "rank": 7,
-        "source": "youtube",
-        "score": 775.159,
-        "fetched_at": "2026-11-04T02:11:46Z",
-        "score_type": "views_or_search_rank_heuristic"
-      },
-      {
-        "title": "Best Study Plan to Crack UPSC 2026 in First Attempt | Step-by-Step Guide By Dr Tanu Jain Ma'am",
-        "url": "https://www.youtube.com/watch?v=7A3SeN4-6LM",
-        "views": 440676,
-        "upload_date": null,
-        "rank": 8,
-        "source": "youtube",
-        "score": 440.676,
-        "fetched_at": "2026-11-04T02:11:46Z",
-        "score_type": "views_or_search_rank_heuristic"
-      },
-      {
-        "title": "HOW TO CRACK BANK EXAMS IN 6 MONTHS | BANK JOBS | IBPS | SBI | RRB | PO & CLERK",
-        "url": "https://www.youtube.com/watch?v=0YMvK6S0J5I",
-        "views": 191870,
-        "upload_date": null,
-        "rank": 5,
-        "source": "youtube",
-        "score": 191.87,
-        "fetched_at": "2026-11-04T02:11:46Z",
-        "score_type": "views_or_search_rank_heuristic"
-      },
-      {
-        "title": "Current Affairs Today | 3 November 2026 | Daily Current Affairs | Current Affairs by Krati Ma'am",
-        "url": "https://www.youtube.com/watch?v=v-Ji037orI4",
-        "views": 56739,
-        "upload_date": null,
-        "rank": 5,
-        "source": "youtube",
-        "score": 56.739,
-        "fetched_at": "2026-11-04T02:11:46Z",
-        "score_type": "views_or_search_rank_heuristic"
-      },
-      {
-        "title": "Railway Exam 2026-27 | RRB New Vacancy 2026 | RRB Group D, NTPC, Station Master Preparation Strategy",
-        "url": "https://www.youtube.com/watch?v=nQIzgwa_KXE",
-        "views": 55186,
-        "upload_date": null,
-        "rank": 0,
-        "source": "youtube",
-        "score": 55.186,
-        "fetched_at": "2026-11-04T02:11:46Z",
-        "score_type": "views_or_search_rank_heuristic"
-      },
       {
         "title": "Bank Exam 2026 | Banking Jobs After Graduation | Salary 150000+ 😱 | Complete Details",
         "url": "https://www.youtube.com/watch?v=ivsg7Cs3atw",
@@ -6732,67 +6677,122 @@
         "score": 39.698,
         "score_type": "views_or_search_rank_heuristic",
         "fetched_at": "2026-12-02T14:28:21Z"
+      },
+      {
+        "title": "RRB NTPC New Vacancy 2027 : 10000+ Vacancies 🔥 RRB NTPC Latest Update | Gagan Pratap Sir",
+        "url": "https://www.youtube.com/watch?v=Sczv_iqGMW0",
+        "views": 237622,
+        "upload_date": null,
+        "rank": 5,
+        "source": "youtube",
+        "score": 237.622,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-03T05:06:56Z"
+      },
+      {
+        "title": "Railway NTPC New Notice Big Update | NTPC 2026 New Vacancy Out | RRB NTPC 2026 Out | Vinay Sir",
+        "url": "https://www.youtube.com/watch?v=lTFaytI7RHA",
+        "views": 128109,
+        "upload_date": null,
+        "rank": 9,
+        "source": "youtube",
+        "score": 128.109,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-03T05:06:56Z"
+      },
+      {
+        "title": "SSC CHSL GK GS Marathon Class 2026 | SSC CHSL GK GS One Shot + Expected Questions | By Ashutosh Sir",
+        "url": "https://www.youtube.com/watch?v=vHUOer_layE",
+        "views": 54602,
+        "upload_date": null,
+        "rank": 0,
+        "source": "youtube",
+        "score": 54.602,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-03T05:06:56Z"
+      },
+      {
+        "title": "RRB New Vacancy 2026-27 l RRB Group D New Vacancy 2026 l NTPC Group D ALP Station Master Strategy",
+        "url": "https://www.youtube.com/watch?v=W-jUit0Fxv0",
+        "views": 44794,
+        "upload_date": null,
+        "rank": 7,
+        "source": "youtube",
+        "score": 44.794,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-03T05:06:56Z"
+      },
+      {
+        "title": "Railway New Vacancy 2026 | Railway 10th/12th Pass Job | Eligibility, Salary & Exam Date? | Pawan Sir",
+        "url": "https://www.youtube.com/watch?v=4HoA1DN8hHA",
+        "views": 43981,
+        "upload_date": null,
+        "rank": 4,
+        "source": "youtube",
+        "score": 43.981,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-03T05:06:56Z"
       }
     ],
     "uploaded": [],
     "latest": [
       {
-        "title": "RRB Group D Vacancy 2026 | 30,000+ Posts, Form Fill Up | Group D New Vacancy Update! Ankit Bhati Sir",
-        "url": "https://www.youtube.com/watch?v=KxRw25SmVvo",
-        "views": 226570,
+        "title": "RRB NTPC New Vacancy 2027 : 10000+ Vacancies 🔥 RRB NTPC Latest Update | Gagan Pratap Sir",
+        "url": "https://www.youtube.com/watch?v=Sczv_iqGMW0",
+        "views": 237622,
+        "upload_date": null,
+        "rank": 5,
+        "source": "youtube",
+        "score": 237.622,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-03T05:06:56Z"
+      },
+      {
+        "title": "Railway NTPC New Notice Big Update | NTPC 2026 New Vacancy Out | RRB NTPC 2026 Out | Vinay Sir",
+        "url": "https://www.youtube.com/watch?v=lTFaytI7RHA",
+        "views": 128109,
+        "upload_date": null,
+        "rank": 9,
+        "source": "youtube",
+        "score": 128.109,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-03T05:06:56Z"
+      },
+      {
+        "title": "SSC CHSL GK GS Marathon Class 2026 | SSC CHSL GK GS One Shot + Expected Questions | By Ashutosh Sir",
+        "url": "https://www.youtube.com/watch?v=vHUOer_layE",
+        "views": 54602,
         "upload_date": null,
         "rank": 0,
         "source": "youtube",
-        "score": 226.57,
+        "score": 54.602,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-02T14:28:21Z"
+        "fetched_at": "2026-12-03T05:06:56Z"
       },
       {
-        "title": "SSC CHSL 2026 | SSC CHSL GK GS One Shot + Expected Questions | SSC CHSL GK GS By Ashutosh Sir",
-        "url": "https://www.youtube.com/watch?v=OL9oVDjDAk8",
-        "views": 65322,
+        "title": "RRB New Vacancy 2026-27 l RRB Group D New Vacancy 2026 l NTPC Group D ALP Station Master Strategy",
+        "url": "https://www.youtube.com/watch?v=W-jUit0Fxv0",
+        "views": 44794,
+        "upload_date": null,
+        "rank": 7,
+        "source": "youtube",
+        "score": 44.794,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-03T05:06:56Z"
+      },
+      {
+        "title": "Railway New Vacancy 2026 | Railway 10th/12th Pass Job | Eligibility, Salary & Exam Date? | Pawan Sir",
+        "url": "https://www.youtube.com/watch?v=4HoA1DN8hHA",
+        "views": 43981,
         "upload_date": null,
         "rank": 4,
         "source": "youtube",
-        "score": 65.322,
+        "score": 43.981,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-02T14:28:21Z"
-      },
-      {
-        "title": "RRB New Vacancy 2026-27 | RRB Group D New Vacancy 2027 | Railway ALP, NTPC, Group D Notification Out",
-        "url": "https://www.youtube.com/watch?v=W-jUit0Fxv0",
-        "views": 42913,
-        "upload_date": null,
-        "rank": 7,
-        "source": "youtube",
-        "score": 42.913,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-02T14:28:21Z"
-      },
-      {
-        "title": "UPPCS Pre 2026 | 6 दिसंबर को होगी परीक्षा या टलेगी? UPPSC Protest & Court Order Complete Details",
-        "url": "https://www.youtube.com/watch?v=_Ii7cxkeCds",
-        "views": 39807,
-        "upload_date": null,
-        "rank": 7,
-        "source": "youtube",
-        "score": 39.807,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-02T14:28:21Z"
-      },
-      {
-        "title": "SSC CHSL Current Affairs 2026 | Last 12 Months Current Affairs Top 250 MCQs | By Ashutosh Sir",
-        "url": "https://www.youtube.com/watch?v=IKgy8lnZ6uw",
-        "views": 39698,
-        "upload_date": null,
-        "rank": 0,
-        "source": "youtube",
-        "score": 39.698,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-02T14:28:21Z"
+        "fetched_at": "2026-12-03T05:06:56Z"
       }
     ],
-    "updated_at": "2026-12-02T14:28:21Z",
+    "updated_at": "2026-12-03T05:06:56Z",
     "source_counts": {
       "youtube": 50
     }
@@ -8915,81 +8915,14 @@
       }
     ],
     "uploaded": [],
-    "latest": [
-      {
-        "title": "History of Rajasthan | The Story of Rajasthan That Changed the History of India",
-        "url": "https://www.youtube.com/watch?v=8NESXqic4Aw",
-        "views": 413123,
-        "upload_date": null,
-        "rank": 9,
-        "source": "youtube",
-        "score": 413.123,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-02T14:28:29Z"
-      }
-    ],
-    "updated_at": "2026-12-02T14:28:29Z",
+    "latest": [],
+    "updated_at": "2026-12-03T05:07:05Z",
     "source_counts": {
       "youtube": 30
     }
   },
   "reels-bot": {
     "suggested": [
-      {
-        "title": "I Tested Every Tik Tok Shop Cooking Gadget",
-        "url": "https://www.youtube.com/watch?v=cKk421VTXDU",
-        "views": 3967422,
-        "upload_date": null,
-        "rank": 8,
-        "source": "youtube",
-        "score": 3967.422,
-        "fetched_at": "2026-10-05T05:30:09Z",
-        "score_type": "views_or_search_rank_heuristic"
-      },
-      {
-        "title": "How to Promote Amazon Affiliate Links on YouTube Shorts (NEW METHOD)",
-        "url": "https://www.youtube.com/watch?v=sRc_G6uoDbE",
-        "views": 4023,
-        "upload_date": null,
-        "rank": 9,
-        "source": "youtube",
-        "score": 4.023,
-        "fetched_at": "2026-10-05T05:30:09Z",
-        "score_type": "views_or_search_rank_heuristic"
-      },
-      {
-        "title": "The Ultimate Amazon Gym Hack! 🏃‍♂️ 5-Pack Men's Athletic Shorts Review #amazonfinds #gymshorts",
-        "url": "https://www.youtube.com/watch?v=bkOt8avJXu4",
-        "views": 0,
-        "upload_date": null,
-        "rank": 4,
-        "source": "youtube",
-        "score": 0.06,
-        "fetched_at": "2026-10-05T14:31:40Z",
-        "score_type": "views_or_search_rank_heuristic"
-      },
-      {
-        "title": "Trying TikTok's WORST Kitchen Gadgets",
-        "url": "https://www.youtube.com/watch?v=S6nR8H8fgFU",
-        "views": 1164330,
-        "upload_date": null,
-        "rank": 6,
-        "source": "youtube",
-        "score": 1164.33,
-        "fetched_at": "2026-10-06T06:13:47Z",
-        "score_type": "views_or_search_rank_heuristic"
-      },
-      {
-        "title": "🤯🚨50+ *BIG PRIME DAY* AMAZON DEALS: best selling find + must have gadgets #primeday2026 #amazonfinds",
-        "url": "https://www.youtube.com/watch?v=Udwj2-XM2k4",
-        "views": 168241,
-        "upload_date": null,
-        "rank": 0,
-        "source": "youtube",
-        "score": 168.241,
-        "fetched_at": "2026-10-06T17:49:42Z",
-        "score_type": "views_or_search_rank_heuristic"
-      },
       {
         "title": "Why Everyone's Obsessed With These 30+ Amazon Finds Right Now",
         "url": "https://www.youtube.com/watch?v=ZrEDt-4oLUs",
@@ -11134,67 +11067,122 @@
         "score": 0.563,
         "score_type": "views_or_search_rank_heuristic",
         "fetched_at": "2026-12-02T14:28:35Z"
+      },
+      {
+        "title": "I Tested TikTok Gadgets you tagged me in",
+        "url": "https://www.youtube.com/watch?v=PYiu8WgBjwQ",
+        "views": 1789823,
+        "upload_date": null,
+        "rank": 9,
+        "source": "youtube",
+        "score": 1789.823,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-03T05:07:11Z"
+      },
+      {
+        "title": "**Lululemon Align Shorts vs. $20 Amazon Dupes | Try-On, Comparison, and Prices**",
+        "url": "https://www.youtube.com/watch?v=J95S2dNRE0M",
+        "views": 792,
+        "upload_date": null,
+        "rank": 6,
+        "source": "youtube",
+        "score": 0.792,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-03T05:07:11Z"
+      },
+      {
+        "title": "Cherthala Bada Bazar | AI Promotional Reel",
+        "url": "https://www.youtube.com/watch?v=dDWkg0lCGbA",
+        "views": 0,
+        "upload_date": null,
+        "rank": 0,
+        "source": "youtube",
+        "score": 0.1,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-03T05:07:11Z"
+      },
+      {
+        "title": "Trending Outfit Reels Video Editing | Instagram Outfit Reels Kaise Banaye | Outfit Reels Tutorial",
+        "url": "https://www.youtube.com/watch?v=SvfFvpC4oK4",
+        "views": 0,
+        "upload_date": null,
+        "rank": 5,
+        "source": "youtube",
+        "score": 0.05,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-03T05:07:11Z"
+      },
+      {
+        "title": "ULTA HOLIDAY BEAUTY FINDS & MORE! LET'S GO!  😍🛍✨️ #new #christmas  #fyp #trending #beauty @gliceny",
+        "url": "https://www.youtube.com/watch?v=rzHSB2Me-70",
+        "views": 0,
+        "upload_date": null,
+        "rank": 7,
+        "source": "youtube",
+        "score": 0.03,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-03T05:07:11Z"
       }
     ],
     "uploaded": [],
     "latest": [
       {
-        "title": "I Tried 10 Viral Summer Gadgets",
-        "url": "https://www.youtube.com/watch?v=yMRcJO8a4mE",
-        "views": 1742649,
-        "upload_date": null,
-        "rank": 8,
-        "source": "youtube",
-        "score": 1742.649,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-02T14:28:35Z"
-      },
-      {
-        "title": "Create Amazon Product Review video with AI | Faceless YouTube Channel | URL to video",
-        "url": "https://www.youtube.com/watch?v=qUtvtkhxhzQ",
-        "views": 139067,
+        "title": "I Tested TikTok Gadgets you tagged me in",
+        "url": "https://www.youtube.com/watch?v=PYiu8WgBjwQ",
+        "views": 1789823,
         "upload_date": null,
         "rank": 9,
         "source": "youtube",
-        "score": 139.067,
+        "score": 1789.823,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-02T14:28:35Z"
+        "fetched_at": "2026-12-03T05:07:11Z"
       },
       {
-        "title": "Claude AI FREE: Make Viral Faceless AI Instagram Reels & Earn Money (Full Guide + Free Skill)",
-        "url": "https://www.youtube.com/watch?v=49HOBhNAHs4",
-        "views": 22617,
-        "upload_date": null,
-        "rank": 8,
-        "source": "youtube",
-        "score": 22.617,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-02T14:28:35Z"
-      },
-      {
-        "title": "Genius Amazon Products #shorts #genius #amazonfinds #amazongadgets #noway",
-        "url": "https://www.youtube.com/watch?v=qU3QG0R-tf0",
-        "views": 961,
+        "title": "**Lululemon Align Shorts vs. $20 Amazon Dupes | Try-On, Comparison, and Prices**",
+        "url": "https://www.youtube.com/watch?v=J95S2dNRE0M",
+        "views": 792,
         "upload_date": null,
         "rank": 6,
         "source": "youtube",
-        "score": 0.961,
+        "score": 0.792,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-02T14:28:35Z"
+        "fetched_at": "2026-12-03T05:07:11Z"
       },
       {
-        "title": "Amazon Finds: Dreamlux High-Waist Biker Shorts with Pockets Tested & Reviewed #ad",
-        "url": "https://www.youtube.com/watch?v=Uan2_BGra8k",
-        "views": 563,
+        "title": "Cherthala Bada Bazar | AI Promotional Reel",
+        "url": "https://www.youtube.com/watch?v=dDWkg0lCGbA",
+        "views": 0,
+        "upload_date": null,
+        "rank": 0,
+        "source": "youtube",
+        "score": 0.1,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-03T05:07:11Z"
+      },
+      {
+        "title": "Trending Outfit Reels Video Editing | Instagram Outfit Reels Kaise Banaye | Outfit Reels Tutorial",
+        "url": "https://www.youtube.com/watch?v=SvfFvpC4oK4",
+        "views": 0,
+        "upload_date": null,
+        "rank": 5,
+        "source": "youtube",
+        "score": 0.05,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-03T05:07:11Z"
+      },
+      {
+        "title": "ULTA HOLIDAY BEAUTY FINDS & MORE! LET'S GO!  😍🛍✨️ #new #christmas  #fyp #trending #beauty @gliceny",
+        "url": "https://www.youtube.com/watch?v=rzHSB2Me-70",
+        "views": 0,
         "upload_date": null,
         "rank": 7,
         "source": "youtube",
-        "score": 0.563,
+        "score": 0.03,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-02T14:28:35Z"
+        "fetched_at": "2026-12-03T05:07:11Z"
       }
     ],
-    "updated_at": "2026-12-02T14:28:35Z",
+    "updated_at": "2026-12-03T05:07:11Z",
     "source_counts": {
       "youtube": 30
     }
@@ -11800,72 +11788,132 @@
         "score": 192.307,
         "score_type": "views_or_search_rank_heuristic",
         "fetched_at": "2026-12-02T14:28:42Z"
+      },
+      {
+        "title": "2027 में शुरू करो ये 5 बिजनेस… करोड़ों कमाओ | Future Business Idea ft. Chitresh Soni PE95",
+        "url": "https://www.youtube.com/watch?v=TpTapKehM4A",
+        "views": 346424,
+        "upload_date": null,
+        "duration": 5750,
+        "rank": 2,
+        "source": "youtube",
+        "score": 346.424,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-03T05:07:19Z"
+      },
+      {
+        "title": "Saudi-Qatar Defence Deal: Is Pakistan Losing Its Relevance?।The Chanakya Dialogues Major Gaurav Arya",
+        "url": "https://www.youtube.com/watch?v=MBnMtVUOwuo",
+        "views": 303125,
+        "upload_date": null,
+        "duration": 1521,
+        "rank": 12,
+        "source": "youtube",
+        "score": 303.125,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-03T05:07:19Z"
+      },
+      {
+        "title": "Bhojpuri Industry’s Biggest Controversies: Pawan Singh, Akshara Singh, Rani C & Nirauha | Podcast",
+        "url": "https://www.youtube.com/watch?v=WCoIvUdesjM",
+        "views": 238416,
+        "upload_date": null,
+        "duration": 2461,
+        "rank": 6,
+        "source": "youtube",
+        "score": 238.416,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-03T05:07:19Z"
+      },
+      {
+        "title": "Why everyone wants to do business with India | The Dip Podcast",
+        "url": "https://www.youtube.com/watch?v=zHBq-qkUBGc",
+        "views": 196366,
+        "upload_date": null,
+        "duration": 1761,
+        "rank": 7,
+        "source": "youtube",
+        "score": 196.366,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-03T05:07:19Z"
+      },
+      {
+        "title": "Market Mahakumbh 2026: Long Term Investing का असली फॉर्मूला! Atul Suri से समझिए | Stock Market",
+        "url": "https://www.youtube.com/watch?v=W4MwTU7Vzm0",
+        "views": 169382,
+        "upload_date": null,
+        "duration": 1785,
+        "rank": 10,
+        "source": "youtube",
+        "score": 169.382,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-03T05:07:19Z"
       }
     ],
     "uploaded": [],
     "latest": [
       {
-        "title": "Immortal vs Mortal ft. Sri Sri Ravi Shankar",
-        "url": "https://www.youtube.com/watch?v=GSkaAVZVHEE",
-        "views": 1707368,
+        "title": "2027 में शुरू करो ये 5 बिजनेस… करोड़ों कमाओ | Future Business Idea ft. Chitresh Soni PE95",
+        "url": "https://www.youtube.com/watch?v=TpTapKehM4A",
+        "views": 346424,
         "upload_date": null,
-        "duration": 2311,
-        "rank": 13,
+        "duration": 5750,
+        "rank": 2,
         "source": "youtube",
-        "score": 1707.368,
+        "score": 346.424,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-02T14:28:42Z"
+        "fetched_at": "2026-12-03T05:07:19Z"
       },
       {
-        "title": "Last Chance To Get Rich: Jobs, Salaries & Economic Growth | Sandeep Das | FO595 Raj Shamani",
-        "url": "https://www.youtube.com/watch?v=R3a6Ds5fjbw",
-        "views": 938406,
+        "title": "Saudi-Qatar Defence Deal: Is Pakistan Losing Its Relevance?।The Chanakya Dialogues Major Gaurav Arya",
+        "url": "https://www.youtube.com/watch?v=MBnMtVUOwuo",
+        "views": 303125,
         "upload_date": null,
-        "duration": 8117,
-        "rank": 0,
-        "source": "youtube",
-        "score": 938.406,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-02T14:28:42Z"
-      },
-      {
-        "title": "India vs USA: Which Market Makes You Richer by 2030? | India’s Great Investment Debate",
-        "url": "https://www.youtube.com/watch?v=DwluoN67e84",
-        "views": 483364,
-        "upload_date": null,
-        "duration": 4083,
-        "rank": 6,
-        "source": "youtube",
-        "score": 483.364,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-02T14:28:42Z"
-      },
-      {
-        "title": "Top Psychic on Karmic Relationships, Twin Flames vs Soulmate, 2027 Predictions | Dr Manmit x Raghav",
-        "url": "https://www.youtube.com/watch?v=88Sx1DVKqs8",
-        "views": 374338,
-        "upload_date": null,
-        "duration": 6008,
-        "rank": 11,
-        "source": "youtube",
-        "score": 374.338,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-02T14:28:42Z"
-      },
-      {
-        "title": "US-India trade talks – why tariffs are coming now | The Dip Podcast",
-        "url": "https://www.youtube.com/watch?v=zHBq-qkUBGc",
-        "views": 192307,
-        "upload_date": null,
-        "duration": 1761,
+        "duration": 1521,
         "rank": 12,
         "source": "youtube",
-        "score": 192.307,
+        "score": 303.125,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-02T14:28:42Z"
+        "fetched_at": "2026-12-03T05:07:19Z"
+      },
+      {
+        "title": "Bhojpuri Industry’s Biggest Controversies: Pawan Singh, Akshara Singh, Rani C & Nirauha | Podcast",
+        "url": "https://www.youtube.com/watch?v=WCoIvUdesjM",
+        "views": 238416,
+        "upload_date": null,
+        "duration": 2461,
+        "rank": 6,
+        "source": "youtube",
+        "score": 238.416,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-03T05:07:19Z"
+      },
+      {
+        "title": "Why everyone wants to do business with India | The Dip Podcast",
+        "url": "https://www.youtube.com/watch?v=zHBq-qkUBGc",
+        "views": 196366,
+        "upload_date": null,
+        "duration": 1761,
+        "rank": 7,
+        "source": "youtube",
+        "score": 196.366,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-03T05:07:19Z"
+      },
+      {
+        "title": "Market Mahakumbh 2026: Long Term Investing का असली फॉर्मूला! Atul Suri से समझिए | Stock Market",
+        "url": "https://www.youtube.com/watch?v=W4MwTU7Vzm0",
+        "views": 169382,
+        "upload_date": null,
+        "duration": 1785,
+        "rank": 10,
+        "source": "youtube",
+        "score": 169.382,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-03T05:07:19Z"
       }
     ],
-    "updated_at": "2026-12-02T14:28:42Z",
+    "updated_at": "2026-12-03T05:07:19Z",
     "source_counts": {
       "youtube": 60
     }
@@ -12471,72 +12519,132 @@
         "score": 40.084,
         "score_type": "views_or_search_rank_heuristic",
         "fetched_at": "2026-12-02T14:28:49Z"
+      },
+      {
+        "title": "Real History of Ahmad Shah Abdali in Urdu Hindi | Rise of the Durrani Empire | Full Documentary",
+        "url": "https://www.youtube.com/watch?v=sGbt01wPEaI",
+        "views": 68392,
+        "upload_date": null,
+        "duration": 8137,
+        "rank": 13,
+        "source": "youtube",
+        "score": 68.392,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-03T05:07:26Z"
+      },
+      {
+        "title": "धनुषकोडी 1964 का चक्रवात: बह गई पूरी ट्रेन | full documentary ",
+        "url": "https://www.youtube.com/watch?v=XZkdl38Detc",
+        "views": 44346,
+        "upload_date": null,
+        "duration": 1803,
+        "rank": 11,
+        "source": "youtube",
+        "score": 44.346,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-03T05:07:26Z"
+      },
+      {
+        "title": "Tamil Nadu - The Story of an Eternal Civilization – [Hindi] – Quick Support",
+        "url": "https://www.youtube.com/watch?v=pcrnHAevgh8",
+        "views": 33447,
+        "upload_date": null,
+        "duration": 2051,
+        "rank": 8,
+        "source": "youtube",
+        "score": 33.447,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-03T05:07:26Z"
+      },
+      {
+        "title": "What Happened to 3-Year-Old Kavya That Night | Kavya Kanojiya Case",
+        "url": "https://www.youtube.com/watch?v=tpb3MbwLlGY",
+        "views": 21210,
+        "upload_date": null,
+        "duration": 1514,
+        "rank": 0,
+        "source": "youtube",
+        "score": 21.21,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-03T05:07:26Z"
+      },
+      {
+        "title": "FC Barcelona Full History in Hindi: From 1899 to Lamine Yamal",
+        "url": "https://www.youtube.com/watch?v=exbKKxJHCxc",
+        "views": 19504,
+        "upload_date": null,
+        "duration": 1973,
+        "rank": 12,
+        "source": "youtube",
+        "score": 19.504,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-03T05:07:26Z"
       }
     ],
     "uploaded": [],
     "latest": [
       {
-        "title": "CLOSE CALLS 🎬 Full Thriller Horror Movie 🎬 English HD",
-        "url": "https://www.youtube.com/watch?v=lA2NBjM0hTo",
-        "views": 1009689,
+        "title": "Real History of Ahmad Shah Abdali in Urdu Hindi | Rise of the Durrani Empire | Full Documentary",
+        "url": "https://www.youtube.com/watch?v=sGbt01wPEaI",
+        "views": 68392,
         "upload_date": null,
-        "duration": 6395,
-        "rank": 7,
+        "duration": 8137,
+        "rank": 13,
         "source": "youtube",
-        "score": 1009.689,
+        "score": 68.392,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-02T14:28:49Z"
+        "fetched_at": "2026-12-03T05:07:26Z"
       },
       {
-        "title": "HIDDEN KILLER (HD) Superhit Blockbuster Crime, Mystery Hindi Dubbed Movie | South Indian Movie",
-        "url": "https://www.youtube.com/watch?v=rzx1g6WFPdI",
-        "views": 523506,
+        "title": "धनुषकोडी 1964 का चक्रवात: बह गई पूरी ट्रेन | full documentary ",
+        "url": "https://www.youtube.com/watch?v=XZkdl38Detc",
+        "views": 44346,
         "upload_date": null,
-        "duration": 5504,
-        "rank": 2,
+        "duration": 1803,
+        "rank": 11,
         "source": "youtube",
-        "score": 523.506,
+        "score": 44.346,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-02T14:28:49Z"
+        "fetched_at": "2026-12-03T05:07:26Z"
       },
       {
-        "title": "The Woman Who DIED Three Times",
-        "url": "https://www.youtube.com/watch?v=zvJxt6-IqLE",
-        "views": 154276,
+        "title": "Tamil Nadu - The Story of an Eternal Civilization – [Hindi] – Quick Support",
+        "url": "https://www.youtube.com/watch?v=pcrnHAevgh8",
+        "views": 33447,
         "upload_date": null,
-        "duration": 2226,
-        "rank": 3,
+        "duration": 2051,
+        "rank": 8,
         "source": "youtube",
-        "score": 154.276,
+        "score": 33.447,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-02T14:28:49Z"
+        "fetched_at": "2026-12-03T05:07:26Z"
       },
       {
-        "title": "Travel to Sweden 🇸🇪 | Amazing History, Facts & Documentary About Sweden | سویڈن کی سیر",
-        "url": "https://www.youtube.com/watch?v=KKPXSbtWs9E",
-        "views": 40112,
+        "title": "What Happened to 3-Year-Old Kavya That Night | Kavya Kanojiya Case",
+        "url": "https://www.youtube.com/watch?v=tpb3MbwLlGY",
+        "views": 21210,
         "upload_date": null,
-        "duration": 1204,
-        "rank": 9,
+        "duration": 1514,
+        "rank": 0,
         "source": "youtube",
-        "score": 40.112,
+        "score": 21.21,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-02T14:28:49Z"
+        "fetched_at": "2026-12-03T05:07:26Z"
       },
       {
-        "title": "इटली का पिएमोन्ते: आल्प्स, ट्रफल्स और ला दोल्चे वीटा [Piedmont, Italy] | DW Documentary हिन्दी",
-        "url": "https://www.youtube.com/watch?v=tfg1ma6mmbg",
-        "views": 40084,
+        "title": "FC Barcelona Full History in Hindi: From 1899 to Lamine Yamal",
+        "url": "https://www.youtube.com/watch?v=exbKKxJHCxc",
+        "views": 19504,
         "upload_date": null,
-        "duration": 2551,
-        "rank": 6,
+        "duration": 1973,
+        "rank": 12,
         "source": "youtube",
-        "score": 40.084,
+        "score": 19.504,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-02T14:28:49Z"
+        "fetched_at": "2026-12-03T05:07:26Z"
       }
     ],
-    "updated_at": "2026-12-02T14:28:49Z",
+    "updated_at": "2026-12-03T05:07:26Z",
     "source_counts": {
       "youtube": 60
     }
