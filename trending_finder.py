@@ -78,7 +78,7 @@ CHANNELS = {
 
 HISTORY_FILE = "history.json"
 TOP_N = 5
-SEEN_LIMIT = 2000  # har channel ke itne purane URL yaad rakhne hain
+SEEN_LIMIT = 2000  # competitor ke itne purane URL yaad rakhne hain
 RECENCY_DAYS = 3  # kitne purane videos tak consider karna hai
 
 TELEGRAM_BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN")
@@ -286,11 +286,11 @@ def is_recent(upload_date_str, days=RECENCY_DAYS):
         return True
 
 
-def dedupe_and_filter(topics, used_titles, used_urls):
-    # URL bhi check karo: YouTube ek hi video ka title badalta rehta hai
-    # (A/B test, auto-translate), isliye sirf title se repeat nahi rukta.
+def dedupe_and_filter(topics, used_titles):
+    # Pichhli lists se sirf title match hota hai: title badla ho to video
+    # dobara aa sakta hai. Ek hi list mein same URL do baar nahi.
     seen_titles = set()
-    seen_urls = set(used_urls)
+    seen_urls = set()
     filtered = []
     for t in topics:
         title_key = t["title"].strip().lower()
@@ -493,8 +493,6 @@ def main():
             e["title"].strip().lower()
             for e in history.get(channel_key, {}).get("suggested", [])
         }
-        past = history.get(channel_key, {})
-        used_urls = past.get("seen_urls", []) + [e["url"] for e in past.get("suggested", [])]
 
         if cfg.get("long_only"):
             raw_topics = []
@@ -502,7 +500,7 @@ def main():
                 raw_topics += fetch_youtube_long(kw, cfg["min_seconds"])
         else:
             raw_topics = fetch_all_sources(cfg["keywords"])
-        filtered = dedupe_and_filter(raw_topics, used_titles, used_urls)
+        filtered = dedupe_and_filter(raw_topics, used_titles)
         top_topics = rank_topics(filtered, cfg["label"])
         fetched_at = datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
         source_counts = {}
@@ -539,8 +537,6 @@ def main():
 
         # Save to history so it's not repeated tomorrow
         history[channel_key]["suggested"].extend(top_topics)
-        history[channel_key]["seen_urls"] = list(dict.fromkeys(
-            used_urls + [t["url"] for t in top_topics]))[-SEEN_LIMIT:]
         # last 200 tak hi rakho, warna file badi ho jayegi
         history[channel_key]["suggested"] = history[channel_key]["suggested"][-200:]
 
