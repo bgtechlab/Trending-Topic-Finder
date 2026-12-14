@@ -8,7 +8,13 @@ on:
     # slot ki list sirf ek baar bhejta hai.
     - cron: "17 17,19,21 * * *" # 6 AM IST slot
     - cron: "17 5,7,9 * * *"    # 6 PM IST slot
-  workflow_dispatch: {} # Manual run turant chalta hai.
+  workflow_dispatch: # Manual run turant chalta hai.
+    inputs:
+      scheduled:
+        description: "Cloudflare scheduler ke liye (slot me ek hi baar bheje)"
+        required: false
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -32,6 +38,7 @@ jobs:
         env:
           EVENT: ${{ github.event_name }}
           CRON: ${{ github.event.schedule }}
+          SCHEDULED: ${{ inputs.scheduled }}
         run: bash slot.sh
 
       - name: Setup Python

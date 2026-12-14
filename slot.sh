@@ -6,6 +6,18 @@ OUT="${GITHUB_OUTPUT:-/dev/stdout}"
 now="${NOW:-$(date +%s)}"
 MAX_WAIT=$((5 * 3600 + 30 * 60)) # job limit 6 ghante hai
 
+# Cloudflare scheduler: subah/sham ka slot likho, taaki GitHub ka der wala run dobara na bheje
+if [ "${SCHEDULED:-}" = "true" ]; then
+  slot_time=0600
+  [ "$(TZ=Asia/Kolkata date -d "@$now" +%H)" -ge 12 ] && slot_time=1800
+  id="$(TZ=Asia/Kolkata date -d "@$now" +%F)_$slot_time"
+  go=true
+  if [ -f last_slot.txt ] && [ "$(cat last_slot.txt)" = "$id" ]; then go=false; fi
+  echo "Slot=$id go=$go"
+  printf 'go=%s\nwait=0\nid=%s\n' "$go" "$id" >> "$OUT"
+  exit 0
+fi
+
 if [ "$EVENT" != "schedule" ]; then
   printf 'go=true\nwait=0\nid=\n' >> "$OUT"
   exit 0
