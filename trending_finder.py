@@ -78,6 +78,7 @@ CHANNELS = {
 
 HISTORY_FILE = "history.json"
 TOP_N = 5
+SEEN_LIMIT = 2000  # har channel ke itne purane URL yaad rakhne hain
 RECENCY_DAYS = 3  # kitne purane videos tak consider karna hai
 
 TELEGRAM_BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN")
@@ -285,16 +286,20 @@ def is_recent(upload_date_str, days=RECENCY_DAYS):
         return True
 
 
-def dedupe_and_filter(topics, used_titles):
-    seen = set()
+def dedupe_and_filter(topics, used_titles, used_urls):
+    # URL bhi check karo: YouTube ek hi video ka title badalta rehta hai
+    # (A/B test, auto-translate), isliye sirf title se repeat nahi rukta.
+    seen_titles = set()
+    seen_urls = set(used_urls)
     filtered = []
     for t in topics:
         title_key = t["title"].strip().lower()
-        if title_key in seen or title_key in used_titles:
+        if title_key in seen_titles or title_key in used_titles or t["url"] in seen_urls:
             continue
         if not is_recent(t.get("upload_date")):
             continue
-        seen.add(title_key)
+        seen_titles.add(title_key)
+        seen_urls.add(t["url"])
         filtered.append(t)
     return filtered
 
@@ -488,6 +493,8 @@ def main():
             e["title"].strip().lower()
             for e in history.get(channel_key, {}).get("suggested", [])
         }
+        past = history.get(channel_key, {})
+        used_urls = past.get("seen_urls", []) + [e["url"] for e in past.get("suggested", [])]
 
         if cfg.get("long_only"):
             raw_topics = []
@@ -495,7 +502,7 @@ def main():
                 raw_topics += fetch_youtube_long(kw, cfg["min_seconds"])
         else:
             raw_topics = fetch_all_sources(cfg["keywords"])
-        filtered = dedupe_and_filter(raw_topics, used_titles)
+        filtered = dedupe_and_filter(raw_topics, used_titles, used_urls)
         top_topics = rank_topics(filtered, cfg["label"])
         fetched_at = datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
         source_counts = {}
@@ -515,12 +522,15 @@ def main():
         if not top_topics:
             send_telegram_message(f"⚠️ {cfg['label']}: aaj koi naya trending topic nahi mila. Sources: {source_counts}")
             continue
-        # Competitor watch
+        # Competitor watch — sirf wahi video bhejo jo pehle nahi bheje
+        comp_seen = history[channel_key].get("competitor_seen", [])
         for comp_url in cfg.get("competitors", []):
-            latest = fetch_competitor_latest(comp_url)
+            latest = [v for v in fetch_competitor_latest(comp_url) if v["url"] not in comp_seen]
             if latest:
+                comp_seen += [v["url"] for v in latest]
                 comp_text = "\n".join(f"- {v['title']}" for v in latest)
                 send_telegram_message(f"👀 Competitor update ({cfg['label']}):\n{comp_text}")
+        history[channel_key]["competitor_seen"] = comp_seen[-SEEN_LIMIT:]
 
         # Send main list with inline buttons
         msg = format_channel_message(channel_key, cfg["label"], top_topics)
@@ -529,6 +539,8 @@ def main():
 
         # Save to history so it's not repeated tomorrow
         history[channel_key]["suggested"].extend(top_topics)
+        history[channel_key]["seen_urls"] = list(dict.fromkeys(
+            used_urls + [t["url"] for t in top_topics]))[-SEEN_LIMIT:]
         # last 200 tak hi rakho, warna file badi ho jayegi
         history[channel_key]["suggested"] = history[channel_key]["suggested"][-200:]
 
