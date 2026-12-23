@@ -2,61 +2,6 @@
   "sg-news-automation": {
     "suggested": [
       {
-        "title": "Australia v New Zealand 2026-27 | First Test | Day One Highlights",
-        "url": "https://www.youtube.com/watch?v=EMnKUz18dG0",
-        "views": 4538159,
-        "upload_date": null,
-        "rank": 0,
-        "source": "youtube",
-        "score": 4538.159,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-10T06:53:43Z"
-      },
-      {
-        "title": "India vs Sri Lanka 3RD ODI Full Match Highlights | India vs Sri Lanka Highlights",
-        "url": "https://www.youtube.com/watch?v=ikn_n66qhVg",
-        "views": 1580482,
-        "upload_date": null,
-        "rank": 5,
-        "source": "youtube",
-        "score": 1580.482,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-10T06:53:43Z"
-      },
-      {
-        "title": "TODAY'S AGENDA: GAUTAM GAMBHIR, Sarcasm, Retaliation, and CONTROVERSY. What is happening in INDIA...",
-        "url": "https://www.youtube.com/watch?v=ecbZhCE0xtE",
-        "views": 263050,
-        "upload_date": null,
-        "rank": 1,
-        "source": "youtube",
-        "score": 263.05,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-10T06:53:43Z"
-      },
-      {
-        "title": "🔴AAJ KA AGENDA: VAIBHAV's special interaction with SPORTS TAK, what makes SOORYAVANSHI special |",
-        "url": "https://www.youtube.com/watch?v=49ux814eQ0A",
-        "views": 223005,
-        "upload_date": null,
-        "rank": 6,
-        "source": "youtube",
-        "score": 223.005,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-10T06:53:43Z"
-      },
-      {
-        "title": "Tiigers of Kolkata  vs Ahmedabad Lions | Match Highlights | #ISPL Season 4",
-        "url": "https://www.youtube.com/watch?v=m_4R4USOh2w",
-        "views": 200535,
-        "upload_date": null,
-        "rank": 6,
-        "source": "youtube",
-        "score": 200.535,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-10T06:53:43Z"
-      },
-      {
         "title": "Australia v New Zealand 2026-27 | First Test | Day Two Highlights",
         "url": "https://www.youtube.com/watch?v=nADksC_37pI",
         "views": 3089263,
@@ -2200,67 +2145,122 @@
         "score": 63.956,
         "score_type": "views_or_search_rank_heuristic",
         "fetched_at": "2026-12-23T12:28:09Z"
+      },
+      {
+        "title": "BREAKING : NATARJAN IN SRH, ZEESHAN IN DC, BIG TRADE AHEAD OF IPL AUCTION",
+        "url": "https://www.youtube.com/watch?v=qmNg9rS48zI",
+        "views": 45430,
+        "upload_date": null,
+        "rank": 9,
+        "source": "youtube",
+        "score": 45.43,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-23T13:11:20Z"
+      },
+      {
+        "title": "🔴MORNING UPDATE: SHREYAS returns as ODI captain, IND W clean sweeps SA 3-0",
+        "url": "https://www.youtube.com/watch?v=pvxSNUxH7Pk",
+        "views": 26017,
+        "upload_date": null,
+        "rank": 1,
+        "source": "youtube",
+        "score": 26.017,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-23T13:11:20Z"
+      },
+      {
+        "title": "SHREYAS IYER: I WAS NOT DROPPED, WAS ANGER VISIBLE IN PC OVER BEING LEFT OUT OF ODI? | VIKRANT GU...",
+        "url": "https://www.youtube.com/watch?v=6k8KK0PbGIE",
+        "views": 25058,
+        "upload_date": null,
+        "rank": 2,
+        "source": "youtube",
+        "score": 25.058,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-23T13:11:20Z"
+      },
+      {
+        "title": "IPL 2026 - 8 Big News for IPL on 13 Mar (Abrar in SRH, Hardik issue, LSG Captain, PBKS Jersey, RCB)",
+        "url": "https://www.youtube.com/watch?v=eZ3O_BNwp24",
+        "views": 10620,
+        "upload_date": null,
+        "rank": 4,
+        "source": "youtube",
+        "score": 10.62,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-23T13:11:20Z"
+      },
+      {
+        "title": "Sports Fatafat: Neeraj Chopra ने CWG में जीता Silver Medal, MS Dhoni से मिले Rishabh Pant",
+        "url": "https://www.youtube.com/watch?v=fyGp-msVPRY",
+        "views": 10208,
+        "upload_date": null,
+        "rank": 8,
+        "source": "youtube",
+        "score": 10.208,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-23T13:11:20Z"
       }
     ],
     "uploaded": [],
     "latest": [
       {
-        "title": "Umm-e-Hani 4 Wicket Haul | Extended Highlights | West Indies v Pakistan | 3rd ODI",
-        "url": "https://www.youtube.com/watch?v=O5R_qoTbz8Y",
-        "views": 325577,
+        "title": "BREAKING : NATARJAN IN SRH, ZEESHAN IN DC, BIG TRADE AHEAD OF IPL AUCTION",
+        "url": "https://www.youtube.com/watch?v=qmNg9rS48zI",
+        "views": 45430,
         "upload_date": null,
         "rank": 9,
         "source": "youtube",
-        "score": 325.577,
+        "score": 45.43,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-23T12:28:09Z"
+        "fetched_at": "2026-12-23T13:11:20Z"
       },
       {
-        "title": "New Zealand breaks 15-year Test drought in Australia | 7NEWS",
-        "url": "https://www.youtube.com/watch?v=0U-GVL6pQUo",
-        "views": 199490,
+        "title": "🔴MORNING UPDATE: SHREYAS returns as ODI captain, IND W clean sweeps SA 3-0",
+        "url": "https://www.youtube.com/watch?v=pvxSNUxH7Pk",
+        "views": 26017,
+        "upload_date": null,
+        "rank": 1,
+        "source": "youtube",
+        "score": 26.017,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-23T13:11:20Z"
+      },
+      {
+        "title": "SHREYAS IYER: I WAS NOT DROPPED, WAS ANGER VISIBLE IN PC OVER BEING LEFT OUT OF ODI? | VIKRANT GU...",
+        "url": "https://www.youtube.com/watch?v=6k8KK0PbGIE",
+        "views": 25058,
+        "upload_date": null,
+        "rank": 2,
+        "source": "youtube",
+        "score": 25.058,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-23T13:11:20Z"
+      },
+      {
+        "title": "IPL 2026 - 8 Big News for IPL on 13 Mar (Abrar in SRH, Hardik issue, LSG Captain, PBKS Jersey, RCB)",
+        "url": "https://www.youtube.com/watch?v=eZ3O_BNwp24",
+        "views": 10620,
+        "upload_date": null,
+        "rank": 4,
+        "source": "youtube",
+        "score": 10.62,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-23T13:11:20Z"
+      },
+      {
+        "title": "Sports Fatafat: Neeraj Chopra ने CWG में जीता Silver Medal, MS Dhoni से मिले Rishabh Pant",
+        "url": "https://www.youtube.com/watch?v=fyGp-msVPRY",
+        "views": 10208,
         "upload_date": null,
         "rank": 8,
         "source": "youtube",
-        "score": 199.49,
+        "score": 10.208,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-23T12:28:09Z"
-      },
-      {
-        "title": "🔴Breaking: Team India Announces Squad for Zimbabwe ODI Series, Shreyas Iyer Named Captain, Ishan ...",
-        "url": "https://www.youtube.com/watch?v=YT7otQKJjDw",
-        "views": 100185,
-        "upload_date": null,
-        "rank": 5,
-        "source": "youtube",
-        "score": 100.185,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-23T12:28:09Z"
-      },
-      {
-        "title": "Highlights: India vs Sri Lanka, 2nd ODI | Sri Lanka Tour of India 2026",
-        "url": "https://www.youtube.com/watch?v=n2wunTKYtII",
-        "views": 94639,
-        "upload_date": null,
-        "rank": 8,
-        "source": "youtube",
-        "score": 94.639,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-23T12:28:09Z"
-      },
-      {
-        "title": "IPL vs PSL: French Media Exposes Growing Cricket Rivalry | Breaking Geo News",
-        "url": "https://www.youtube.com/watch?v=kSP6GBo6fs0",
-        "views": 63956,
-        "upload_date": null,
-        "rank": 9,
-        "source": "youtube",
-        "score": 63.956,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-23T12:28:09Z"
+        "fetched_at": "2026-12-23T13:11:20Z"
       }
     ],
-    "updated_at": "2026-12-23T12:28:09Z",
+    "updated_at": "2026-12-23T13:11:20Z",
     "source_counts": {
       "youtube": 40
     },
@@ -2294,61 +2294,6 @@
   },
   "tech-review-bot": {
     "suggested": [
-      {
-        "title": "Samsung Galaxy Z Flip7 🦋 | ✨️ Aesthetic unboxing 📦 & Customization 🩵✨️ (ASMR) ",
-        "url": "https://www.youtube.com/watch?v=lZ599oNwHVM",
-        "views": 566295,
-        "upload_date": null,
-        "rank": 4,
-        "source": "youtube",
-        "score": 566.295,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-08T02:26:38Z"
-      },
-      {
-        "title": "Amazon Reviews: Taco Sleeping Bag, Thanos Bathing Suit | The Tonight Show Starring Jimmy Fallon",
-        "url": "https://www.youtube.com/watch?v=MZsN0MtYn0Y",
-        "views": 215992,
-        "upload_date": null,
-        "rank": 5,
-        "source": "youtube",
-        "score": 215.992,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-08T02:26:38Z"
-      },
-      {
-        "title": "30 Amazon Finds That Will Transform Your Small Apartment in 2026 (With Prices)",
-        "url": "https://www.youtube.com/watch?v=3KqGwkotii0",
-        "views": 214563,
-        "upload_date": null,
-        "rank": 8,
-        "source": "youtube",
-        "score": 214.563,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-08T02:26:38Z"
-      },
-      {
-        "title": "NEW *Unbelievable* Amazon Must-Haves With Near-Perfect Reviews! #amazon #productreview #amazonfinds",
-        "url": "https://www.youtube.com/watch?v=IdxNSmrbZz0",
-        "views": 17328,
-        "upload_date": null,
-        "rank": 3,
-        "source": "youtube",
-        "score": 17.328,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-08T02:26:38Z"
-      },
-      {
-        "title": "Apple Event September ’26: Recapping announcements of iPhone Duo, iPhone 18 Pro, and more",
-        "url": "https://www.youtube.com/watch?v=3fAHjTPvF1E",
-        "views": 3965964,
-        "upload_date": null,
-        "rank": 9,
-        "source": "youtube",
-        "score": 3965.964,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-08T05:41:32Z"
-      },
       {
         "title": "I Bought the WORST 100 Amazon Products",
         "url": "https://www.youtube.com/watch?v=QdAeqjzlFNI",
@@ -4493,67 +4438,122 @@
         "score": 0.386,
         "score_type": "views_or_search_rank_heuristic",
         "fetched_at": "2026-12-23T12:28:19Z"
+      },
+      {
+        "title": "Samsung Galaxy S25 Ultra & Watch7 🍒| Aesthetic ASMR unboxing 🎀📦 & customization",
+        "url": "https://www.youtube.com/watch?v=8c-waPL2tRM",
+        "views": 2686470,
+        "upload_date": null,
+        "rank": 6,
+        "source": "youtube",
+        "score": 2686.47,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-23T13:11:29Z"
+      },
+      {
+        "title": "Blackview XPLORE 6 Pro Unboxing | Flagship Power Meets Thermal Imaging",
+        "url": "https://www.youtube.com/watch?v=8LCzhX6Wn6U",
+        "views": 19968,
+        "upload_date": null,
+        "rank": 7,
+        "source": "youtube",
+        "score": 19.968,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-23T13:11:29Z"
+      },
+      {
+        "title": "Samsung Galaxy A51 Review | Know Thy Gadget | Mashable India",
+        "url": "https://www.youtube.com/watch?v=VzyhZn7gU3s",
+        "views": 14430,
+        "upload_date": null,
+        "rank": 7,
+        "source": "youtube",
+        "score": 14.43,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-23T13:11:29Z"
+      },
+      {
+        "title": "unboxing samsung galaxy tab s11 ultra 5g + aesthetic customization ✶⋆.˚",
+        "url": "https://www.youtube.com/watch?v=cQaOu5Ovxp4",
+        "views": 12504,
+        "upload_date": null,
+        "rank": 5,
+        "source": "youtube",
+        "score": 12.504,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-23T13:11:29Z"
+      },
+      {
+        "title": "WHOOP vs Fitbit Air vs Garmin CIRQA – Is WHOOP Still Worth It in India? 🇮🇳",
+        "url": "https://www.youtube.com/watch?v=sy1eNwxuEHg",
+        "views": 74,
+        "upload_date": null,
+        "rank": 2,
+        "source": "youtube",
+        "score": 0.074,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-23T13:11:29Z"
       }
     ],
     "uploaded": [],
     "latest": [
       {
-        "title": "iPhone Duo is Messier Than You Think",
-        "url": "https://www.youtube.com/watch?v=Xrxy_W78SKk",
-        "views": 11382407,
+        "title": "Samsung Galaxy S25 Ultra & Watch7 🍒| Aesthetic ASMR unboxing 🎀📦 & customization",
+        "url": "https://www.youtube.com/watch?v=8c-waPL2tRM",
+        "views": 2686470,
+        "upload_date": null,
+        "rank": 6,
+        "source": "youtube",
+        "score": 2686.47,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-23T13:11:29Z"
+      },
+      {
+        "title": "Blackview XPLORE 6 Pro Unboxing | Flagship Power Meets Thermal Imaging",
+        "url": "https://www.youtube.com/watch?v=8LCzhX6Wn6U",
+        "views": 19968,
         "upload_date": null,
         "rank": 7,
         "source": "youtube",
-        "score": 11382.407,
+        "score": 19.968,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-23T12:28:19Z"
+        "fetched_at": "2026-12-23T13:11:29Z"
       },
       {
-        "title": "wait for these phones..",
-        "url": "https://www.youtube.com/watch?v=AmtV_gz3FSE",
-        "views": 464378,
+        "title": "Samsung Galaxy A51 Review | Know Thy Gadget | Mashable India",
+        "url": "https://www.youtube.com/watch?v=VzyhZn7gU3s",
+        "views": 14430,
+        "upload_date": null,
+        "rank": 7,
+        "source": "youtube",
+        "score": 14.43,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-23T13:11:29Z"
+      },
+      {
+        "title": "unboxing samsung galaxy tab s11 ultra 5g + aesthetic customization ✶⋆.˚",
+        "url": "https://www.youtube.com/watch?v=cQaOu5Ovxp4",
+        "views": 12504,
+        "upload_date": null,
+        "rank": 5,
+        "source": "youtube",
+        "score": 12.504,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-23T13:11:29Z"
+      },
+      {
+        "title": "WHOOP vs Fitbit Air vs Garmin CIRQA – Is WHOOP Still Worth It in India? 🇮🇳",
+        "url": "https://www.youtube.com/watch?v=sy1eNwxuEHg",
+        "views": 74,
         "upload_date": null,
         "rank": 2,
         "source": "youtube",
-        "score": 464.378,
+        "score": 0.074,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-23T12:28:19Z"
-      },
-      {
-        "title": "📱 Phones of the year 2026! Community Votes vs Our Personal Picks 🔥",
-        "url": "https://www.youtube.com/watch?v=UdmuvYjWHqA",
-        "views": 16846,
-        "upload_date": null,
-        "rank": 7,
-        "source": "youtube",
-        "score": 16.846,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-23T12:28:19Z"
-      },
-      {
-        "title": "TOP 6 BEST New Upcoming Smartphones 2026 | Best Camera Launch Date Mobile Phones 2026!",
-        "url": "https://www.youtube.com/watch?v=WWqFPQx0PKA",
-        "views": 14261,
-        "upload_date": null,
-        "rank": 8,
-        "source": "youtube",
-        "score": 14.261,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-23T12:28:19Z"
-      },
-      {
-        "title": "Honor X90 Pro Max Flicker Display Detailed Unboxing & Review 🔥",
-        "url": "https://www.youtube.com/watch?v=X-sZCc8P2es",
-        "views": 386,
-        "upload_date": null,
-        "rank": 0,
-        "source": "youtube",
-        "score": 0.386,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-23T12:28:19Z"
+        "fetched_at": "2026-12-23T13:11:29Z"
       }
     ],
-    "updated_at": "2026-12-23T12:28:19Z",
+    "updated_at": "2026-12-23T13:11:29Z",
     "source_counts": {
       "youtube": 40
     },
@@ -4588,61 +4588,6 @@
   },
   "bg-auto-job-bot": {
     "suggested": [
-      {
-        "title": "RRB Group D New Vacancy 2026 l RRB Group Strategy 2026 l 3 Months Study Plan I Notification Out",
-        "url": "https://www.youtube.com/watch?v=xInwZR1F3Ug",
-        "views": 320105,
-        "upload_date": null,
-        "rank": 7,
-        "source": "youtube",
-        "score": 320.105,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-10T06:54:04Z"
-      },
-      {
-        "title": "UPSC EPFO APFC 2026 : Exam Instructions OUT | Big Change 😱 | Admit Card Expected Date🤔",
-        "url": "https://www.youtube.com/watch?v=NDtiu3YU4OU",
-        "views": 32721,
-        "upload_date": null,
-        "rank": 0,
-        "source": "youtube",
-        "score": 32.721,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-10T06:54:04Z"
-      },
-      {
-        "title": "SSC CHSL 2026 | Sports GK Current Affairs 2026 Top 100 MCQs | SSC CHSL Static GK By Ashutosh Sir",
-        "url": "https://www.youtube.com/watch?v=cMLFD84Aji4",
-        "views": 32092,
-        "upload_date": null,
-        "rank": 4,
-        "source": "youtube",
-        "score": 32.092,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-10T06:54:04Z"
-      },
-      {
-        "title": "ICICI Bank Vacancy 2026 🔥 6012 Posts | 10th, 12th & Graduate Pass | Salary ₹42,700 | All India Jobs",
-        "url": "https://www.youtube.com/watch?v=kL9OaN3QszE",
-        "views": 29927,
-        "upload_date": null,
-        "rank": 0,
-        "source": "youtube",
-        "score": 29.927,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-10T06:54:04Z"
-      },
-      {
-        "title": "Government Bank Job 2026 | IPPB Cyber Security Officer Notification | Big Opportunity for Graduates",
-        "url": "https://www.youtube.com/watch?v=9xqn_VB5NdE",
-        "views": 23617,
-        "upload_date": null,
-        "rank": 8,
-        "source": "youtube",
-        "score": 23.617,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-10T06:54:04Z"
-      },
       {
         "title": "Current Affairs Today | 10 December 2026 | Daily Current Affairs | Current Affairs by Krati Ma'am",
         "url": "https://www.youtube.com/watch?v=0-oDY-QG6NI",
@@ -6787,67 +6732,122 @@
         "score": 65.38,
         "score_type": "views_or_search_rank_heuristic",
         "fetched_at": "2026-12-23T12:28:29Z"
+      },
+      {
+        "title": "SBI Recruitment 2027 || SBI Job Vacancy 2027 || Bank job vacancy 2027 || bank Job",
+        "url": "https://www.youtube.com/watch?v=h2jZcjUF2Ks",
+        "views": 87531,
+        "upload_date": null,
+        "rank": 9,
+        "source": "youtube",
+        "score": 87.531,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-23T13:11:38Z"
+      },
+      {
+        "title": "Bank Exams 2027-28🔥40,000+ Vacancies Expected? | IBPS, SBI & RRB Bank Jobs | Start Preparation Now!",
+        "url": "https://www.youtube.com/watch?v=mxzicC-TJdM",
+        "views": 65782,
+        "upload_date": null,
+        "rank": 0,
+        "source": "youtube",
+        "score": 65.782,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-23T13:11:38Z"
+      },
+      {
+        "title": "UP TGT 2026 GK/GS & Current Affairs | 2nd Shift के लिए बस ये प्रश्न पढ़लों🔥UP TGT GK GS by Danish Sir",
+        "url": "https://www.youtube.com/watch?v=K3BVHMSy79o",
+        "views": 59602,
+        "upload_date": null,
+        "rank": 0,
+        "source": "youtube",
+        "score": 59.602,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-23T13:11:38Z"
+      },
+      {
+        "title": "RRB Group D Vacancy Increase 2026 🔥 35,600 नहीं 41,000 पद? Railway Group D Latest News",
+        "url": "https://www.youtube.com/watch?v=_BB7mmjo2uk",
+        "views": 50948,
+        "upload_date": null,
+        "rank": 5,
+        "source": "youtube",
+        "score": 50.948,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-23T13:11:38Z"
+      },
+      {
+        "title": "RRB NTPC 2026 | 23 Dec Paper GK GS, Computer & Current Affairs | 82+ Shifts Questions | By Pawan Sir",
+        "url": "https://www.youtube.com/watch?v=QrLJdP2P21I",
+        "views": 49086,
+        "upload_date": null,
+        "rank": 3,
+        "source": "youtube",
+        "score": 49.086,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-23T13:11:38Z"
       }
     ],
     "uploaded": [],
     "latest": [
       {
-        "title": "UP TGT 2026 GK/GS Maha Marathon | पूरा GK/GS एक Class में खत्म! | UP TGT Most Important Questions",
-        "url": "https://www.youtube.com/watch?v=I1dYdoM-lbg",
-        "views": 108883,
+        "title": "SBI Recruitment 2027 || SBI Job Vacancy 2027 || Bank job vacancy 2027 || bank Job",
+        "url": "https://www.youtube.com/watch?v=h2jZcjUF2Ks",
+        "views": 87531,
         "upload_date": null,
-        "rank": 1,
+        "rank": 9,
         "source": "youtube",
-        "score": 108.883,
+        "score": 87.531,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-23T12:28:29Z"
+        "fetched_at": "2026-12-23T13:11:38Z"
       },
       {
-        "title": "RRB Group D Current Affairs 2026 Awards & Honours Current Affairs Railway Group D Current Affairs",
-        "url": "https://www.youtube.com/watch?v=djVnlAajZDg",
-        "views": 91447,
+        "title": "Bank Exams 2027-28🔥40,000+ Vacancies Expected? | IBPS, SBI & RRB Bank Jobs | Start Preparation Now!",
+        "url": "https://www.youtube.com/watch?v=mxzicC-TJdM",
+        "views": 65782,
         "upload_date": null,
-        "rank": 8,
+        "rank": 0,
         "source": "youtube",
-        "score": 91.447,
+        "score": 65.782,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-23T12:28:29Z"
+        "fetched_at": "2026-12-23T13:11:38Z"
       },
       {
-        "title": "UP TGT 2026 GK GS Answer Key | 23 Dec Shift 1 Paper Analysis🔥24 Dec वाले देखे कहा से बने हे प्रश्न !",
-        "url": "https://www.youtube.com/watch?v=vjUxsmebOcw",
-        "views": 85993,
+        "title": "UP TGT 2026 GK/GS & Current Affairs | 2nd Shift के लिए बस ये प्रश्न पढ़लों🔥UP TGT GK GS by Danish Sir",
+        "url": "https://www.youtube.com/watch?v=K3BVHMSy79o",
+        "views": 59602,
         "upload_date": null,
-        "rank": 7,
+        "rank": 0,
         "source": "youtube",
-        "score": 85.993,
+        "score": 59.602,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-23T12:28:29Z"
+        "fetched_at": "2026-12-23T13:11:38Z"
       },
       {
-        "title": "SSC CGL TIER - 1 Result Date + MTS Notification Date (Expected) #ssccgl #sscmts",
-        "url": "https://www.youtube.com/watch?v=KvRcxDmYoWE",
-        "views": 68657,
+        "title": "RRB Group D Vacancy Increase 2026 🔥 35,600 नहीं 41,000 पद? Railway Group D Latest News",
+        "url": "https://www.youtube.com/watch?v=_BB7mmjo2uk",
+        "views": 50948,
         "upload_date": null,
-        "rank": 7,
+        "rank": 5,
         "source": "youtube",
-        "score": 68.657,
+        "score": 50.948,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-23T12:28:29Z"
+        "fetched_at": "2026-12-23T13:11:38Z"
       },
       {
-        "title": "SBI Bank New Vacancy 2026 🔥 4682 Posts | 10th Pass New Vacancy | Age 18-45 | बिना Exam नौकरी?",
-        "url": "https://www.youtube.com/watch?v=8CRETJw_M18",
-        "views": 65380,
+        "title": "RRB NTPC 2026 | 23 Dec Paper GK GS, Computer & Current Affairs | 82+ Shifts Questions | By Pawan Sir",
+        "url": "https://www.youtube.com/watch?v=QrLJdP2P21I",
+        "views": 49086,
         "upload_date": null,
-        "rank": 6,
+        "rank": 3,
         "source": "youtube",
-        "score": 65.38,
+        "score": 49.086,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-23T12:28:29Z"
+        "fetched_at": "2026-12-23T13:11:38Z"
       }
     ],
-    "updated_at": "2026-12-23T12:28:29Z",
+    "updated_at": "2026-12-23T13:11:38Z",
     "source_counts": {
       "youtube": 50
     },
@@ -6882,17 +6882,6 @@
   },
   "history-facts-bot": {
     "suggested": [
-      {
-        "title": "भारत के 10 सबसे रहस्यमई मंदिर | ndia's 10 Most Mysterious Temples – Part 2",
-        "url": "https://www.youtube.com/watch?v=b8hnvqyyHfA",
-        "views": 1323706,
-        "upload_date": null,
-        "rank": 8,
-        "source": "youtube",
-        "score": 1323.706,
-        "fetched_at": "2026-10-19T04:32:52Z",
-        "score_type": "views_or_search_rank_heuristic"
-      },
       {
         "title": "भारत के 12 छुपे हुए रहस्यमयी राज़ || भारत के सबसे खतरनाक और रहस्यमयी स्थान",
         "url": "https://www.youtube.com/watch?v=mK2F6akNI3U",
@@ -9081,11 +9070,34 @@
         "score": 0.772,
         "score_type": "views_or_search_rank_heuristic",
         "fetched_at": "2026-12-23T00:28:40Z"
+      },
+      {
+        "title": "आन्स्टाइनबारे अनाैठाे तथ्य | 10 Amazing Fact About Albert Einstein",
+        "url": "https://www.youtube.com/watch?v=m_kltdxZKFA",
+        "views": 303091,
+        "upload_date": null,
+        "rank": 2,
+        "source": "youtube",
+        "score": 303.091,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-23T13:11:46Z"
       }
     ],
     "uploaded": [],
-    "latest": [],
-    "updated_at": "2026-12-23T12:28:38Z",
+    "latest": [
+      {
+        "title": "आन्स्टाइनबारे अनाैठाे तथ्य | 10 Amazing Fact About Albert Einstein",
+        "url": "https://www.youtube.com/watch?v=m_kltdxZKFA",
+        "views": 303091,
+        "upload_date": null,
+        "rank": 2,
+        "source": "youtube",
+        "score": 303.091,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-23T13:11:46Z"
+      }
+    ],
+    "updated_at": "2026-12-23T13:11:46Z",
     "source_counts": {
       "youtube": 30
     },
@@ -9093,50 +9105,6 @@
   },
   "reels-bot": {
     "suggested": [
-      {
-        "title": "This set is so comfy and so cute Link in description!",
-        "url": "https://www.youtube.com/watch?v=RoxXytP8hAM",
-        "views": 44,
-        "upload_date": null,
-        "rank": 8,
-        "source": "youtube",
-        "score": 0.044,
-        "fetched_at": "2026-11-24T05:19:45Z",
-        "score_type": "views_or_search_rank_heuristic"
-      },
-      {
-        "title": "I Tested Every VIRAL TikTok Kitchen Gadget",
-        "url": "https://www.youtube.com/watch?v=zm3iuYpF1Rg",
-        "views": 729211,
-        "upload_date": null,
-        "rank": 0,
-        "source": "youtube",
-        "score": 729.211,
-        "fetched_at": "2026-11-24T07:04:32Z",
-        "score_type": "views_or_search_rank_heuristic"
-      },
-      {
-        "title": "100 Amazon Products You’ll Wish You Bought Sooner (Updated!)",
-        "url": "https://www.youtube.com/watch?v=waGaMaaUr9s",
-        "views": 495148,
-        "upload_date": null,
-        "rank": 4,
-        "source": "youtube",
-        "score": 495.148,
-        "fetched_at": "2026-11-24T07:04:32Z",
-        "score_type": "views_or_search_rank_heuristic"
-      },
-      {
-        "title": "21 *NEW RELEASES* Amazon Gadgets You Need In 2026",
-        "url": "https://www.youtube.com/watch?v=Ku3x1jw14-c",
-        "views": 473267,
-        "upload_date": null,
-        "rank": 3,
-        "source": "youtube",
-        "score": 473.267,
-        "fetched_at": "2026-11-24T07:04:32Z",
-        "score_type": "views_or_search_rank_heuristic"
-      },
       {
         "title": "Make An Instagram Reel With JUST STILL PHOTOS! Instagram Reel Hack!",
         "url": "https://www.youtube.com/watch?v=6tghjtIUiIs",
@@ -11292,67 +11260,100 @@
         "score": 68.673,
         "score_type": "views_or_search_rank_heuristic",
         "fetched_at": "2026-12-23T12:28:42Z"
+      },
+      {
+        "title": "Testing EVERY TikTok Gadget You Tagged Me In | Viral Ventures!",
+        "url": "https://www.youtube.com/watch?v=A4rmqRqrzcQ",
+        "views": 7850794,
+        "upload_date": null,
+        "rank": 8,
+        "source": "youtube",
+        "score": 7850.794,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-23T13:11:52Z"
+      },
+      {
+        "title": "I Bought Viral Tik Tok Gadgets You Tagged Me In | Viral Ventures",
+        "url": "https://www.youtube.com/watch?v=myzGAuornEA",
+        "views": 2579564,
+        "upload_date": null,
+        "rank": 2,
+        "source": "youtube",
+        "score": 2579.564,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-23T13:11:52Z"
+      },
+      {
+        "title": "110+ CRAZY Amazon Home Gadgets Everyone Is OBSESSED With! *Viral Products 2025*",
+        "url": "https://www.youtube.com/watch?v=8U-xBqU3ut4",
+        "views": 564035,
+        "upload_date": null,
+        "rank": 7,
+        "source": "youtube",
+        "score": 564.035,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-23T13:11:52Z"
+      },
+      {
+        "title": "Bangle box #bangle organiser#bridal bangles#useful product#trending reels",
+        "url": "https://www.youtube.com/watch?v=AOqVXL5bhXM",
+        "views": 77,
+        "upload_date": null,
+        "rank": 9,
+        "source": "youtube",
+        "score": 0.077,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-23T13:11:52Z"
       }
     ],
     "uploaded": [],
     "latest": [
       {
-        "title": "The TikTok Gadgets that went VIRAL",
-        "url": "https://www.youtube.com/watch?v=c_ICXml1tsw",
-        "views": 6517922,
+        "title": "Testing EVERY TikTok Gadget You Tagged Me In | Viral Ventures!",
+        "url": "https://www.youtube.com/watch?v=A4rmqRqrzcQ",
+        "views": 7850794,
+        "upload_date": null,
+        "rank": 8,
+        "source": "youtube",
+        "score": 7850.794,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-23T13:11:52Z"
+      },
+      {
+        "title": "I Bought Viral Tik Tok Gadgets You Tagged Me In | Viral Ventures",
+        "url": "https://www.youtube.com/watch?v=myzGAuornEA",
+        "views": 2579564,
+        "upload_date": null,
+        "rank": 2,
+        "source": "youtube",
+        "score": 2579.564,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-23T13:11:52Z"
+      },
+      {
+        "title": "110+ CRAZY Amazon Home Gadgets Everyone Is OBSESSED With! *Viral Products 2025*",
+        "url": "https://www.youtube.com/watch?v=8U-xBqU3ut4",
+        "views": 564035,
         "upload_date": null,
         "rank": 7,
         "source": "youtube",
-        "score": 6517.922,
+        "score": 564.035,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-23T12:28:42Z"
+        "fetched_at": "2026-12-23T13:11:52Z"
       },
       {
-        "title": "Can I Find The BEST Tiny Gadget?",
-        "url": "https://www.youtube.com/watch?v=cs0agy2mo24",
-        "views": 4694660,
+        "title": "Bangle box #bangle organiser#bridal bangles#useful product#trending reels",
+        "url": "https://www.youtube.com/watch?v=AOqVXL5bhXM",
+        "views": 77,
         "upload_date": null,
-        "rank": 3,
+        "rank": 9,
         "source": "youtube",
-        "score": 4694.66,
+        "score": 0.077,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-23T12:28:42Z"
-      },
-      {
-        "title": "17 Coolest Amazon Gadgets You've Never Seen Before",
-        "url": "https://www.youtube.com/watch?v=Wq3Kxdcrnvc",
-        "views": 658241,
-        "upload_date": null,
-        "rank": 4,
-        "source": "youtube",
-        "score": 658.241,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-23T12:28:42Z"
-      },
-      {
-        "title": "100+ Cool & Popular Amazon Gadgets Everyone Will Want in 2026! *Viral Products*",
-        "url": "https://www.youtube.com/watch?v=EKemnn-pPQQ",
-        "views": 153442,
-        "upload_date": null,
-        "rank": 1,
-        "source": "youtube",
-        "score": 153.442,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-23T12:28:42Z"
-      },
-      {
-        "title": "If You Say WOW, You Lose 😱🔥 Oddly Satisfying",
-        "url": "https://www.youtube.com/watch?v=FrLRHf9ZgIk",
-        "views": 68673,
-        "upload_date": null,
-        "rank": 0,
-        "source": "youtube",
-        "score": 68.673,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-23T12:28:42Z"
+        "fetched_at": "2026-12-23T13:11:52Z"
       }
     ],
-    "updated_at": "2026-12-23T12:28:42Z",
+    "updated_at": "2026-12-23T13:11:52Z",
     "source_counts": {
       "youtube": 30
     },
@@ -11360,66 +11361,6 @@
   },
   "podcast-summary": {
     "suggested": [
-      {
-        "title": "How to Stop Feeding the Negative Energy in Your Life (Do This Instead) | Esther Abraham-Hicks",
-        "url": "https://www.youtube.com/watch?v=CdoE9wOqzx0",
-        "views": 1318353,
-        "upload_date": null,
-        "duration": 5898,
-        "rank": 12,
-        "source": "youtube",
-        "score": 1318.353,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-10T06:54:26Z"
-      },
-      {
-        "title": "The Business Lessons I Learned From Scaling Major Startups | Varun Jha | FO598 Raj Shamani",
-        "url": "https://www.youtube.com/watch?v=jrb8kR-Uw7c",
-        "views": 356963,
-        "upload_date": null,
-        "duration": 8757,
-        "rank": 14,
-        "source": "youtube",
-        "score": 356.963,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-10T06:54:26Z"
-      },
-      {
-        "title": "Kailash Parvat Ke Wo Rahasya Jo Koi Nahi Jaanta | w/ Giresh Kulkarni | TAMS 353",
-        "url": "https://www.youtube.com/watch?v=36C9q3k0JB8",
-        "views": 82248,
-        "upload_date": null,
-        "duration": 5219,
-        "rank": 2,
-        "source": "youtube",
-        "score": 82.248,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-10T06:54:26Z"
-      },
-      {
-        "title": "TOP Harvard Scientist : GOD vs AI 🤯 - Quantum AI & Consciousness Special | Dr. Mrittunjoy | TRS",
-        "url": "https://www.youtube.com/watch?v=7jmJszp7ifA",
-        "views": 71760,
-        "upload_date": null,
-        "duration": 6679,
-        "rank": 5,
-        "source": "youtube",
-        "score": 71.76,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-10T06:54:26Z"
-      },
-      {
-        "title": "कलयुग में Tantra-Mantra और Black Magic का सच! घर के बाहर मांगने वालों से सावधान? | Ansh Pandit",
-        "url": "https://www.youtube.com/watch?v=oz0H-3RVWfw",
-        "views": 60317,
-        "upload_date": null,
-        "duration": 2480,
-        "rank": 14,
-        "source": "youtube",
-        "score": 60.317,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-10T06:54:26Z"
-      },
       {
         "title": "India's Parliament Heist: What's Really Going On Behind Delimitation Bill 2026? | Ankit Avasthi Sir",
         "url": "https://www.youtube.com/watch?v=1-AY7D26L_o",
@@ -13759,72 +13700,132 @@
         "score": 17.909,
         "score_type": "views_or_search_rank_heuristic",
         "fetched_at": "2026-12-23T12:28:49Z"
+      },
+      {
+        "title": "Akshat Gupta On His Son's Return, Kailash Mystery & Vault B Secrets | Decipher with Ashutosh EP02",
+        "url": "https://www.youtube.com/watch?v=Yv9N5Av1-VE",
+        "views": 35202,
+        "upload_date": null,
+        "duration": 5381,
+        "rank": 12,
+        "source": "youtube",
+        "score": 35.202,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-23T13:11:59Z"
+      },
+      {
+        "title": "2027 के 5 Business Ideas | हर बिज़नेस से कमाओ लाखो में Ft. Kartik Dhiman",
+        "url": "https://www.youtube.com/watch?v=oBHf4a1B1NA",
+        "views": 14900,
+        "upload_date": null,
+        "duration": 2106,
+        "rank": 7,
+        "source": "youtube",
+        "score": 14.9,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-23T13:11:59Z"
+      },
+      {
+        "title": "Team को Manage नहीं, Lead करना सीखो! | Leadership Secrets | Amar Choudhary x Chitresh Soni",
+        "url": "https://www.youtube.com/watch?v=dhL4RWEF59M",
+        "views": 12374,
+        "upload_date": null,
+        "duration": 4615,
+        "rank": 4,
+        "source": "youtube",
+        "score": 12.374,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-23T13:11:59Z"
+      },
+      {
+        "title": "Indian Businessman in Dubai Reveals His Wealth Mindset | Hindi Podcast",
+        "url": "https://www.youtube.com/watch?v=A1iUK0Sc-sc",
+        "views": 5095,
+        "upload_date": null,
+        "duration": 4435,
+        "rank": 9,
+        "source": "youtube",
+        "score": 5.095,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-23T13:11:59Z"
+      },
+      {
+        "title": "जो भी होता है अच्छे के लिए होता है | Best Motivational Speech | Hindi Quotes #motivation",
+        "url": "https://www.youtube.com/watch?v=niVoPO-5s78",
+        "views": 4708,
+        "upload_date": null,
+        "duration": 3094,
+        "rank": 6,
+        "source": "youtube",
+        "score": 4.708,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-23T13:11:59Z"
       }
     ],
     "uploaded": [],
     "latest": [
       {
-        "title": "403 सीटों का गणित! Yogi की सीटें घटेंगी? Akhilesh जीतेंगे ? UP में माहौल क्या है? Podcast Wala 213",
-        "url": "https://www.youtube.com/watch?v=Y7782XzFWeY",
-        "views": 639224,
+        "title": "Akshat Gupta On His Son's Return, Kailash Mystery & Vault B Secrets | Decipher with Ashutosh EP02",
+        "url": "https://www.youtube.com/watch?v=Yv9N5Av1-VE",
+        "views": 35202,
         "upload_date": null,
-        "duration": 5580,
-        "rank": 13,
-        "source": "youtube",
-        "score": 639.224,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-23T12:28:49Z"
-      },
-      {
-        "title": "Why Stampede Break Out When Dawood Entered Hotel? ! Ft/ Aziz Malik W/ Vivek Agrawal",
-        "url": "https://www.youtube.com/watch?v=uIv0b-3ktWs",
-        "views": 171464,
-        "upload_date": null,
-        "duration": 2939,
+        "duration": 5381,
         "rank": 12,
         "source": "youtube",
-        "score": 171.464,
+        "score": 35.202,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-23T12:28:49Z"
+        "fetched_at": "2026-12-23T13:11:59Z"
       },
       {
-        "title": "Ashwin Kaushal on Zee Horror Show, Ramsay Brothers, Real Ghost Stories & Life After Death | Podcast",
-        "url": "https://www.youtube.com/watch?v=TmB-DjTE6nI",
-        "views": 144853,
+        "title": "2027 के 5 Business Ideas | हर बिज़नेस से कमाओ लाखो में Ft. Kartik Dhiman",
+        "url": "https://www.youtube.com/watch?v=oBHf4a1B1NA",
+        "views": 14900,
         "upload_date": null,
-        "duration": 4337,
-        "rank": 10,
+        "duration": 2106,
+        "rank": 7,
         "source": "youtube",
-        "score": 144.853,
+        "score": 14.9,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-23T12:28:49Z"
+        "fetched_at": "2026-12-23T13:11:59Z"
       },
       {
-        "title": "NEVER SKIP A NASEERUDDIN SHAH VIDEO | ALL STARS 2026 | BE A MAN, YAAR! |",
-        "url": "https://www.youtube.com/watch?v=4aO_UWZBOKA",
-        "views": 54792,
+        "title": "Team को Manage नहीं, Lead करना सीखो! | Leadership Secrets | Amar Choudhary x Chitresh Soni",
+        "url": "https://www.youtube.com/watch?v=dhL4RWEF59M",
+        "views": 12374,
         "upload_date": null,
-        "duration": 4465,
-        "rank": 14,
+        "duration": 4615,
+        "rank": 4,
         "source": "youtube",
-        "score": 54.792,
+        "score": 12.374,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-23T12:28:49Z"
+        "fetched_at": "2026-12-23T13:11:59Z"
       },
       {
-        "title": "Kavyal Sedanni Podcast: रावण भी एक महान शिक्षक था? जानिए Dark Guru की सच्चाई | Ashutosh Rana",
-        "url": "https://www.youtube.com/watch?v=clZVc46Q8cc",
-        "views": 17909,
+        "title": "Indian Businessman in Dubai Reveals His Wealth Mindset | Hindi Podcast",
+        "url": "https://www.youtube.com/watch?v=A1iUK0Sc-sc",
+        "views": 5095,
         "upload_date": null,
-        "duration": 5191,
+        "duration": 4435,
         "rank": 9,
         "source": "youtube",
-        "score": 17.909,
+        "score": 5.095,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-23T12:28:49Z"
+        "fetched_at": "2026-12-23T13:11:59Z"
+      },
+      {
+        "title": "जो भी होता है अच्छे के लिए होता है | Best Motivational Speech | Hindi Quotes #motivation",
+        "url": "https://www.youtube.com/watch?v=niVoPO-5s78",
+        "views": 4708,
+        "upload_date": null,
+        "duration": 3094,
+        "rank": 6,
+        "source": "youtube",
+        "score": 4.708,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-23T13:11:59Z"
       }
     ],
-    "updated_at": "2026-12-23T12:28:49Z",
+    "updated_at": "2026-12-23T13:11:59Z",
     "source_counts": {
       "youtube": 60
     },
@@ -13832,66 +13833,6 @@
   },
   "documentary": {
     "suggested": [
-      {
-        "title": "Is Bacche Ko Kamzor Samajhkar Bahut Badi Galti Kar Di (INSTITUTE 2025 MOVIE EXPLAINED IN HINDI URDU",
-        "url": "https://www.youtube.com/watch?v=QqEc9_ugi7g",
-        "views": 1035375,
-        "upload_date": null,
-        "duration": 2243,
-        "rank": 3,
-        "source": "youtube",
-        "score": 1035.375,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-10T06:54:33Z"
-      },
-      {
-        "title": "Love In India Full Hindi Movie | Divya Dwivedi, Ranajit Mohanty, Rituparna Sen, Drama Romantic Movie",
-        "url": "https://www.youtube.com/watch?v=g-Mcmztu09k",
-        "views": 536849,
-        "upload_date": null,
-        "duration": 4268,
-        "rank": 6,
-        "source": "youtube",
-        "score": 536.849,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-10T06:54:33Z"
-      },
-      {
-        "title": "Operation Trishul: Unmasking the Biggest Conspiracy Against India | Ajit Doval Secret Mission",
-        "url": "https://www.youtube.com/watch?v=yvQEDKS2DAY",
-        "views": 401824,
-        "upload_date": null,
-        "duration": 1202,
-        "rank": 9,
-        "source": "youtube",
-        "score": 401.824,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-10T06:54:33Z"
-      },
-      {
-        "title": "The Ambani Files: Beyond the Public Image | A Film by Sabeer Bhatia (Watch Before It Gets Deleted)",
-        "url": "https://www.youtube.com/watch?v=Xmfrqb7DmF4",
-        "views": 251074,
-        "upload_date": null,
-        "duration": 4432,
-        "rank": 8,
-        "source": "youtube",
-        "score": 251.074,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-10T06:54:33Z"
-      },
-      {
-        "title": "Sirf 2 Saal Ka Bacha 10 Saal Tak Akela Maut Ke Is Sunsan Registan Mein Kaise Zinda Raha! ",
-        "url": "https://www.youtube.com/watch?v=7mZKImOcqwY",
-        "views": 197516,
-        "upload_date": null,
-        "duration": 1374,
-        "rank": 10,
-        "source": "youtube",
-        "score": 197.516,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-10T06:54:33Z"
-      },
       {
         "title": "How Hitler Became a DICTATOR? | Two-Thirds Majority in Parliament | Dhruv Rathee",
         "url": "https://www.youtube.com/watch?v=HWMCbNsEhBk",
@@ -16231,72 +16172,132 @@
         "score": 3.809,
         "score_type": "views_or_search_rank_heuristic",
         "fetched_at": "2026-12-23T12:28:56Z"
+      },
+      {
+        "title": "Roman Empire का पतन कैसे हुआ? | The Fall of the Roman Empire Explained | Alif Laila 282",
+        "url": "https://www.youtube.com/watch?v=3ok56CxR2pM",
+        "views": 295496,
+        "upload_date": null,
+        "duration": 2268,
+        "rank": 4,
+        "source": "youtube",
+        "score": 295.496,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-23T13:12:06Z"
+      },
+      {
+        "title": "How Adani Became So Rich || The Rise of Adani",
+        "url": "https://www.youtube.com/watch?v=7LCagTqWgKQ",
+        "views": 234707,
+        "upload_date": null,
+        "duration": 1406,
+        "rank": 13,
+        "source": "youtube",
+        "score": 234.707,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-23T13:12:06Z"
+      },
+      {
+        "title": "The Battle of Galwan | The Night That Changed Everything | Hindi Documentary",
+        "url": "https://www.youtube.com/watch?v=teKTZg4PO7Q",
+        "views": 595,
+        "upload_date": null,
+        "duration": 2163,
+        "rank": 12,
+        "source": "youtube",
+        "score": 0.595,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-23T13:12:06Z"
+      },
+      {
+        "title": "FBI Bhi Nahi Dhoond Paayi Is Aadmi Ko | D.B. Cooper Documentary",
+        "url": "https://www.youtube.com/watch?v=YmXVEDpx7oc",
+        "views": 533,
+        "upload_date": null,
+        "duration": 1209,
+        "rank": 12,
+        "source": "youtube",
+        "score": 0.533,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-23T13:12:06Z"
+      },
+      {
+        "title": "How The Universe Works🪐Full Seasons | Season 8 Episode 08 | Monsters of the Milky Way | #1080P",
+        "url": "https://www.youtube.com/watch?v=xAsG4L4cCIQ",
+        "views": 456,
+        "upload_date": null,
+        "duration": 6560,
+        "rank": 5,
+        "source": "youtube",
+        "score": 0.456,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-23T13:12:06Z"
       }
     ],
     "uploaded": [],
     "latest": [
       {
-        "title": "Ottoman Empire: Kafes सिस्टम क्या था और क्यों बनाया गया?",
-        "url": "https://www.youtube.com/watch?v=SQR8Q43wYPk",
-        "views": 27301,
+        "title": "Roman Empire का पतन कैसे हुआ? | The Fall of the Roman Empire Explained | Alif Laila 282",
+        "url": "https://www.youtube.com/watch?v=3ok56CxR2pM",
+        "views": 295496,
         "upload_date": null,
-        "duration": 1212,
-        "rank": 5,
-        "source": "youtube",
-        "score": 27.301,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-23T12:28:56Z"
-      },
-      {
-        "title": "Wonder - [ Hindi Documentary ] ll Wildlife Documentary In Hindi ll",
-        "url": "https://www.youtube.com/watch?v=HdDtZnl4M_E",
-        "views": 6745,
-        "upload_date": null,
-        "duration": 2694,
-        "rank": 13,
-        "source": "youtube",
-        "score": 6.745,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-23T12:28:56Z"
-      },
-      {
-        "title": "Operation Hornet: The Mysterious Story of Lahore 1987 | Full Hindi Documentary",
-        "url": "https://www.youtube.com/watch?v=tvTXgJNviXU",
-        "views": 5470,
-        "upload_date": null,
-        "duration": 1375,
-        "rank": 12,
-        "source": "youtube",
-        "score": 5.47,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-23T12:28:56Z"
-      },
-      {
-        "title": "What Really Happened to Netaji? | Subhas Chandra Bose Documentary in Hindi",
-        "url": "https://www.youtube.com/watch?v=vqqxaJJmTE8",
-        "views": 3843,
-        "upload_date": null,
-        "duration": 1218,
+        "duration": 2268,
         "rank": 4,
         "source": "youtube",
-        "score": 3.843,
+        "score": 295.496,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-23T12:28:56Z"
+        "fetched_at": "2026-12-23T13:12:06Z"
       },
       {
-        "title": "रेगिस्तान में फेक दिए 20 करोड़ मिटटी की गोलियां इसके बाद जो हुआ किसी ने सोचा न था |Ankit Awasthi Sir",
-        "url": "https://www.youtube.com/watch?v=21m0jxzNGUM",
-        "views": 3809,
+        "title": "How Adani Became So Rich || The Rise of Adani",
+        "url": "https://www.youtube.com/watch?v=7LCagTqWgKQ",
+        "views": 234707,
         "upload_date": null,
-        "duration": 1204,
-        "rank": 10,
+        "duration": 1406,
+        "rank": 13,
         "source": "youtube",
-        "score": 3.809,
+        "score": 234.707,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-23T12:28:56Z"
+        "fetched_at": "2026-12-23T13:12:06Z"
+      },
+      {
+        "title": "The Battle of Galwan | The Night That Changed Everything | Hindi Documentary",
+        "url": "https://www.youtube.com/watch?v=teKTZg4PO7Q",
+        "views": 595,
+        "upload_date": null,
+        "duration": 2163,
+        "rank": 12,
+        "source": "youtube",
+        "score": 0.595,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-23T13:12:06Z"
+      },
+      {
+        "title": "FBI Bhi Nahi Dhoond Paayi Is Aadmi Ko | D.B. Cooper Documentary",
+        "url": "https://www.youtube.com/watch?v=YmXVEDpx7oc",
+        "views": 533,
+        "upload_date": null,
+        "duration": 1209,
+        "rank": 12,
+        "source": "youtube",
+        "score": 0.533,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-23T13:12:06Z"
+      },
+      {
+        "title": "How The Universe Works🪐Full Seasons | Season 8 Episode 08 | Monsters of the Milky Way | #1080P",
+        "url": "https://www.youtube.com/watch?v=xAsG4L4cCIQ",
+        "views": 456,
+        "upload_date": null,
+        "duration": 6560,
+        "rank": 5,
+        "source": "youtube",
+        "score": 0.456,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-23T13:12:06Z"
       }
     ],
-    "updated_at": "2026-12-23T12:28:56Z",
+    "updated_at": "2026-12-23T13:12:06Z",
     "source_counts": {
       "youtube": 60
     },
