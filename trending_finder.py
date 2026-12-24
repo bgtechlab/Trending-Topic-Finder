@@ -84,7 +84,7 @@ RECENCY_DAYS = 3  # kitne purane videos tak consider karna hai
 TELEGRAM_BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN")
 TELEGRAM_CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID")
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY")  # optional
-GEMINI_MODEL = "gemini-3.6-flash"
+GEMINI_MODELS = ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-3.6-flash"]
 
 TELEGRAM_API = f"https://api.telegram.org/bot{TELEGRAM_BOT_TOKEN}"
 
@@ -331,10 +331,6 @@ def gemini_scores(topics, niche_label):
     Fail hone par khali dict, tab heuristic scoring chalti hai."""
     if not GEMINI_API_KEY or not topics:
         return {}
-    url = (
-        "https://generativelanguage.googleapis.com/v1beta/models/"
-        f"{GEMINI_MODEL}:generateContent"
-    )
     listing = "\n".join(f"{i}. {t['title']}" for i, t in enumerate(topics))
     prompt = (
         f"Channel niche: {niche_label}\n"
@@ -348,15 +344,16 @@ def gemini_scores(topics, niche_label):
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {"responseMimeType": "application/json"},
     }
-    for attempt in range(3):
+    for attempt, model in enumerate(GEMINI_MODELS):
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
         try:
             resp = requests.post(
                 url, json=payload, timeout=90,
                 headers={"x-goog-api-key": GEMINI_API_KEY},
             )
             if resp.status_code != 200:
-                print(f"[gemini] status {resp.status_code}: {resp.text[:300]}")
-                if resp.status_code not in (429, 500, 502, 503, 504):
+                print(f"[gemini] {model} status {resp.status_code}: {resp.text[:300]}")
+                if resp.status_code not in (404, 429, 500, 502, 503, 504):
                     return {}
             else:
                 text = resp.json()["candidates"][0]["content"]["parts"][0]["text"]
@@ -364,12 +361,12 @@ def gemini_scores(topics, niche_label):
                     int(k): max(0.0, min(10.0, float(v)))
                     for k, v in json.loads(text).items()
                 }
-                print(f"[gemini] {niche_label} -> {len(scores)} topics scored")
+                print(f"[gemini] {niche_label} -> {len(scores)} topics scored ({model})")
                 return scores
         except Exception as e:
-            print(f"[gemini] attempt {attempt + 1} failed: {e}")
-        if attempt < 2:
-            time.sleep(20 * (attempt + 1))
+            print(f"[gemini] {model} failed: {e}")
+        if attempt < len(GEMINI_MODELS) - 1:
+            time.sleep(5)
     return {}
 
 
