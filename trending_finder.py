@@ -76,6 +76,10 @@ CHANNELS = {
     },
 }
 
+# Sirf in channels ki list banti hai. Baaki band hain — chalu karne ke liye
+# unki key yahan jod do.
+ENABLED_CHANNELS = {"sg-news-automation"}
+
 HISTORY_FILE = "history.json"
 TOP_N = 5
 SEEN_LIMIT = 2000  # competitor ke itne purane URL yaad rakhne hain
@@ -425,6 +429,8 @@ def update_performance_log(history):
     """History mein saved purani uploaded videos ke views refresh karna,
     taaki pata chale kaunsi category best chal rahi hai."""
     for channel, entries in history.items():
+        if channel not in ENABLED_CHANNELS:
+            continue
         for entry in entries.get("uploaded", []):
             views = track_uploaded_video_performance(entry["url"])
             if views is not None:
@@ -437,6 +443,8 @@ def best_performing_category(history):
     agli baar usko priority mil sake."""
     scores = {}
     for channel, entries in history.items():
+        if channel not in ENABLED_CHANNELS:
+            continue
         total = sum(e.get("latest_views", 0) for e in entries.get("uploaded", []))
         scores[channel] = total
     if not scores:
@@ -486,6 +494,8 @@ def main():
     history = load_history()
 
     for channel_key, cfg in CHANNELS.items():
+        if channel_key not in ENABLED_CHANNELS:
+            continue
         used_titles = {
             e["title"].strip().lower()
             for e in history.get(channel_key, {}).get("suggested", [])

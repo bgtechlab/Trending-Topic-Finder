@@ -1,5 +1,7 @@
 # Trending Topic Finder — 5 Channels (Telegram + GitHub, No Paid API)
 
+> **Abhi sirf SG News (`sg-news-automation`) chalu hai.** Baaki channels `trending_finder.py` ke `ENABLED_CHANNELS` se band hain.
+
 ## Ye kya karta hai
 - 5 channels (sg-news-automation, tech-review-bot, bg-auto-job-bot,
   history-facts-bot, reels-bot) ke liye har din trending topics dhoondta hai
