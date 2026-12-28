@@ -2,61 +2,6 @@
   "sg-news-automation": {
     "suggested": [
       {
-        "title": "Brisbane Heat v Sydney Sixers | Match 2 Highlights | #BBL16",
-        "url": "https://www.youtube.com/watch?v=uZbK-NSFiuI",
-        "views": 1874387,
-        "upload_date": null,
-        "rank": 1,
-        "source": "youtube",
-        "score": 1874.387,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-16T00:31:12Z"
-      },
-      {
-        "title": "Sydney Sixers vs Brisbane Heat BBL Match 2 Full Highlights 2026 | Big Bash League 2026",
-        "url": "https://www.youtube.com/watch?v=HZr6-4b9-sk",
-        "views": 152265,
-        "upload_date": null,
-        "rank": 9,
-        "source": "youtube",
-        "score": 152.265,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-16T00:31:12Z"
-      },
-      {
-        "title": "Ind Vs SL 1st ODI Match Highlights 2026 | India Vs Sri Lanka Highlights",
-        "url": "https://www.youtube.com/watch?v=z0DGdhYLhYc",
-        "views": 124275,
-        "upload_date": null,
-        "rank": 4,
-        "source": "youtube",
-        "score": 124.275,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-16T00:31:12Z"
-      },
-      {
-        "title": "IPL 2027 Auction Full Details | Where to Watch Free | Channels | Remaining Purse | Players | Live",
-        "url": "https://www.youtube.com/watch?v=d8PSFa1_CEw",
-        "views": 62947,
-        "upload_date": null,
-        "rank": 7,
-        "source": "youtube",
-        "score": 62.947,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-16T00:31:12Z"
-      },
-      {
-        "title": "IPL Auction : Free Live Stream | Channel | OTT | RCB | CSK | MI | JioHotStar | Sony",
-        "url": "https://www.youtube.com/watch?v=esphFfnBQw8",
-        "views": 56457,
-        "upload_date": null,
-        "rank": 3,
-        "source": "youtube",
-        "score": 56.457,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-16T00:31:12Z"
-      },
-      {
         "title": "🔴IPL MOCK AUCTION: IPL vs PSL, WHATS HAPPENING? BROOK 46 CR, MARCO PSL, MORE PULL OUTS?",
         "url": "https://www.youtube.com/watch?v=y8M7BCys5eE",
         "views": 263902,
@@ -2200,67 +2145,122 @@
         "score": 98.972,
         "score_type": "views_or_search_rank_heuristic",
         "fetched_at": "2026-12-28T01:32:57Z"
+      },
+      {
+        "title": "IND vs SL 3rdd T20 Highlights 2026 | 3rdd T20 India vs Sri Lanka 2026 Highlights GC5 #indvssl3rdt20 ",
+        "url": "https://www.youtube.com/watch?v=t4gfWlkz_T8",
+        "views": 437335,
+        "upload_date": null,
+        "rank": 8,
+        "source": "youtube",
+        "score": 437.335,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-28T12:30:46Z"
+      },
+      {
+        "title": "FANS Won't Take Their Eyes Off the TV for SOORYAVANSHI's BATTING, Everyone Wants to Watch Every B...",
+        "url": "https://www.youtube.com/watch?v=CId_07FutcY",
+        "views": 100343,
+        "upload_date": null,
+        "rank": 2,
+        "source": "youtube",
+        "score": 100.343,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-28T12:30:46Z"
+      },
+      {
+        "title": "Vaibhav Sooryavanshi - Mohammed Siraj ने Sri Lanka को उड़ाया | Match Report | India | T20",
+        "url": "https://www.youtube.com/watch?v=nvRhxaWIliE",
+        "views": 98781,
+        "upload_date": null,
+        "rank": 1,
+        "source": "youtube",
+        "score": 98.781,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-28T12:30:46Z"
+      },
+      {
+        "title": "India Innings Highlights | India vs Sri Lanka, 3rd T20I | Sri Lanka tour of India, 2026",
+        "url": "https://www.youtube.com/watch?v=ZKQ0CIjEG_g",
+        "views": 79666,
+        "upload_date": null,
+        "rank": 3,
+        "source": "youtube",
+        "score": 79.666,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-28T12:30:46Z"
+      },
+      {
+        "title": "T20 में Team India कैसे खूंखार, 5 बड़े फैसलों से हाहाकार | Gambhir | Sooryavanshi | Siraj | Abhishek",
+        "url": "https://www.youtube.com/watch?v=DhxYb3lPPE0",
+        "views": 75725,
+        "upload_date": null,
+        "rank": 9,
+        "source": "youtube",
+        "score": 75.725,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-28T12:30:46Z"
       }
     ],
     "uploaded": [],
     "latest": [
       {
-        "title": "Melbourne Renegades vs Sydney Thunder BBL Match 14 Full Highlights 2026 | Big Bash League 2026-27",
-        "url": "https://www.youtube.com/watch?v=ib5yQaSGZH0",
-        "views": 261988,
-        "upload_date": null,
-        "rank": 2,
-        "source": "youtube",
-        "score": 261.988,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-28T01:32:57Z"
-      },
-      {
-        "title": "🔴IND VS SL: VAIBHAV-IYER-TILAK wipe out SL, IND ends 2026 with a SERIES WHITEWASH",
-        "url": "https://www.youtube.com/watch?v=_A6LrPNxpio",
-        "views": 175926,
-        "upload_date": null,
-        "rank": 2,
-        "source": "youtube",
-        "score": 175.926,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-28T01:32:57Z"
-      },
-      {
-        "title": "🔴LIVE: IND vs SL 3rd T20I Pune | India vs Sri Lanka | Vaibhav Sooryavanshi | Ishan Kishan",
-        "url": "https://www.youtube.com/watch?v=-463mL5cA30",
-        "views": 165763,
+        "title": "IND vs SL 3rdd T20 Highlights 2026 | 3rdd T20 India vs Sri Lanka 2026 Highlights GC5 #indvssl3rdt20 ",
+        "url": "https://www.youtube.com/watch?v=t4gfWlkz_T8",
+        "views": 437335,
         "upload_date": null,
         "rank": 8,
         "source": "youtube",
-        "score": 165.763,
+        "score": 437.335,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-28T01:32:57Z"
+        "fetched_at": "2026-12-28T12:30:46Z"
       },
       {
-        "title": "Mustafizur Rahman SNUBS IPL 2027! Bangladesh Star Withdraws After KKR Controversy | IPL News",
-        "url": "https://www.youtube.com/watch?v=vQJqHr-Yohc",
-        "views": 108428,
+        "title": "FANS Won't Take Their Eyes Off the TV for SOORYAVANSHI's BATTING, Everyone Wants to Watch Every B...",
+        "url": "https://www.youtube.com/watch?v=CId_07FutcY",
+        "views": 100343,
+        "upload_date": null,
+        "rank": 2,
+        "source": "youtube",
+        "score": 100.343,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-28T12:30:46Z"
+      },
+      {
+        "title": "Vaibhav Sooryavanshi - Mohammed Siraj ने Sri Lanka को उड़ाया | Match Report | India | T20",
+        "url": "https://www.youtube.com/watch?v=nvRhxaWIliE",
+        "views": 98781,
         "upload_date": null,
         "rank": 1,
         "source": "youtube",
-        "score": 108.428,
+        "score": 98.781,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-28T01:32:57Z"
+        "fetched_at": "2026-12-28T12:30:46Z"
       },
       {
-        "title": "🔴VIKRANT GUPTA MATCH REPORT: Can Vaibhav Sooryavanshi Change World Cricket? Dube as 5th Bowler?",
-        "url": "https://www.youtube.com/watch?v=YNEL50YrYnU",
-        "views": 98972,
+        "title": "India Innings Highlights | India vs Sri Lanka, 3rd T20I | Sri Lanka tour of India, 2026",
+        "url": "https://www.youtube.com/watch?v=ZKQ0CIjEG_g",
+        "views": 79666,
         "upload_date": null,
-        "rank": 0,
+        "rank": 3,
         "source": "youtube",
-        "score": 98.972,
+        "score": 79.666,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-28T01:32:57Z"
+        "fetched_at": "2026-12-28T12:30:46Z"
+      },
+      {
+        "title": "T20 में Team India कैसे खूंखार, 5 बड़े फैसलों से हाहाकार | Gambhir | Sooryavanshi | Siraj | Abhishek",
+        "url": "https://www.youtube.com/watch?v=DhxYb3lPPE0",
+        "views": 75725,
+        "upload_date": null,
+        "rank": 9,
+        "source": "youtube",
+        "score": 75.725,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-28T12:30:46Z"
       }
     ],
-    "updated_at": "2026-12-28T01:32:57Z",
+    "updated_at": "2026-12-28T12:30:46Z",
     "source_counts": {
       "youtube": 40
     },
@@ -2302,7 +2302,8 @@
       "https://www.youtube.com/watch?v=gvM4rBWMgps",
       "https://www.youtube.com/watch?v=90gWJp3GsS8",
       "https://www.youtube.com/watch?v=Sw0cXNXqb_w",
-      "https://www.youtube.com/watch?v=AfoX8y4UhFs"
+      "https://www.youtube.com/watch?v=AfoX8y4UhFs",
+      "https://www.youtube.com/watch?v=DvMO_QIiE40"
     ]
   },
   "tech-review-bot": {
