@@ -2,61 +2,6 @@
   "sg-news-automation": {
     "suggested": [
       {
-        "title": "India vs Sri Lanka 2nd ODI Match | SL vs IND Match Last 10 Ball Highlight | Rohit Sharma",
-        "url": "https://www.youtube.com/watch?v=KvpNwtCEXJc",
-        "views": 1275843,
-        "upload_date": null,
-        "rank": 9,
-        "source": "youtube",
-        "score": 1275.843,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-16T08:04:17Z"
-      },
-      {
-        "title": "Big breaking news from Goa. IPL auction",
-        "url": "https://www.youtube.com/watch?v=nFXYPLUW0x8",
-        "views": 100483,
-        "upload_date": null,
-        "rank": 6,
-        "source": "youtube",
-        "score": 100.483,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-16T08:04:17Z"
-      },
-      {
-        "title": "🔴 IPL BREAKING: Liam Livingstone Retires From IPL, Rs. 6 Crore Added To CSK’s Purse",
-        "url": "https://www.youtube.com/watch?v=MOoaPI0fZ6A",
-        "views": 66630,
-        "upload_date": null,
-        "rank": 6,
-        "source": "youtube",
-        "score": 66.63,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-16T08:04:17Z"
-      },
-      {
-        "title": "Ind Vs SL 1st ODI Match Full Highlights 2026 | India Vs Sri Lanka Highlights",
-        "url": "https://www.youtube.com/watch?v=DnsUSVcfFaE",
-        "views": 54950,
-        "upload_date": null,
-        "rank": 4,
-        "source": "youtube",
-        "score": 54.95,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-16T08:04:17Z"
-      },
-      {
-        "title": "Sri Lanka vs Australia | Women's ODI Highlights | Fox Cricket",
-        "url": "https://www.youtube.com/watch?v=ovEHVBvBtnI",
-        "views": 48662,
-        "upload_date": null,
-        "rank": 8,
-        "source": "youtube",
-        "score": 48.662,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-16T08:04:17Z"
-      },
-      {
         "title": "IPL MINI AUCTION LIVE: SOLD| UNSOLD| TOP PICK| IPL LIVE | News24 Sports",
         "url": "https://www.youtube.com/watch?v=2GM5WNeZP7c",
         "views": 71480,
@@ -2200,67 +2145,122 @@
         "score": 422.193,
         "score_type": "views_or_search_rank_heuristic",
         "fetched_at": "2026-12-29T10:18:35Z"
+      },
+      {
+        "title": "Australia v New Zealand 2026-27 | Third Test | Day Four Highlights",
+        "url": "https://www.youtube.com/watch?v=-y2CuOAOBiY",
+        "views": 755938,
+        "upload_date": null,
+        "rank": 0,
+        "source": "youtube",
+        "score": 755.938,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-29T12:30:36Z"
+      },
+      {
+        "title": "Highlights | FORTUNE VS SEVEN RINGS | 8th Match | D3 Trophy 2026-27 | T Sports",
+        "url": "https://www.youtube.com/watch?v=CQRdv7QjGK4",
+        "views": 313916,
+        "upload_date": null,
+        "rank": 8,
+        "source": "youtube",
+        "score": 313.916,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-29T12:30:36Z"
+      },
+      {
+        "title": "🔴TODAY'S AGENDA: Has IND CRICKET found its next SUPERSTAR in VAIBHAV? After T20, is it now time f...",
+        "url": "https://www.youtube.com/watch?v=am5nZ0Fms-g",
+        "views": 183562,
+        "upload_date": null,
+        "rank": 3,
+        "source": "youtube",
+        "score": 183.562,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-29T12:30:36Z"
+      },
+      {
+        "title": "Pak Media Crying on Vaibhav Sooryavanshi 66(25) vs SL | Shoaib Akhtar crying | IND vs SL 3rd T20",
+        "url": "https://www.youtube.com/watch?v=KXh0RjiQXt8",
+        "views": 134048,
+        "upload_date": null,
+        "rank": 8,
+        "source": "youtube",
+        "score": 134.048,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-29T12:30:36Z"
+      },
+      {
+        "title": "Blundell's century puts Black Caps in control at MCG | 7NEWS",
+        "url": "https://www.youtube.com/watch?v=iHIJZMDxgbY",
+        "views": 118047,
+        "upload_date": null,
+        "rank": 9,
+        "source": "youtube",
+        "score": 118.047,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-29T12:30:36Z"
       }
     ],
     "uploaded": [],
     "latest": [
       {
-        "title": "Brook Shines With 114* & Buttler Hits 80 | Highlights - England v Sri Lanka | 1st Vitality IT20 2026",
-        "url": "https://www.youtube.com/watch?v=l5eF0-1NpjQ",
-        "views": 5918988,
+        "title": "Australia v New Zealand 2026-27 | Third Test | Day Four Highlights",
+        "url": "https://www.youtube.com/watch?v=-y2CuOAOBiY",
+        "views": 755938,
         "upload_date": null,
-        "rank": 9,
+        "rank": 0,
         "source": "youtube",
-        "score": 5918.988,
+        "score": 755.938,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-29T10:18:35Z"
+        "fetched_at": "2026-12-29T12:30:36Z"
       },
       {
-        "title": "मैन ऑफ द मैच बनकर रो पड़े Vaibhav लेकिन Siraj के पैर छुकर अवॉर्ड देकर जो कहा सुनकर करोगे सलाम",
-        "url": "https://www.youtube.com/watch?v=KLxeiJmuQK4",
-        "views": 1689206,
-        "upload_date": null,
-        "rank": 4,
-        "source": "youtube",
-        "score": 1689.206,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-29T10:18:35Z"
-      },
-      {
-        "title": "Brisbane Heat v Adelaide Strikers | Match 15 Highlights | #BBL16",
-        "url": "https://www.youtube.com/watch?v=JpXFC6nk2kc",
-        "views": 903728,
+        "title": "Highlights | FORTUNE VS SEVEN RINGS | 8th Match | D3 Trophy 2026-27 | T Sports",
+        "url": "https://www.youtube.com/watch?v=CQRdv7QjGK4",
+        "views": 313916,
         "upload_date": null,
         "rank": 8,
         "source": "youtube",
-        "score": 903.728,
+        "score": 313.916,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-29T10:18:35Z"
+        "fetched_at": "2026-12-29T12:30:36Z"
       },
       {
-        "title": "IPL 2027 All Teams Released Players List | सभी 10 टीमों की CONFIRMED लिस्ट | बड़े खिलाड़ी OUT! ",
-        "url": "https://www.youtube.com/watch?v=9TPWUzjOC5E",
-        "views": 448381,
+        "title": "🔴TODAY'S AGENDA: Has IND CRICKET found its next SUPERSTAR in VAIBHAV? After T20, is it now time f...",
+        "url": "https://www.youtube.com/watch?v=am5nZ0Fms-g",
+        "views": 183562,
         "upload_date": null,
-        "rank": 2,
+        "rank": 3,
         "source": "youtube",
-        "score": 448.381,
+        "score": 183.562,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-29T10:18:35Z"
+        "fetched_at": "2026-12-29T12:30:36Z"
       },
       {
-        "title": "RCB-CSK SHOCKING Releases? 👀 5 Teams Released Players - Part 1 | IPL 2027 Release List | Cric Point",
-        "url": "https://www.youtube.com/watch?v=_hXLIvEVJUE",
-        "views": 422193,
+        "title": "Pak Media Crying on Vaibhav Sooryavanshi 66(25) vs SL | Shoaib Akhtar crying | IND vs SL 3rd T20",
+        "url": "https://www.youtube.com/watch?v=KXh0RjiQXt8",
+        "views": 134048,
         "upload_date": null,
-        "rank": 6,
+        "rank": 8,
         "source": "youtube",
-        "score": 422.193,
+        "score": 134.048,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-29T10:18:35Z"
+        "fetched_at": "2026-12-29T12:30:36Z"
+      },
+      {
+        "title": "Blundell's century puts Black Caps in control at MCG | 7NEWS",
+        "url": "https://www.youtube.com/watch?v=iHIJZMDxgbY",
+        "views": 118047,
+        "upload_date": null,
+        "rank": 9,
+        "source": "youtube",
+        "score": 118.047,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-29T12:30:36Z"
       }
     ],
-    "updated_at": "2026-12-29T10:18:35Z",
+    "updated_at": "2026-12-29T12:30:36Z",
     "source_counts": {
       "youtube": 40
     },
