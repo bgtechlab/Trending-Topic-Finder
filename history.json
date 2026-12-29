@@ -2,61 +2,6 @@
   "sg-news-automation": {
     "suggested": [
       {
-        "title": "Mitchell Marsh Chooses PSL Over IPL || Wasim Akram's Reaction",
-        "url": "https://www.youtube.com/watch?v=3hyBPXLF12I",
-        "views": 146855,
-        "upload_date": null,
-        "rank": 7,
-        "source": "youtube",
-        "score": 146.855,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-16T06:24:50Z"
-      },
-      {
-        "title": "India vs Sri Lanka 2nd ODI Highlights | IND vs SL | Highlights | Today Highlight | Vaibhav | Rohit",
-        "url": "https://www.youtube.com/watch?v=UW1MW0KVsco",
-        "views": 136604,
-        "upload_date": null,
-        "rank": 4,
-        "source": "youtube",
-        "score": 136.604,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-16T06:24:50Z"
-      },
-      {
-        "title": "कप्तान Gill ने टीम बदल डाली दूसरे ODI की प्लेइंग XI तो स्टार प्लेयर की एंट्री तो दो की छुट्टी",
-        "url": "https://www.youtube.com/watch?v=l9ch7bYkcIM",
-        "views": 63737,
-        "upload_date": null,
-        "rank": 9,
-        "source": "youtube",
-        "score": 63.737,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-16T06:24:50Z"
-      },
-      {
-        "title": "Pakistan W Vs West Indies W 1st ODI Match Highlights 2026 | Pak Vs Sa Highlights",
-        "url": "https://www.youtube.com/watch?v=ikXDangXCRI",
-        "views": 61519,
-        "upload_date": null,
-        "rank": 7,
-        "source": "youtube",
-        "score": 61.519,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-16T06:24:50Z"
-      },
-      {
-        "title": "Cricbuzz Live: IPL 2027 Auction Special | Who will land Ben Stokes? Who will be the costliest buy?",
-        "url": "https://www.youtube.com/watch?v=mV225lm8nyg",
-        "views": 61272,
-        "upload_date": null,
-        "rank": 6,
-        "source": "youtube",
-        "score": 61.272,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-16T06:24:50Z"
-      },
-      {
         "title": "India vs Sri Lanka 2nd ODI Match | SL vs IND Match Last 10 Ball Highlight | Rohit Sharma",
         "url": "https://www.youtube.com/watch?v=KvpNwtCEXJc",
         "views": 1275843,
@@ -2200,67 +2145,122 @@
         "score": 196.392,
         "score_type": "views_or_search_rank_heuristic",
         "fetched_at": "2026-12-29T00:30:44Z"
+      },
+      {
+        "title": "Brook Shines With 114* & Buttler Hits 80 | Highlights - England v Sri Lanka | 1st Vitality IT20 2026",
+        "url": "https://www.youtube.com/watch?v=l5eF0-1NpjQ",
+        "views": 5918988,
+        "upload_date": null,
+        "rank": 9,
+        "source": "youtube",
+        "score": 5918.988,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-29T10:18:35Z"
+      },
+      {
+        "title": "मैन ऑफ द मैच बनकर रो पड़े Vaibhav लेकिन Siraj के पैर छुकर अवॉर्ड देकर जो कहा सुनकर करोगे सलाम",
+        "url": "https://www.youtube.com/watch?v=KLxeiJmuQK4",
+        "views": 1689206,
+        "upload_date": null,
+        "rank": 4,
+        "source": "youtube",
+        "score": 1689.206,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-29T10:18:35Z"
+      },
+      {
+        "title": "Brisbane Heat v Adelaide Strikers | Match 15 Highlights | #BBL16",
+        "url": "https://www.youtube.com/watch?v=JpXFC6nk2kc",
+        "views": 903728,
+        "upload_date": null,
+        "rank": 8,
+        "source": "youtube",
+        "score": 903.728,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-29T10:18:35Z"
+      },
+      {
+        "title": "IPL 2027 All Teams Released Players List | सभी 10 टीमों की CONFIRMED लिस्ट | बड़े खिलाड़ी OUT! ",
+        "url": "https://www.youtube.com/watch?v=9TPWUzjOC5E",
+        "views": 448381,
+        "upload_date": null,
+        "rank": 2,
+        "source": "youtube",
+        "score": 448.381,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-29T10:18:35Z"
+      },
+      {
+        "title": "RCB-CSK SHOCKING Releases? 👀 5 Teams Released Players - Part 1 | IPL 2027 Release List | Cric Point",
+        "url": "https://www.youtube.com/watch?v=_hXLIvEVJUE",
+        "views": 422193,
+        "upload_date": null,
+        "rank": 6,
+        "source": "youtube",
+        "score": 422.193,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-29T10:18:35Z"
       }
     ],
     "uploaded": [],
     "latest": [
       {
-        "title": "Pakistan Break T20I Chase Record! | Full Highlights | Pakistan vs West Indies | 3rd T20I | MR1H",
-        "url": "https://www.youtube.com/watch?v=Q-ZcidE-L80",
-        "views": 4842669,
-        "upload_date": null,
-        "rank": 4,
-        "source": "youtube",
-        "score": 4842.669,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-29T00:30:44Z"
-      },
-      {
-        "title": "Australia v New Zealand 2026-27 | Third Test | Day Three Highlights",
-        "url": "https://www.youtube.com/watch?v=Ig0sZHlx0Uc",
-        "views": 2538219,
-        "upload_date": null,
-        "rank": 1,
-        "source": "youtube",
-        "score": 2538.219,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-29T00:30:44Z"
-      },
-      {
-        "title": "England vs Pakistan Only T20I 2006 Highlights | PAK Tour of ENG 2006 | Classic T20 Match 1080p50 FHD",
-        "url": "https://www.youtube.com/watch?v=MRqjxcrD_p8",
-        "views": 716075,
+        "title": "Brook Shines With 114* & Buttler Hits 80 | Highlights - England v Sri Lanka | 1st Vitality IT20 2026",
+        "url": "https://www.youtube.com/watch?v=l5eF0-1NpjQ",
+        "views": 5918988,
         "upload_date": null,
         "rank": 9,
         "source": "youtube",
-        "score": 716.075,
+        "score": 5918.988,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-29T00:30:44Z"
+        "fetched_at": "2026-12-29T10:18:35Z"
       },
       {
-        "title": "India Wins Battle Of Nerves India vs Pakistan  2015 ODI World Cup - Full Match Highlights",
-        "url": "https://www.youtube.com/watch?v=V_rD5bLmMUs",
-        "views": 441343,
+        "title": "मैन ऑफ द मैच बनकर रो पड़े Vaibhav लेकिन Siraj के पैर छुकर अवॉर्ड देकर जो कहा सुनकर करोगे सलाम",
+        "url": "https://www.youtube.com/watch?v=KLxeiJmuQK4",
+        "views": 1689206,
+        "upload_date": null,
+        "rank": 4,
+        "source": "youtube",
+        "score": 1689.206,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-29T10:18:35Z"
+      },
+      {
+        "title": "Brisbane Heat v Adelaide Strikers | Match 15 Highlights | #BBL16",
+        "url": "https://www.youtube.com/watch?v=JpXFC6nk2kc",
+        "views": 903728,
         "upload_date": null,
         "rank": 8,
         "source": "youtube",
-        "score": 441.343,
+        "score": 903.728,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-29T00:30:44Z"
+        "fetched_at": "2026-12-29T10:18:35Z"
       },
       {
-        "title": "India vs Sri Lanka 3rd T20 Full Highlights 2026 | IND VS SL",
-        "url": "https://www.youtube.com/watch?v=CdLwMLyV_sM",
-        "views": 196392,
+        "title": "IPL 2027 All Teams Released Players List | सभी 10 टीमों की CONFIRMED लिस्ट | बड़े खिलाड़ी OUT! ",
+        "url": "https://www.youtube.com/watch?v=9TPWUzjOC5E",
+        "views": 448381,
         "upload_date": null,
         "rank": 2,
         "source": "youtube",
-        "score": 196.392,
+        "score": 448.381,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-29T00:30:44Z"
+        "fetched_at": "2026-12-29T10:18:35Z"
+      },
+      {
+        "title": "RCB-CSK SHOCKING Releases? 👀 5 Teams Released Players - Part 1 | IPL 2027 Release List | Cric Point",
+        "url": "https://www.youtube.com/watch?v=_hXLIvEVJUE",
+        "views": 422193,
+        "upload_date": null,
+        "rank": 6,
+        "source": "youtube",
+        "score": 422.193,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-29T10:18:35Z"
       }
     ],
-    "updated_at": "2026-12-29T00:30:44Z",
+    "updated_at": "2026-12-29T10:18:35Z",
     "source_counts": {
       "youtube": 40
     },
@@ -2304,7 +2304,9 @@
       "https://www.youtube.com/watch?v=Sw0cXNXqb_w",
       "https://www.youtube.com/watch?v=AfoX8y4UhFs",
       "https://www.youtube.com/watch?v=DvMO_QIiE40",
-      "https://www.youtube.com/watch?v=qV6Ydy_LEls"
+      "https://www.youtube.com/watch?v=qV6Ydy_LEls",
+      "https://www.youtube.com/watch?v=1G5KlhM5Qdk",
+      "https://www.youtube.com/watch?v=a5hyBDQrfqM"
     ]
   },
   "tech-review-bot": {
