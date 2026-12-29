@@ -2,61 +2,6 @@
   "sg-news-automation": {
     "suggested": [
       {
-        "title": "🔴IPL MOCK AUCTION: IPL vs PSL, WHATS HAPPENING? BROOK 46 CR, MARCO PSL, MORE PULL OUTS?",
-        "url": "https://www.youtube.com/watch?v=y8M7BCys5eE",
-        "views": 263902,
-        "upload_date": null,
-        "rank": 7,
-        "source": "youtube",
-        "score": 263.902,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-16T01:15:53Z"
-      },
-      {
-        "title": "Vaibhav Sooryavanshi ने बनाया World Record| Team India हारी लेकिन 149 साल में इतिहास बनाया| VHT",
-        "url": "https://www.youtube.com/watch?v=CPB3vpdbl_g",
-        "views": 183550,
-        "upload_date": null,
-        "rank": 7,
-        "source": "youtube",
-        "score": 183.55,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-16T01:15:53Z"
-      },
-      {
-        "title": "IND Vs SL 2nd ODI पर Team India Coach की PC आई! Playing XI, Siraj, Ishan समेत 5 बड़ी बातें बताई",
-        "url": "https://www.youtube.com/watch?v=1LreHVW-NG0",
-        "views": 53713,
-        "upload_date": null,
-        "rank": 0,
-        "source": "youtube",
-        "score": 53.713,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-16T01:15:53Z"
-      },
-      {
-        "title": "Another International Cricketer Snubs IPL and Chooses PSL | Breaking News",
-        "url": "https://www.youtube.com/watch?v=cWdmREIxDQ8",
-        "views": 53638,
-        "upload_date": null,
-        "rank": 6,
-        "source": "youtube",
-        "score": 53.638,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-16T01:15:53Z"
-      },
-      {
-        "title": "🔴| BREAKING: KL RAHUL named NEW CAPTAIN of DELHI CAPITALS, DC makes OFFICIAL ANNOUNCEMENT",
-        "url": "https://www.youtube.com/watch?v=7Tp3hLYipZs",
-        "views": 52468,
-        "upload_date": null,
-        "rank": 1,
-        "source": "youtube",
-        "score": 52.468,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-16T01:15:53Z"
-      },
-      {
         "title": "Mitchell Marsh Chooses PSL Over IPL || Wasim Akram's Reaction",
         "url": "https://www.youtube.com/watch?v=3hyBPXLF12I",
         "views": 146855,
@@ -2200,67 +2145,122 @@
         "score": 75.725,
         "score_type": "views_or_search_rank_heuristic",
         "fetched_at": "2026-12-28T12:30:46Z"
+      },
+      {
+        "title": "Pakistan Break T20I Chase Record! | Full Highlights | Pakistan vs West Indies | 3rd T20I | MR1H",
+        "url": "https://www.youtube.com/watch?v=Q-ZcidE-L80",
+        "views": 4842669,
+        "upload_date": null,
+        "rank": 4,
+        "source": "youtube",
+        "score": 4842.669,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-29T00:30:44Z"
+      },
+      {
+        "title": "Australia v New Zealand 2026-27 | Third Test | Day Three Highlights",
+        "url": "https://www.youtube.com/watch?v=Ig0sZHlx0Uc",
+        "views": 2538219,
+        "upload_date": null,
+        "rank": 1,
+        "source": "youtube",
+        "score": 2538.219,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-29T00:30:44Z"
+      },
+      {
+        "title": "England vs Pakistan Only T20I 2006 Highlights | PAK Tour of ENG 2006 | Classic T20 Match 1080p50 FHD",
+        "url": "https://www.youtube.com/watch?v=MRqjxcrD_p8",
+        "views": 716075,
+        "upload_date": null,
+        "rank": 9,
+        "source": "youtube",
+        "score": 716.075,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-29T00:30:44Z"
+      },
+      {
+        "title": "India Wins Battle Of Nerves India vs Pakistan  2015 ODI World Cup - Full Match Highlights",
+        "url": "https://www.youtube.com/watch?v=V_rD5bLmMUs",
+        "views": 441343,
+        "upload_date": null,
+        "rank": 8,
+        "source": "youtube",
+        "score": 441.343,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-29T00:30:44Z"
+      },
+      {
+        "title": "India vs Sri Lanka 3rd T20 Full Highlights 2026 | IND VS SL",
+        "url": "https://www.youtube.com/watch?v=CdLwMLyV_sM",
+        "views": 196392,
+        "upload_date": null,
+        "rank": 2,
+        "source": "youtube",
+        "score": 196.392,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-29T00:30:44Z"
       }
     ],
     "uploaded": [],
     "latest": [
       {
-        "title": "IND vs SL 3rdd T20 Highlights 2026 | 3rdd T20 India vs Sri Lanka 2026 Highlights GC5 #indvssl3rdt20 ",
-        "url": "https://www.youtube.com/watch?v=t4gfWlkz_T8",
-        "views": 437335,
+        "title": "Pakistan Break T20I Chase Record! | Full Highlights | Pakistan vs West Indies | 3rd T20I | MR1H",
+        "url": "https://www.youtube.com/watch?v=Q-ZcidE-L80",
+        "views": 4842669,
         "upload_date": null,
-        "rank": 8,
+        "rank": 4,
         "source": "youtube",
-        "score": 437.335,
+        "score": 4842.669,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-28T12:30:46Z"
+        "fetched_at": "2026-12-29T00:30:44Z"
       },
       {
-        "title": "FANS Won't Take Their Eyes Off the TV for SOORYAVANSHI's BATTING, Everyone Wants to Watch Every B...",
-        "url": "https://www.youtube.com/watch?v=CId_07FutcY",
-        "views": 100343,
-        "upload_date": null,
-        "rank": 2,
-        "source": "youtube",
-        "score": 100.343,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-28T12:30:46Z"
-      },
-      {
-        "title": "Vaibhav Sooryavanshi - Mohammed Siraj ने Sri Lanka को उड़ाया | Match Report | India | T20",
-        "url": "https://www.youtube.com/watch?v=nvRhxaWIliE",
-        "views": 98781,
+        "title": "Australia v New Zealand 2026-27 | Third Test | Day Three Highlights",
+        "url": "https://www.youtube.com/watch?v=Ig0sZHlx0Uc",
+        "views": 2538219,
         "upload_date": null,
         "rank": 1,
         "source": "youtube",
-        "score": 98.781,
+        "score": 2538.219,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-28T12:30:46Z"
+        "fetched_at": "2026-12-29T00:30:44Z"
       },
       {
-        "title": "India Innings Highlights | India vs Sri Lanka, 3rd T20I | Sri Lanka tour of India, 2026",
-        "url": "https://www.youtube.com/watch?v=ZKQ0CIjEG_g",
-        "views": 79666,
-        "upload_date": null,
-        "rank": 3,
-        "source": "youtube",
-        "score": 79.666,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-28T12:30:46Z"
-      },
-      {
-        "title": "T20 में Team India कैसे खूंखार, 5 बड़े फैसलों से हाहाकार | Gambhir | Sooryavanshi | Siraj | Abhishek",
-        "url": "https://www.youtube.com/watch?v=DhxYb3lPPE0",
-        "views": 75725,
+        "title": "England vs Pakistan Only T20I 2006 Highlights | PAK Tour of ENG 2006 | Classic T20 Match 1080p50 FHD",
+        "url": "https://www.youtube.com/watch?v=MRqjxcrD_p8",
+        "views": 716075,
         "upload_date": null,
         "rank": 9,
         "source": "youtube",
-        "score": 75.725,
+        "score": 716.075,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-28T12:30:46Z"
+        "fetched_at": "2026-12-29T00:30:44Z"
+      },
+      {
+        "title": "India Wins Battle Of Nerves India vs Pakistan  2015 ODI World Cup - Full Match Highlights",
+        "url": "https://www.youtube.com/watch?v=V_rD5bLmMUs",
+        "views": 441343,
+        "upload_date": null,
+        "rank": 8,
+        "source": "youtube",
+        "score": 441.343,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-29T00:30:44Z"
+      },
+      {
+        "title": "India vs Sri Lanka 3rd T20 Full Highlights 2026 | IND VS SL",
+        "url": "https://www.youtube.com/watch?v=CdLwMLyV_sM",
+        "views": 196392,
+        "upload_date": null,
+        "rank": 2,
+        "source": "youtube",
+        "score": 196.392,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-29T00:30:44Z"
       }
     ],
-    "updated_at": "2026-12-28T12:30:46Z",
+    "updated_at": "2026-12-29T00:30:44Z",
     "source_counts": {
       "youtube": 40
     },
@@ -2303,7 +2303,8 @@
       "https://www.youtube.com/watch?v=90gWJp3GsS8",
       "https://www.youtube.com/watch?v=Sw0cXNXqb_w",
       "https://www.youtube.com/watch?v=AfoX8y4UhFs",
-      "https://www.youtube.com/watch?v=DvMO_QIiE40"
+      "https://www.youtube.com/watch?v=DvMO_QIiE40",
+      "https://www.youtube.com/watch?v=qV6Ydy_LEls"
     ]
   },
   "tech-review-bot": {
