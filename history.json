@@ -2,61 +2,6 @@
   "sg-news-automation": {
     "suggested": [
       {
-        "title": "Pakistan Champions vs India Champions 🔥 Full Match Highlights | WCL 2026 #PAKvsIND #Cricket",
-        "url": "https://www.youtube.com/watch?v=3trcEnxmu6Q",
-        "views": 5554141,
-        "upload_date": null,
-        "rank": 6,
-        "source": "youtube",
-        "score": 5554.141,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-17T12:28:12Z"
-      },
-      {
-        "title": "INDIA VS PAKISTAN 5TH ODI 2004 | FULL MATCH HIGHLIGHTS | IND VS PAK | MOST SHOCKING MATCH EVER😱🔥",
-        "url": "https://www.youtube.com/watch?v=nMCJ0vpBZZQ",
-        "views": 3667643,
-        "upload_date": null,
-        "rank": 8,
-        "source": "youtube",
-        "score": 3667.643,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-17T12:28:12Z"
-      },
-      {
-        "title": "INDIA VS PAKISTAN 3RD ODI MATCH 2006 | FULL MATCH HIGHLIGHTS | MOST SHOCKING MATCH EVER🔥😱",
-        "url": "https://www.youtube.com/watch?v=_GA_r2i-7UY",
-        "views": 3624528,
-        "upload_date": null,
-        "rank": 7,
-        "source": "youtube",
-        "score": 3624.528,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-17T12:28:12Z"
-      },
-      {
-        "title": "Brisbane Heat v Sydney Sixers Match Highlights | #BBL15",
-        "url": "https://www.youtube.com/watch?v=gBjUllz0pV0",
-        "views": 2390232,
-        "upload_date": null,
-        "rank": 9,
-        "source": "youtube",
-        "score": 2390.232,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-17T12:28:12Z"
-      },
-      {
-        "title": "IPL Auction 2027 में नहीं बिके ये 7 धुरंधर! हुआ अपमान, करियर खत्म? RCB, MI, CSK, KKR, LSG, RR, RCB",
-        "url": "https://www.youtube.com/watch?v=yuEiyAipUoc",
-        "views": 2240893,
-        "upload_date": null,
-        "rank": 4,
-        "source": "youtube",
-        "score": 2240.893,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-17T12:28:12Z"
-      },
-      {
         "title": "Hobart Hurricanes v Brisbane Heat  | Match 4 Highlights | #BBL16",
         "url": "https://www.youtube.com/watch?v=pcpKEr5IxcI",
         "views": 1125738,
@@ -2200,67 +2145,122 @@
         "score": 220.429,
         "score_type": "views_or_search_rank_heuristic",
         "fetched_at": "2026-12-30T12:53:30Z"
+      },
+      {
+        "title": "Stephen Fleming pulls no punches on England's performance against South Africa",
+        "url": "https://www.youtube.com/watch?v=olNKQCnoMGU",
+        "views": 203058,
+        "upload_date": null,
+        "rank": 0,
+        "source": "youtube",
+        "score": 203.058,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-30T13:31:20Z"
+      },
+      {
+        "title": "Main Buddha Ho Gaya Hun Isiliye PSL Mein Gaya | Mitchell Marsh statement Pak Roya | ",
+        "url": "https://www.youtube.com/watch?v=JNLIrHU0s0Y",
+        "views": 152567,
+        "upload_date": null,
+        "rank": 3,
+        "source": "youtube",
+        "score": 152.567,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-30T13:31:20Z"
+      },
+      {
+        "title": "Team India Full 2027 Cricket Schedule | Asia Cup World Cup | Pakistan | Australia | England",
+        "url": "https://www.youtube.com/watch?v=dmg0ZE_0NT8",
+        "views": 112761,
+        "upload_date": null,
+        "rank": 4,
+        "source": "youtube",
+        "score": 112.761,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-30T13:31:20Z"
+      },
+      {
+        "title": "Australia Vs New Zealand 3rd Test Match Day 5 Highlights 2026 | AUS Vs NZ",
+        "url": "https://www.youtube.com/watch?v=6_46lRLbk30",
+        "views": 97503,
+        "upload_date": null,
+        "rank": 4,
+        "source": "youtube",
+        "score": 97.503,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-30T13:31:20Z"
+      },
+      {
+        "title": "Andhra Pradesh: Local Cricket Team Returning From Karnataka Meets With Accident; Six Killed | WION",
+        "url": "https://www.youtube.com/watch?v=M4qRvBRzyQc",
+        "views": 70017,
+        "upload_date": null,
+        "rank": 1,
+        "source": "youtube",
+        "score": 70.017,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-30T13:31:20Z"
       }
     ],
     "uploaded": [],
     "latest": [
       {
-        "title": "Australia v New Zealand 2026-27 | Third Test | Day Five Highlights",
-        "url": "https://www.youtube.com/watch?v=dCzySheNYe8",
-        "views": 1059971,
+        "title": "Stephen Fleming pulls no punches on England's performance against South Africa",
+        "url": "https://www.youtube.com/watch?v=olNKQCnoMGU",
+        "views": 203058,
         "upload_date": null,
-        "rank": 2,
+        "rank": 0,
         "source": "youtube",
-        "score": 1059.971,
+        "score": 203.058,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-30T12:53:30Z"
+        "fetched_at": "2026-12-30T13:31:20Z"
       },
       {
-        "title": "Hobart Hurricanes v Melbourne Stars | Match 16 Highlights | #BBL16",
-        "url": "https://www.youtube.com/watch?v=iDoJ2owl98k",
-        "views": 801996,
+        "title": "Main Buddha Ho Gaya Hun Isiliye PSL Mein Gaya | Mitchell Marsh statement Pak Roya | ",
+        "url": "https://www.youtube.com/watch?v=JNLIrHU0s0Y",
+        "views": 152567,
+        "upload_date": null,
+        "rank": 3,
+        "source": "youtube",
+        "score": 152.567,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-30T13:31:20Z"
+      },
+      {
+        "title": "Team India Full 2027 Cricket Schedule | Asia Cup World Cup | Pakistan | Australia | England",
+        "url": "https://www.youtube.com/watch?v=dmg0ZE_0NT8",
+        "views": 112761,
         "upload_date": null,
         "rank": 4,
         "source": "youtube",
-        "score": 801.996,
+        "score": 112.761,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-30T12:53:30Z"
+        "fetched_at": "2026-12-30T13:31:20Z"
       },
       {
-        "title": "Pak media crying Vaibhav Sooryavanshi 66 Runs Off 25 Balls 7 Sixes | IND vs SL 3rd T20",
-        "url": "https://www.youtube.com/watch?v=_SclywtuVs8",
-        "views": 357113,
+        "title": "Australia Vs New Zealand 3rd Test Match Day 5 Highlights 2026 | AUS Vs NZ",
+        "url": "https://www.youtube.com/watch?v=6_46lRLbk30",
+        "views": 97503,
         "upload_date": null,
-        "rank": 5,
+        "rank": 4,
         "source": "youtube",
-        "score": 357.113,
+        "score": 97.503,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-30T12:53:30Z"
+        "fetched_at": "2026-12-30T13:31:20Z"
       },
       {
-        "title": "\"England were awful today!\" | Reaction after South Africa level the series",
-        "url": "https://www.youtube.com/watch?v=s24h_FqQymQ",
-        "views": 259749,
+        "title": "Andhra Pradesh: Local Cricket Team Returning From Karnataka Meets With Accident; Six Killed | WION",
+        "url": "https://www.youtube.com/watch?v=M4qRvBRzyQc",
+        "views": 70017,
         "upload_date": null,
-        "rank": 6,
+        "rank": 1,
         "source": "youtube",
-        "score": 259.749,
+        "score": 70.017,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-30T12:53:30Z"
-      },
-      {
-        "title": "India women vs south Africa women 2nd T20 Full Match Highlights 2026",
-        "url": "https://www.youtube.com/watch?v=lCm5qWiT2Z0",
-        "views": 220429,
-        "upload_date": null,
-        "rank": 5,
-        "source": "youtube",
-        "score": 220.429,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-30T12:53:30Z"
+        "fetched_at": "2026-12-30T13:31:20Z"
       }
     ],
-    "updated_at": "2026-12-30T12:53:30Z",
+    "updated_at": "2026-12-30T13:31:20Z",
     "source_counts": {
       "youtube": 40
     },
@@ -2308,7 +2308,8 @@
       "https://www.youtube.com/watch?v=1G5KlhM5Qdk",
       "https://www.youtube.com/watch?v=a5hyBDQrfqM",
       "https://www.youtube.com/watch?v=GMCELWRTmaA",
-      "https://www.youtube.com/watch?v=B4W8nSqHJO4"
+      "https://www.youtube.com/watch?v=B4W8nSqHJO4",
+      "https://www.youtube.com/watch?v=kaGO8y6jKjM"
     ]
   },
   "tech-review-bot": {
