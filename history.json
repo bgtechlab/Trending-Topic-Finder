@@ -2,61 +2,6 @@
   "sg-news-automation": {
     "suggested": [
       {
-        "title": "🔴INDIA VS SRI LANKA 2ND ODI LIVE: ROHIT SAVED INDIA – EXPOSED?JEET KE BHI HARA INDIA! #indvssl",
-        "url": "https://www.youtube.com/watch?v=rPI9pd66P3c",
-        "views": 1807881,
-        "upload_date": null,
-        "rank": 2,
-        "source": "youtube",
-        "score": 1807.881,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-17T00:28:13Z"
-      },
-      {
-        "title": "🔴IND VS SL: Hail ROHIT, Hail INDIA, BUMRAH-SIRAJ lead INDIA's comeback, SERIES 1-1 | 2nd ODI",
-        "url": "https://www.youtube.com/watch?v=wOqeYW7bKhg",
-        "views": 590478,
-        "upload_date": null,
-        "rank": 5,
-        "source": "youtube",
-        "score": 590.478,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-17T00:28:13Z"
-      },
-      {
-        "title": "India vs Sri Lanka 2nd ODI 2026 Match Highlights | Ind Vs SL 2nd ODI Highlights",
-        "url": "https://www.youtube.com/watch?v=AVIUZGuwmLc",
-        "views": 488809,
-        "upload_date": null,
-        "rank": 9,
-        "source": "youtube",
-        "score": 488.809,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-17T00:28:13Z"
-      },
-      {
-        "title": "India vs Sri Lanka 2nd ODI Match Full Highlights 2026 | Ind Vs SL 2nd ODI Highlights",
-        "url": "https://www.youtube.com/watch?v=6aAVM-mv3wg",
-        "views": 454926,
-        "upload_date": null,
-        "rank": 2,
-        "source": "youtube",
-        "score": 454.926,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-17T00:28:13Z"
-      },
-      {
-        "title": "🔴IND vs SL: ROHIT'S DOMINATING 179, BUT COULDN'T CROSS 400, BOWLERS DON'T LET THEM CHASE IT NOW |",
-        "url": "https://www.youtube.com/watch?v=pdIdEo4LvDw",
-        "views": 441815,
-        "upload_date": null,
-        "rank": 8,
-        "source": "youtube",
-        "score": 441.815,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-17T00:28:13Z"
-      },
-      {
         "title": "Pakistan Champions vs India Champions 🔥 Full Match Highlights | WCL 2026 #PAKvsIND #Cricket",
         "url": "https://www.youtube.com/watch?v=3trcEnxmu6Q",
         "views": 5554141,
@@ -2200,67 +2145,122 @@
         "score": 92.854,
         "score_type": "views_or_search_rank_heuristic",
         "fetched_at": "2026-12-30T00:28:13Z"
+      },
+      {
+        "title": "Australia v New Zealand 2026-27 | Third Test | Day Five Highlights",
+        "url": "https://www.youtube.com/watch?v=dCzySheNYe8",
+        "views": 1059971,
+        "upload_date": null,
+        "rank": 2,
+        "source": "youtube",
+        "score": 1059.971,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-30T12:53:30Z"
+      },
+      {
+        "title": "Hobart Hurricanes v Melbourne Stars | Match 16 Highlights | #BBL16",
+        "url": "https://www.youtube.com/watch?v=iDoJ2owl98k",
+        "views": 801996,
+        "upload_date": null,
+        "rank": 4,
+        "source": "youtube",
+        "score": 801.996,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-30T12:53:30Z"
+      },
+      {
+        "title": "Pak media crying Vaibhav Sooryavanshi 66 Runs Off 25 Balls 7 Sixes | IND vs SL 3rd T20",
+        "url": "https://www.youtube.com/watch?v=_SclywtuVs8",
+        "views": 357113,
+        "upload_date": null,
+        "rank": 5,
+        "source": "youtube",
+        "score": 357.113,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-30T12:53:30Z"
+      },
+      {
+        "title": "\"England were awful today!\" | Reaction after South Africa level the series",
+        "url": "https://www.youtube.com/watch?v=s24h_FqQymQ",
+        "views": 259749,
+        "upload_date": null,
+        "rank": 6,
+        "source": "youtube",
+        "score": 259.749,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-30T12:53:30Z"
+      },
+      {
+        "title": "India women vs south Africa women 2nd T20 Full Match Highlights 2026",
+        "url": "https://www.youtube.com/watch?v=lCm5qWiT2Z0",
+        "views": 220429,
+        "upload_date": null,
+        "rank": 5,
+        "source": "youtube",
+        "score": 220.429,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-30T12:53:30Z"
       }
     ],
     "uploaded": [],
     "latest": [
       {
-        "title": "Vaibhav broke down in tears after being named Man of the Match, but you’ll salute him after heari...",
-        "url": "https://www.youtube.com/watch?v=KLxeiJmuQK4",
-        "views": 1709609,
+        "title": "Australia v New Zealand 2026-27 | Third Test | Day Five Highlights",
+        "url": "https://www.youtube.com/watch?v=dCzySheNYe8",
+        "views": 1059971,
         "upload_date": null,
-        "rank": 7,
+        "rank": 2,
         "source": "youtube",
-        "score": 1709.609,
+        "score": 1059.971,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-30T00:28:13Z"
+        "fetched_at": "2026-12-30T12:53:30Z"
       },
       {
-        "title": "Cricket Field Accident! Pakistani Cricketer Suffers Facial Fracture While Attempting a Catch",
-        "url": "https://www.youtube.com/watch?v=uju6Js29M1E",
-        "views": 161540,
+        "title": "Hobart Hurricanes v Melbourne Stars | Match 16 Highlights | #BBL16",
+        "url": "https://www.youtube.com/watch?v=iDoJ2owl98k",
+        "views": 801996,
         "upload_date": null,
         "rank": 4,
         "source": "youtube",
-        "score": 161.54,
+        "score": 801.996,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-30T00:28:13Z"
+        "fetched_at": "2026-12-30T12:53:30Z"
       },
       {
-        "title": "England Vs South Africa 2nd Test Match Day 4 Full Highlights 2026 | SA VS ENG 2026",
-        "url": "https://www.youtube.com/watch?v=RdwXSJymMds",
-        "views": 142987,
+        "title": "Pak media crying Vaibhav Sooryavanshi 66 Runs Off 25 Balls 7 Sixes | IND vs SL 3rd T20",
+        "url": "https://www.youtube.com/watch?v=_SclywtuVs8",
+        "views": 357113,
         "upload_date": null,
-        "rank": 4,
+        "rank": 5,
         "source": "youtube",
-        "score": 142.987,
+        "score": 357.113,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-30T00:28:13Z"
+        "fetched_at": "2026-12-30T12:53:30Z"
       },
       {
-        "title": "England Vs South Africa 2nd Test Match Day 4 Full Highlights 2026 | ENG Vs SA",
-        "url": "https://www.youtube.com/watch?v=dQj45fMmwx4",
-        "views": 127115,
+        "title": "\"England were awful today!\" | Reaction after South Africa level the series",
+        "url": "https://www.youtube.com/watch?v=s24h_FqQymQ",
+        "views": 259749,
         "upload_date": null,
-        "rank": 0,
+        "rank": 6,
         "source": "youtube",
-        "score": 127.115,
+        "score": 259.749,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-30T00:28:13Z"
+        "fetched_at": "2026-12-30T12:53:30Z"
       },
       {
-        "title": "🚨 IND vs SL Series 2026 😱 Gambhir की छुट्टी? Hardik IPL से OUT? Shocking News! | #Akashvani",
-        "url": "https://www.youtube.com/watch?v=HcMtkDPmGxA",
-        "views": 92854,
+        "title": "India women vs south Africa women 2nd T20 Full Match Highlights 2026",
+        "url": "https://www.youtube.com/watch?v=lCm5qWiT2Z0",
+        "views": 220429,
         "upload_date": null,
-        "rank": 9,
+        "rank": 5,
         "source": "youtube",
-        "score": 92.854,
+        "score": 220.429,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-30T00:28:13Z"
+        "fetched_at": "2026-12-30T12:53:30Z"
       }
     ],
-    "updated_at": "2026-12-30T00:28:13Z",
+    "updated_at": "2026-12-30T12:53:30Z",
     "source_counts": {
       "youtube": 40
     },
@@ -2307,7 +2307,8 @@
       "https://www.youtube.com/watch?v=qV6Ydy_LEls",
       "https://www.youtube.com/watch?v=1G5KlhM5Qdk",
       "https://www.youtube.com/watch?v=a5hyBDQrfqM",
-      "https://www.youtube.com/watch?v=GMCELWRTmaA"
+      "https://www.youtube.com/watch?v=GMCELWRTmaA",
+      "https://www.youtube.com/watch?v=B4W8nSqHJO4"
     ]
   },
   "tech-review-bot": {
