@@ -2,61 +2,6 @@
   "sg-news-automation": {
     "suggested": [
       {
-        "title": "IPL MINI AUCTION LIVE: SOLD| UNSOLD| TOP PICK| IPL LIVE | News24 Sports",
-        "url": "https://www.youtube.com/watch?v=2GM5WNeZP7c",
-        "views": 71480,
-        "upload_date": null,
-        "rank": 9,
-        "source": "youtube",
-        "score": 71.48,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-16T12:31:05Z"
-      },
-      {
-        "title": "Matthews Dominates T20 Series | West Indies v Pakistan Highlights",
-        "url": "https://www.youtube.com/watch?v=KQ3NY5amG2U",
-        "views": 69859,
-        "upload_date": null,
-        "rank": 7,
-        "source": "youtube",
-        "score": 69.859,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-16T12:31:05Z"
-      },
-      {
-        "title": "Pak media shocked Mitchell Marsh 232 Crore PSL Deal Harry Brook $10 Million Offer | IPL vs PSL 2026",
-        "url": "https://www.youtube.com/watch?v=ABd-3p2z3Co",
-        "views": 39496,
-        "upload_date": null,
-        "rank": 3,
-        "source": "youtube",
-        "score": 39.496,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-16T12:31:05Z"
-      },
-      {
-        "title": "IND vs SL 2nd ODI Match Highlights 2026 | India vs Sri Lanka Highlights",
-        "url": "https://www.youtube.com/watch?v=eTKhzxzXLdw",
-        "views": 36151,
-        "upload_date": null,
-        "rank": 4,
-        "source": "youtube",
-        "score": 36.151,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-16T12:31:05Z"
-      },
-      {
-        "title": "Full Highlights | AUS-W vs SRI-W 1st ODI | Australia Women’s Tour of Sri Lanka 2026 | XAX1U",
-        "url": "https://www.youtube.com/watch?v=a9OTyqYhxmE",
-        "views": 23092,
-        "upload_date": null,
-        "rank": 9,
-        "source": "youtube",
-        "score": 23.092,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-16T12:31:05Z"
-      },
-      {
         "title": "🔴INDIA VS SRI LANKA 2ND ODI LIVE: ROHIT SAVED INDIA – EXPOSED?JEET KE BHI HARA INDIA! #indvssl",
         "url": "https://www.youtube.com/watch?v=rPI9pd66P3c",
         "views": 1807881,
@@ -2200,67 +2145,122 @@
         "score": 118.047,
         "score_type": "views_or_search_rank_heuristic",
         "fetched_at": "2026-12-29T12:30:36Z"
+      },
+      {
+        "title": "Vaibhav broke down in tears after being named Man of the Match, but you’ll salute him after heari...",
+        "url": "https://www.youtube.com/watch?v=KLxeiJmuQK4",
+        "views": 1709609,
+        "upload_date": null,
+        "rank": 7,
+        "source": "youtube",
+        "score": 1709.609,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-30T00:28:13Z"
+      },
+      {
+        "title": "Cricket Field Accident! Pakistani Cricketer Suffers Facial Fracture While Attempting a Catch",
+        "url": "https://www.youtube.com/watch?v=uju6Js29M1E",
+        "views": 161540,
+        "upload_date": null,
+        "rank": 4,
+        "source": "youtube",
+        "score": 161.54,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-30T00:28:13Z"
+      },
+      {
+        "title": "England Vs South Africa 2nd Test Match Day 4 Full Highlights 2026 | SA VS ENG 2026",
+        "url": "https://www.youtube.com/watch?v=RdwXSJymMds",
+        "views": 142987,
+        "upload_date": null,
+        "rank": 4,
+        "source": "youtube",
+        "score": 142.987,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-30T00:28:13Z"
+      },
+      {
+        "title": "England Vs South Africa 2nd Test Match Day 4 Full Highlights 2026 | ENG Vs SA",
+        "url": "https://www.youtube.com/watch?v=dQj45fMmwx4",
+        "views": 127115,
+        "upload_date": null,
+        "rank": 0,
+        "source": "youtube",
+        "score": 127.115,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-30T00:28:13Z"
+      },
+      {
+        "title": "🚨 IND vs SL Series 2026 😱 Gambhir की छुट्टी? Hardik IPL से OUT? Shocking News! | #Akashvani",
+        "url": "https://www.youtube.com/watch?v=HcMtkDPmGxA",
+        "views": 92854,
+        "upload_date": null,
+        "rank": 9,
+        "source": "youtube",
+        "score": 92.854,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-30T00:28:13Z"
       }
     ],
     "uploaded": [],
     "latest": [
       {
-        "title": "Australia v New Zealand 2026-27 | Third Test | Day Four Highlights",
-        "url": "https://www.youtube.com/watch?v=-y2CuOAOBiY",
-        "views": 755938,
+        "title": "Vaibhav broke down in tears after being named Man of the Match, but you’ll salute him after heari...",
+        "url": "https://www.youtube.com/watch?v=KLxeiJmuQK4",
+        "views": 1709609,
+        "upload_date": null,
+        "rank": 7,
+        "source": "youtube",
+        "score": 1709.609,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-30T00:28:13Z"
+      },
+      {
+        "title": "Cricket Field Accident! Pakistani Cricketer Suffers Facial Fracture While Attempting a Catch",
+        "url": "https://www.youtube.com/watch?v=uju6Js29M1E",
+        "views": 161540,
+        "upload_date": null,
+        "rank": 4,
+        "source": "youtube",
+        "score": 161.54,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-30T00:28:13Z"
+      },
+      {
+        "title": "England Vs South Africa 2nd Test Match Day 4 Full Highlights 2026 | SA VS ENG 2026",
+        "url": "https://www.youtube.com/watch?v=RdwXSJymMds",
+        "views": 142987,
+        "upload_date": null,
+        "rank": 4,
+        "source": "youtube",
+        "score": 142.987,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-30T00:28:13Z"
+      },
+      {
+        "title": "England Vs South Africa 2nd Test Match Day 4 Full Highlights 2026 | ENG Vs SA",
+        "url": "https://www.youtube.com/watch?v=dQj45fMmwx4",
+        "views": 127115,
         "upload_date": null,
         "rank": 0,
         "source": "youtube",
-        "score": 755.938,
+        "score": 127.115,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-29T12:30:36Z"
+        "fetched_at": "2026-12-30T00:28:13Z"
       },
       {
-        "title": "Highlights | FORTUNE VS SEVEN RINGS | 8th Match | D3 Trophy 2026-27 | T Sports",
-        "url": "https://www.youtube.com/watch?v=CQRdv7QjGK4",
-        "views": 313916,
-        "upload_date": null,
-        "rank": 8,
-        "source": "youtube",
-        "score": 313.916,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-29T12:30:36Z"
-      },
-      {
-        "title": "🔴TODAY'S AGENDA: Has IND CRICKET found its next SUPERSTAR in VAIBHAV? After T20, is it now time f...",
-        "url": "https://www.youtube.com/watch?v=am5nZ0Fms-g",
-        "views": 183562,
-        "upload_date": null,
-        "rank": 3,
-        "source": "youtube",
-        "score": 183.562,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-29T12:30:36Z"
-      },
-      {
-        "title": "Pak Media Crying on Vaibhav Sooryavanshi 66(25) vs SL | Shoaib Akhtar crying | IND vs SL 3rd T20",
-        "url": "https://www.youtube.com/watch?v=KXh0RjiQXt8",
-        "views": 134048,
-        "upload_date": null,
-        "rank": 8,
-        "source": "youtube",
-        "score": 134.048,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-29T12:30:36Z"
-      },
-      {
-        "title": "Blundell's century puts Black Caps in control at MCG | 7NEWS",
-        "url": "https://www.youtube.com/watch?v=iHIJZMDxgbY",
-        "views": 118047,
+        "title": "🚨 IND vs SL Series 2026 😱 Gambhir की छुट्टी? Hardik IPL से OUT? Shocking News! | #Akashvani",
+        "url": "https://www.youtube.com/watch?v=HcMtkDPmGxA",
+        "views": 92854,
         "upload_date": null,
         "rank": 9,
         "source": "youtube",
-        "score": 118.047,
+        "score": 92.854,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-29T12:30:36Z"
+        "fetched_at": "2026-12-30T00:28:13Z"
       }
     ],
-    "updated_at": "2026-12-29T12:30:36Z",
+    "updated_at": "2026-12-30T00:28:13Z",
     "source_counts": {
       "youtube": 40
     },
@@ -2306,7 +2306,8 @@
       "https://www.youtube.com/watch?v=DvMO_QIiE40",
       "https://www.youtube.com/watch?v=qV6Ydy_LEls",
       "https://www.youtube.com/watch?v=1G5KlhM5Qdk",
-      "https://www.youtube.com/watch?v=a5hyBDQrfqM"
+      "https://www.youtube.com/watch?v=a5hyBDQrfqM",
+      "https://www.youtube.com/watch?v=GMCELWRTmaA"
     ]
   },
   "tech-review-bot": {
