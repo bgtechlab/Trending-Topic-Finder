@@ -2,61 +2,6 @@
   "sg-news-automation": {
     "suggested": [
       {
-        "title": "IPL vs PSL - can there REALLY be a COMPARISON? | Analysis | Jatin Sapru",
-        "url": "https://www.youtube.com/watch?v=s57J_k0odLg",
-        "views": 1316875,
-        "upload_date": null,
-        "rank": 2,
-        "source": "youtube",
-        "score": 1316.875,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-18T12:28:14Z"
-      },
-      {
-        "title": "🔴VIKRANT UNFILTERED EP 56: IPL VS PSL: TO TARGET BCCI, PCB IS BURNING DOWN ITS OWN HOUSE",
-        "url": "https://www.youtube.com/watch?v=RwTvF0Mwfws",
-        "views": 583674,
-        "upload_date": null,
-        "rank": 7,
-        "source": "youtube",
-        "score": 583.674,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-18T12:28:14Z"
-      },
-      {
-        "title": "Dramatic Last-Over Victory! MIE vs DC | Full Match Highlights | ILT20 | Tamasha Sports",
-        "url": "https://www.youtube.com/watch?v=0FFBOV9uN8o",
-        "views": 266339,
-        "upload_date": null,
-        "rank": 0,
-        "source": "youtube",
-        "score": 266.339,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-18T12:28:14Z"
-      },
-      {
-        "title": "KKR’s IPL Auction Review: Nayar explains the Stokes call | Exclusive",
-        "url": "https://www.youtube.com/watch?v=gEsAz9VLCyk",
-        "views": 252135,
-        "upload_date": null,
-        "rank": 1,
-        "source": "youtube",
-        "score": 252.135,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-18T12:28:14Z"
-      },
-      {
-        "title": "India Women Vs South Africa Women 2nd ODI Match Highlights 2026 | IND W Vs SA W Highlights",
-        "url": "https://www.youtube.com/watch?v=c9nZh1D9HQc",
-        "views": 220507,
-        "upload_date": null,
-        "rank": 8,
-        "source": "youtube",
-        "score": 220.507,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-18T12:28:14Z"
-      },
-      {
         "title": "Australia v New Zealand 2026-27 | Second Test | Day Two Highlights",
         "url": "https://www.youtube.com/watch?v=Edx7NOnr8Gc",
         "views": 1881725,
@@ -2200,67 +2145,122 @@
         "score": 117.331,
         "score_type": "views_or_search_rank_heuristic",
         "fetched_at": "2026-12-31T00:28:13Z"
+      },
+      {
+        "title": "Final match highlights: Tendulkar has rated his match winning innings in the final match",
+        "url": "https://www.youtube.com/watch?v=A98J0-C_IpQ",
+        "views": 37467265,
+        "upload_date": null,
+        "rank": 8,
+        "source": "youtube",
+        "score": 37467.265,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-31T12:30:40Z"
+      },
+      {
+        "title": "Pakistan Champions vs India Champions 🔥 Full Match Highlights | WCL 2026 #PAKvsIND #Cricket",
+        "url": "https://www.youtube.com/watch?v=3trcEnxmu6Q",
+        "views": 5561515,
+        "upload_date": null,
+        "rank": 5,
+        "source": "youtube",
+        "score": 5561.515,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-31T12:30:40Z"
+      },
+      {
+        "title": "India vs Sri Lanka 3rd T20 Highlights | IND vs SL 2026",
+        "url": "https://www.youtube.com/watch?v=69QdbCvF-Zw",
+        "views": 1312869,
+        "upload_date": null,
+        "rank": 1,
+        "source": "youtube",
+        "score": 1312.869,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-31T12:30:40Z"
+      },
+      {
+        "title": "Memorable walkout at the G as players selfie with fans! | Australia v NZ Post-Game T3 Day 5",
+        "url": "https://www.youtube.com/watch?v=DZMYCK1dp6Y",
+        "views": 565452,
+        "upload_date": null,
+        "rank": 5,
+        "source": "youtube",
+        "score": 565.452,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-31T12:30:40Z"
+      },
+      {
+        "title": "KKR's Biggest Strength and Weakness: IPL 2027 Edition 🔥",
+        "url": "https://www.youtube.com/watch?v=B5yauGSi4rQ",
+        "views": 306686,
+        "upload_date": null,
+        "rank": 5,
+        "source": "youtube",
+        "score": 306.686,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2026-12-31T12:30:40Z"
       }
     ],
     "uploaded": [],
     "latest": [
       {
-        "title": "Perth Scorchers v Sydney Thunder | Match 17 Highlights | #BBL16",
-        "url": "https://www.youtube.com/watch?v=3hgCZQs1IE8",
-        "views": 735217,
+        "title": "Final match highlights: Tendulkar has rated his match winning innings in the final match",
+        "url": "https://www.youtube.com/watch?v=A98J0-C_IpQ",
+        "views": 37467265,
         "upload_date": null,
-        "rank": 3,
+        "rank": 8,
         "source": "youtube",
-        "score": 735.217,
+        "score": 37467.265,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-31T00:28:13Z"
+        "fetched_at": "2026-12-31T12:30:40Z"
       },
       {
-        "title": "BREAKING NEWS: Irfan Pathan Calls Out Paparazzi After Son Goes Missing In Crowd | India Today",
-        "url": "https://www.youtube.com/watch?v=xE23jpp6Z3Q",
-        "views": 500421,
+        "title": "Pakistan Champions vs India Champions 🔥 Full Match Highlights | WCL 2026 #PAKvsIND #Cricket",
+        "url": "https://www.youtube.com/watch?v=3trcEnxmu6Q",
+        "views": 5561515,
         "upload_date": null,
         "rank": 5,
         "source": "youtube",
-        "score": 500.421,
+        "score": 5561.515,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-31T00:28:13Z"
+        "fetched_at": "2026-12-31T12:30:40Z"
       },
       {
-        "title": "Atherton, Nasser & Wood discuss Day Three and Bedingham's Brilliant 182!",
-        "url": "https://www.youtube.com/watch?v=BzbWuLMV5y4",
-        "views": 197457,
+        "title": "India vs Sri Lanka 3rd T20 Highlights | IND vs SL 2026",
+        "url": "https://www.youtube.com/watch?v=69QdbCvF-Zw",
+        "views": 1312869,
         "upload_date": null,
-        "rank": 7,
+        "rank": 1,
         "source": "youtube",
-        "score": 197.457,
+        "score": 1312.869,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-31T00:28:13Z"
+        "fetched_at": "2026-12-31T12:30:40Z"
       },
       {
-        "title": "🔴VIKRANT UNFILTERED EP 57: T20 WC WIN OR GAMBHIR CONTROVERSY? SPARKS FROM ROKO, IS INDIA READY FO...",
-        "url": "https://www.youtube.com/watch?v=_i0-VAJ66y4",
-        "views": 192102,
+        "title": "Memorable walkout at the G as players selfie with fans! | Australia v NZ Post-Game T3 Day 5",
+        "url": "https://www.youtube.com/watch?v=DZMYCK1dp6Y",
+        "views": 565452,
         "upload_date": null,
-        "rank": 0,
+        "rank": 5,
         "source": "youtube",
-        "score": 192.102,
+        "score": 565.452,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-31T00:28:13Z"
+        "fetched_at": "2026-12-31T12:30:40Z"
       },
       {
-        "title": "WTC POINTS TABLE SCENARIO: AUS-NZ मैच ड्रॉ होने पर रोमांचक हुई रेस| टॉप 4 में कौन कौन?IND | AUS|",
-        "url": "https://www.youtube.com/watch?v=viawGRe0YPk",
-        "views": 117331,
+        "title": "KKR's Biggest Strength and Weakness: IPL 2027 Edition 🔥",
+        "url": "https://www.youtube.com/watch?v=B5yauGSi4rQ",
+        "views": 306686,
         "upload_date": null,
-        "rank": 4,
+        "rank": 5,
         "source": "youtube",
-        "score": 117.331,
+        "score": 306.686,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-31T00:28:13Z"
+        "fetched_at": "2026-12-31T12:30:40Z"
       }
     ],
-    "updated_at": "2026-12-31T00:28:13Z",
+    "updated_at": "2026-12-31T12:30:40Z",
     "source_counts": {
       "youtube": 40
     },
@@ -2309,7 +2309,8 @@
       "https://www.youtube.com/watch?v=a5hyBDQrfqM",
       "https://www.youtube.com/watch?v=GMCELWRTmaA",
       "https://www.youtube.com/watch?v=B4W8nSqHJO4",
-      "https://www.youtube.com/watch?v=kaGO8y6jKjM"
+      "https://www.youtube.com/watch?v=kaGO8y6jKjM",
+      "https://www.youtube.com/watch?v=qTktg0spW10"
     ]
   },
   "tech-review-bot": {
