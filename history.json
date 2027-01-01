@@ -2,61 +2,6 @@
   "sg-news-automation": {
     "suggested": [
       {
-        "title": "Australia v New Zealand 2026-27 | Second Test | Day Three Highlights",
-        "url": "https://www.youtube.com/watch?v=Z0YNlAjEGuM",
-        "views": 1231697,
-        "upload_date": null,
-        "rank": 2,
-        "source": "youtube",
-        "score": 1231.697,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-20T00:28:11Z"
-      },
-      {
-        "title": "I Rated Every IPL 2027 Squad… One Team Got a 6.5/10!",
-        "url": "https://www.youtube.com/watch?v=Zd1fm4qYPvA",
-        "views": 1123505,
-        "upload_date": null,
-        "rank": 4,
-        "source": "youtube",
-        "score": 1123.505,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-20T00:28:11Z"
-      },
-      {
-        "title": "COMPREHENSIVE Auction REVIEW & all PLAYING XIs | Powered by ABSLI | IPL 2027 Auction | Jatin Sapru",
-        "url": "https://www.youtube.com/watch?v=hnNWuPzyaeM",
-        "views": 742805,
-        "upload_date": null,
-        "rank": 8,
-        "source": "youtube",
-        "score": 742.805,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-20T00:28:11Z"
-      },
-      {
-        "title": "🔴Live: India vs Sri Lanka | 3rd ODI | Live Cricket Score & Commentary |",
-        "url": "https://www.youtube.com/watch?v=UrnMLb8zwUc",
-        "views": 707470,
-        "upload_date": null,
-        "rank": 0,
-        "source": "youtube",
-        "score": 707.47,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-20T00:28:11Z"
-      },
-      {
-        "title": "Rohit Captain Debate V/s PR Drama 😳 GG Gill for WC27 or Not 😱 Ind V/s SL 3rd ODI Probable 11",
-        "url": "https://www.youtube.com/watch?v=MSHNMAB6SEQ",
-        "views": 595977,
-        "upload_date": null,
-        "rank": 9,
-        "source": "youtube",
-        "score": 595.977,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-20T00:28:11Z"
-      },
-      {
         "title": "🔴IND VS SL: DOMINATING CENTURIES FROM KING KOHLI AND PRINCE GILL, INDIA CLINCHES SERIES IN STYLE",
         "url": "https://www.youtube.com/watch?v=BNE_q0g2pts",
         "views": 466716,
@@ -2200,67 +2145,122 @@
         "score": 40.974,
         "score_type": "views_or_search_rank_heuristic",
         "fetched_at": "2027-01-01T04:29:29Z"
+      },
+      {
+        "title": "INDIA VS WESTINDIES CHAMPIONS TROPHY 2013 HIGHLIGHTS",
+        "url": "https://www.youtube.com/watch?v=Npl82Y-rufM",
+        "views": 790977,
+        "upload_date": null,
+        "rank": 3,
+        "source": "youtube",
+        "score": 790.977,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2027-01-01T13:43:13Z"
+      },
+      {
+        "title": "SRH NAILED THE IPL AUCTION! 🔥 How Did They Get EVERYTHING RIGHT? #aakashvani",
+        "url": "https://www.youtube.com/watch?v=lvZVwUPfnB0",
+        "views": 261819,
+        "upload_date": null,
+        "rank": 1,
+        "source": "youtube",
+        "score": 261.819,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2027-01-01T13:43:13Z"
+      },
+      {
+        "title": "Melbourne Renegades vs Sydney Sixers BBL Match 19 Highlights 2027 | Big Bash League 2027",
+        "url": "https://www.youtube.com/watch?v=jF7K5TsIArc",
+        "views": 149739,
+        "upload_date": null,
+        "rank": 2,
+        "source": "youtube",
+        "score": 149.739,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2027-01-01T13:43:13Z"
+      },
+      {
+        "title": "🔴GC CONNECT : CSK's BIGGEST BLUNDER BEFORE IPL AUCTION, ELLIS, KHALEEL TRADED, SRH IN PARTY MODE",
+        "url": "https://www.youtube.com/watch?v=vCT0MrHhrQc",
+        "views": 114069,
+        "upload_date": null,
+        "rank": 5,
+        "source": "youtube",
+        "score": 114.069,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2027-01-01T13:43:13Z"
+      },
+      {
+        "title": "UAE Rejects Pakistan and PSL, Kicks Them Out of the Country! | IPL Vs PSL | India Vs Pakistan",
+        "url": "https://www.youtube.com/watch?v=6UPcv0jvJRY",
+        "views": 50038,
+        "upload_date": null,
+        "rank": 0,
+        "source": "youtube",
+        "score": 50.038,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2027-01-01T13:43:13Z"
       }
     ],
     "uploaded": [],
     "latest": [
       {
-        "title": "🔴 Live: IND W vs SA W, 3rd T20I Live Cricket Today, 2026 Series, Live Match Commentary, 1st Inn",
-        "url": "https://www.youtube.com/watch?v=jWwoRuzf-U8",
-        "views": 286002,
+        "title": "INDIA VS WESTINDIES CHAMPIONS TROPHY 2013 HIGHLIGHTS",
+        "url": "https://www.youtube.com/watch?v=Npl82Y-rufM",
+        "views": 790977,
         "upload_date": null,
-        "rank": 9,
+        "rank": 3,
         "source": "youtube",
-        "score": 286.002,
+        "score": 790.977,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2027-01-01T04:29:29Z"
+        "fetched_at": "2027-01-01T13:43:13Z"
       },
       {
-        "title": "India vs Zimbabwe T20 Full Match Highlights 2026 | India vs Zimbabwe Highlights",
-        "url": "https://www.youtube.com/watch?v=o8-KVEl4IJU",
-        "views": 121371,
-        "upload_date": null,
-        "rank": 2,
-        "source": "youtube",
-        "score": 121.371,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2027-01-01T04:29:29Z"
-      },
-      {
-        "title": "Full Match Highlights | KRL vs PTV | President's Cup One-Day 2026–27 | MZY1T",
-        "url": "https://www.youtube.com/watch?v=0Ooj_h0Oy6A",
-        "views": 77752,
-        "upload_date": null,
-        "rank": 8,
-        "source": "youtube",
-        "score": 77.752,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2027-01-01T04:29:29Z"
-      },
-      {
-        "title": "6.6.6.6.6.6.6 और 4 चौके..एक ओवर में 66 रन का रिकॉर्ड| NAMHEY MITTAL| HPCA| VAIBHAV SOORYAVANSHI",
-        "url": "https://www.youtube.com/watch?v=ADwGI9vw2lo",
-        "views": 48373,
-        "upload_date": null,
-        "rank": 0,
-        "source": "youtube",
-        "score": 48.373,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2027-01-01T04:29:29Z"
-      },
-      {
-        "title": "IPL vs PSL: Who Is The Real No. 1 In The Money War?",
-        "url": "https://www.youtube.com/watch?v=TjEQoxpAweA",
-        "views": 40974,
+        "title": "SRH NAILED THE IPL AUCTION! 🔥 How Did They Get EVERYTHING RIGHT? #aakashvani",
+        "url": "https://www.youtube.com/watch?v=lvZVwUPfnB0",
+        "views": 261819,
         "upload_date": null,
         "rank": 1,
         "source": "youtube",
-        "score": 40.974,
+        "score": 261.819,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2027-01-01T04:29:29Z"
+        "fetched_at": "2027-01-01T13:43:13Z"
+      },
+      {
+        "title": "Melbourne Renegades vs Sydney Sixers BBL Match 19 Highlights 2027 | Big Bash League 2027",
+        "url": "https://www.youtube.com/watch?v=jF7K5TsIArc",
+        "views": 149739,
+        "upload_date": null,
+        "rank": 2,
+        "source": "youtube",
+        "score": 149.739,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2027-01-01T13:43:13Z"
+      },
+      {
+        "title": "🔴GC CONNECT : CSK's BIGGEST BLUNDER BEFORE IPL AUCTION, ELLIS, KHALEEL TRADED, SRH IN PARTY MODE",
+        "url": "https://www.youtube.com/watch?v=vCT0MrHhrQc",
+        "views": 114069,
+        "upload_date": null,
+        "rank": 5,
+        "source": "youtube",
+        "score": 114.069,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2027-01-01T13:43:13Z"
+      },
+      {
+        "title": "UAE Rejects Pakistan and PSL, Kicks Them Out of the Country! | IPL Vs PSL | India Vs Pakistan",
+        "url": "https://www.youtube.com/watch?v=6UPcv0jvJRY",
+        "views": 50038,
+        "upload_date": null,
+        "rank": 0,
+        "source": "youtube",
+        "score": 50.038,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2027-01-01T13:43:13Z"
       }
     ],
-    "updated_at": "2027-01-01T04:29:29Z",
+    "updated_at": "2027-01-01T13:43:13Z",
     "source_counts": {
       "youtube": 40
     },
@@ -2312,7 +2312,8 @@
       "https://www.youtube.com/watch?v=kaGO8y6jKjM",
       "https://www.youtube.com/watch?v=qTktg0spW10",
       "https://www.youtube.com/watch?v=CO8KCFxXT3k",
-      "https://www.youtube.com/watch?v=ZuO5XWRseOE"
+      "https://www.youtube.com/watch?v=ZuO5XWRseOE",
+      "https://www.youtube.com/watch?v=2HOV_XePj3Y"
     ]
   },
   "tech-review-bot": {
