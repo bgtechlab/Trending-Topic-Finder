@@ -2,61 +2,6 @@
   "sg-news-automation": {
     "suggested": [
       {
-        "title": "Australia v New Zealand 2026-27 | Second Test | Day Two Highlights",
-        "url": "https://www.youtube.com/watch?v=Edx7NOnr8Gc",
-        "views": 1881725,
-        "upload_date": null,
-        "rank": 0,
-        "source": "youtube",
-        "score": 1881.725,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-19T00:28:10Z"
-      },
-      {
-        "title": "Do RCB even NEED an AUCTION? | Powered by ABSLI | IPL 2027 Auction | Jatin Sapru",
-        "url": "https://www.youtube.com/watch?v=re3owiNGtyc",
-        "views": 480376,
-        "upload_date": null,
-        "rank": 7,
-        "source": "youtube",
-        "score": 480.376,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-19T00:28:10Z"
-      },
-      {
-        "title": "🔴AAJ KA AGENDA: WILL GILL TINKER WITH THE WINNING COMBINATION IN THIS DO-OR-DIE MATCH, KULDEEP IN...",
-        "url": "https://www.youtube.com/watch?v=ybcnMtOCPzM",
-        "views": 166867,
-        "upload_date": null,
-        "rank": 5,
-        "source": "youtube",
-        "score": 166.867,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-19T00:28:10Z"
-      },
-      {
-        "title": "Pak Media Crying on Rohit Sharma 179 vs SL | Back-to-Back ODI Hundreds | IND vs SL 2026",
-        "url": "https://www.youtube.com/watch?v=o9gg1mlppk0",
-        "views": 159327,
-        "upload_date": null,
-        "rank": 4,
-        "source": "youtube",
-        "score": 159.327,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-19T00:28:10Z"
-      },
-      {
-        "title": "Pak media crying Rohit Sharma 179 Runs India Beat Sri Lanka by 96 Runs | IND vs SL 2nd ODI 2026",
-        "url": "https://www.youtube.com/watch?v=TqGdfxrhE6Q",
-        "views": 151209,
-        "upload_date": null,
-        "rank": 8,
-        "source": "youtube",
-        "score": 151.209,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-19T00:28:10Z"
-      },
-      {
         "title": "IPL Auction Review: Who is the real winner? #aakashvani",
         "url": "https://www.youtube.com/watch?v=WAlv3fC6Lkg",
         "views": 718792,
@@ -2200,67 +2145,122 @@
         "score": 306.686,
         "score_type": "views_or_search_rank_heuristic",
         "fetched_at": "2026-12-31T12:30:40Z"
+      },
+      {
+        "title": "IPL 2026 ROAST! (WORST IPL EVER?)",
+        "url": "https://www.youtube.com/watch?v=B-ChqgEzvLU",
+        "views": 926935,
+        "upload_date": null,
+        "rank": 3,
+        "source": "youtube",
+        "score": 926.935,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2027-01-01T00:28:09Z"
+      },
+      {
+        "title": "🔴AAJ KA AGENDA: BEST TEST XI OF 2026, Will there be even one INDIAN in the BEST XI this year?",
+        "url": "https://www.youtube.com/watch?v=gW1Sh6SlvRY",
+        "views": 198241,
+        "upload_date": null,
+        "rank": 9,
+        "source": "youtube",
+        "score": 198.241,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2027-01-01T00:28:09Z"
+      },
+      {
+        "title": "Pak Media Crying on Babar Azam 7(33) Out in Domestic | Basit Ali Reaction on Babar Azam Failure",
+        "url": "https://www.youtube.com/watch?v=2rIEUs6SsDA",
+        "views": 141219,
+        "upload_date": null,
+        "rank": 3,
+        "source": "youtube",
+        "score": 141.219,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2027-01-01T00:28:09Z"
+      },
+      {
+        "title": "Exclusive: Shami says he has no regret and he’s not angry with anyone over India snub",
+        "url": "https://www.youtube.com/watch?v=RfaQ7XerxUY",
+        "views": 121676,
+        "upload_date": null,
+        "rank": 1,
+        "source": "youtube",
+        "score": 121.676,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2027-01-01T00:28:09Z"
+      },
+      {
+        "title": "India Vs Zimbabwe 1st Odi Match Full Highlights | Ind vs Zim 1st Odi Match Full Highlights 2026",
+        "url": "https://www.youtube.com/watch?v=vOQubLlkUjI",
+        "views": 94441,
+        "upload_date": null,
+        "rank": 6,
+        "source": "youtube",
+        "score": 94.441,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2027-01-01T00:28:09Z"
       }
     ],
     "uploaded": [],
     "latest": [
       {
-        "title": "Final match highlights: Tendulkar has rated his match winning innings in the final match",
-        "url": "https://www.youtube.com/watch?v=A98J0-C_IpQ",
-        "views": 37467265,
+        "title": "IPL 2026 ROAST! (WORST IPL EVER?)",
+        "url": "https://www.youtube.com/watch?v=B-ChqgEzvLU",
+        "views": 926935,
         "upload_date": null,
-        "rank": 8,
+        "rank": 3,
         "source": "youtube",
-        "score": 37467.265,
+        "score": 926.935,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-31T12:30:40Z"
+        "fetched_at": "2027-01-01T00:28:09Z"
       },
       {
-        "title": "Pakistan Champions vs India Champions 🔥 Full Match Highlights | WCL 2026 #PAKvsIND #Cricket",
-        "url": "https://www.youtube.com/watch?v=3trcEnxmu6Q",
-        "views": 5561515,
+        "title": "🔴AAJ KA AGENDA: BEST TEST XI OF 2026, Will there be even one INDIAN in the BEST XI this year?",
+        "url": "https://www.youtube.com/watch?v=gW1Sh6SlvRY",
+        "views": 198241,
         "upload_date": null,
-        "rank": 5,
+        "rank": 9,
         "source": "youtube",
-        "score": 5561.515,
+        "score": 198.241,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-31T12:30:40Z"
+        "fetched_at": "2027-01-01T00:28:09Z"
       },
       {
-        "title": "India vs Sri Lanka 3rd T20 Highlights | IND vs SL 2026",
-        "url": "https://www.youtube.com/watch?v=69QdbCvF-Zw",
-        "views": 1312869,
+        "title": "Pak Media Crying on Babar Azam 7(33) Out in Domestic | Basit Ali Reaction on Babar Azam Failure",
+        "url": "https://www.youtube.com/watch?v=2rIEUs6SsDA",
+        "views": 141219,
+        "upload_date": null,
+        "rank": 3,
+        "source": "youtube",
+        "score": 141.219,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2027-01-01T00:28:09Z"
+      },
+      {
+        "title": "Exclusive: Shami says he has no regret and he’s not angry with anyone over India snub",
+        "url": "https://www.youtube.com/watch?v=RfaQ7XerxUY",
+        "views": 121676,
         "upload_date": null,
         "rank": 1,
         "source": "youtube",
-        "score": 1312.869,
+        "score": 121.676,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-31T12:30:40Z"
+        "fetched_at": "2027-01-01T00:28:09Z"
       },
       {
-        "title": "Memorable walkout at the G as players selfie with fans! | Australia v NZ Post-Game T3 Day 5",
-        "url": "https://www.youtube.com/watch?v=DZMYCK1dp6Y",
-        "views": 565452,
+        "title": "India Vs Zimbabwe 1st Odi Match Full Highlights | Ind vs Zim 1st Odi Match Full Highlights 2026",
+        "url": "https://www.youtube.com/watch?v=vOQubLlkUjI",
+        "views": 94441,
         "upload_date": null,
-        "rank": 5,
+        "rank": 6,
         "source": "youtube",
-        "score": 565.452,
+        "score": 94.441,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-31T12:30:40Z"
-      },
-      {
-        "title": "KKR's Biggest Strength and Weakness: IPL 2027 Edition 🔥",
-        "url": "https://www.youtube.com/watch?v=B5yauGSi4rQ",
-        "views": 306686,
-        "upload_date": null,
-        "rank": 5,
-        "source": "youtube",
-        "score": 306.686,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-31T12:30:40Z"
+        "fetched_at": "2027-01-01T00:28:09Z"
       }
     ],
-    "updated_at": "2026-12-31T12:30:40Z",
+    "updated_at": "2027-01-01T00:28:09Z",
     "source_counts": {
       "youtube": 40
     },
@@ -2310,7 +2310,8 @@
       "https://www.youtube.com/watch?v=GMCELWRTmaA",
       "https://www.youtube.com/watch?v=B4W8nSqHJO4",
       "https://www.youtube.com/watch?v=kaGO8y6jKjM",
-      "https://www.youtube.com/watch?v=qTktg0spW10"
+      "https://www.youtube.com/watch?v=qTktg0spW10",
+      "https://www.youtube.com/watch?v=CO8KCFxXT3k"
     ]
   },
   "tech-review-bot": {
