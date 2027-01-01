@@ -2,61 +2,6 @@
   "sg-news-automation": {
     "suggested": [
       {
-        "title": "IPL Auction Review: Who is the real winner? #aakashvani",
-        "url": "https://www.youtube.com/watch?v=WAlv3fC6Lkg",
-        "views": 718792,
-        "upload_date": null,
-        "rank": 9,
-        "source": "youtube",
-        "score": 718.792,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-19T12:28:10Z"
-      },
-      {
-        "title": "IPL 2027 Auction | Why Karun Nair, Mayank Agarwal & Umran Malik Went Unsold, Joon Got 19.75 Cr?",
-        "url": "https://www.youtube.com/watch?v=5_qZEuOUf2Y",
-        "views": 587674,
-        "upload_date": null,
-        "rank": 4,
-        "source": "youtube",
-        "score": 587.674,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-19T12:28:10Z"
-      },
-      {
-        "title": "Cricbuzz Live: How did the 10 teams fare? Who got the best deals? | IPL 2027 Auction Special review",
-        "url": "https://www.youtube.com/watch?v=W-_zjOBbrBw",
-        "views": 440913,
-        "upload_date": null,
-        "rank": 0,
-        "source": "youtube",
-        "score": 440.913,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-19T12:28:10Z"
-      },
-      {
-        "title": "SRH’s IPL Auction Review: Were Hope & Hetmyer steal deals?",
-        "url": "https://www.youtube.com/watch?v=jS5QiQw5PKo",
-        "views": 168847,
-        "upload_date": null,
-        "rank": 5,
-        "source": "youtube",
-        "score": 168.847,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-19T12:28:10Z"
-      },
-      {
-        "title": "Rohit Sharma Creates History | 5 World Record Century | IND Vs SL 2nd ODI| रोहित ने गंभीर को चिढ़ाया",
-        "url": "https://www.youtube.com/watch?v=L5qICDjASas",
-        "views": 167085,
-        "upload_date": null,
-        "rank": 5,
-        "source": "youtube",
-        "score": 167.085,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-19T12:28:10Z"
-      },
-      {
         "title": "Australia v New Zealand 2026-27 | Second Test | Day Three Highlights",
         "url": "https://www.youtube.com/watch?v=Z0YNlAjEGuM",
         "views": 1231697,
@@ -2200,67 +2145,122 @@
         "score": 94.441,
         "score_type": "views_or_search_rank_heuristic",
         "fetched_at": "2027-01-01T00:28:09Z"
+      },
+      {
+        "title": "🔴 Live: IND W vs SA W, 3rd T20I Live Cricket Today, 2026 Series, Live Match Commentary, 1st Inn",
+        "url": "https://www.youtube.com/watch?v=jWwoRuzf-U8",
+        "views": 286002,
+        "upload_date": null,
+        "rank": 9,
+        "source": "youtube",
+        "score": 286.002,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2027-01-01T04:29:29Z"
+      },
+      {
+        "title": "India vs Zimbabwe T20 Full Match Highlights 2026 | India vs Zimbabwe Highlights",
+        "url": "https://www.youtube.com/watch?v=o8-KVEl4IJU",
+        "views": 121371,
+        "upload_date": null,
+        "rank": 2,
+        "source": "youtube",
+        "score": 121.371,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2027-01-01T04:29:29Z"
+      },
+      {
+        "title": "Full Match Highlights | KRL vs PTV | President's Cup One-Day 2026–27 | MZY1T",
+        "url": "https://www.youtube.com/watch?v=0Ooj_h0Oy6A",
+        "views": 77752,
+        "upload_date": null,
+        "rank": 8,
+        "source": "youtube",
+        "score": 77.752,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2027-01-01T04:29:29Z"
+      },
+      {
+        "title": "6.6.6.6.6.6.6 और 4 चौके..एक ओवर में 66 रन का रिकॉर्ड| NAMHEY MITTAL| HPCA| VAIBHAV SOORYAVANSHI",
+        "url": "https://www.youtube.com/watch?v=ADwGI9vw2lo",
+        "views": 48373,
+        "upload_date": null,
+        "rank": 0,
+        "source": "youtube",
+        "score": 48.373,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2027-01-01T04:29:29Z"
+      },
+      {
+        "title": "IPL vs PSL: Who Is The Real No. 1 In The Money War?",
+        "url": "https://www.youtube.com/watch?v=TjEQoxpAweA",
+        "views": 40974,
+        "upload_date": null,
+        "rank": 1,
+        "source": "youtube",
+        "score": 40.974,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2027-01-01T04:29:29Z"
       }
     ],
     "uploaded": [],
     "latest": [
       {
-        "title": "IPL 2026 ROAST! (WORST IPL EVER?)",
-        "url": "https://www.youtube.com/watch?v=B-ChqgEzvLU",
-        "views": 926935,
-        "upload_date": null,
-        "rank": 3,
-        "source": "youtube",
-        "score": 926.935,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2027-01-01T00:28:09Z"
-      },
-      {
-        "title": "🔴AAJ KA AGENDA: BEST TEST XI OF 2026, Will there be even one INDIAN in the BEST XI this year?",
-        "url": "https://www.youtube.com/watch?v=gW1Sh6SlvRY",
-        "views": 198241,
+        "title": "🔴 Live: IND W vs SA W, 3rd T20I Live Cricket Today, 2026 Series, Live Match Commentary, 1st Inn",
+        "url": "https://www.youtube.com/watch?v=jWwoRuzf-U8",
+        "views": 286002,
         "upload_date": null,
         "rank": 9,
         "source": "youtube",
-        "score": 198.241,
+        "score": 286.002,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2027-01-01T00:28:09Z"
+        "fetched_at": "2027-01-01T04:29:29Z"
       },
       {
-        "title": "Pak Media Crying on Babar Azam 7(33) Out in Domestic | Basit Ali Reaction on Babar Azam Failure",
-        "url": "https://www.youtube.com/watch?v=2rIEUs6SsDA",
-        "views": 141219,
+        "title": "India vs Zimbabwe T20 Full Match Highlights 2026 | India vs Zimbabwe Highlights",
+        "url": "https://www.youtube.com/watch?v=o8-KVEl4IJU",
+        "views": 121371,
         "upload_date": null,
-        "rank": 3,
+        "rank": 2,
         "source": "youtube",
-        "score": 141.219,
+        "score": 121.371,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2027-01-01T00:28:09Z"
+        "fetched_at": "2027-01-01T04:29:29Z"
       },
       {
-        "title": "Exclusive: Shami says he has no regret and he’s not angry with anyone over India snub",
-        "url": "https://www.youtube.com/watch?v=RfaQ7XerxUY",
-        "views": 121676,
+        "title": "Full Match Highlights | KRL vs PTV | President's Cup One-Day 2026–27 | MZY1T",
+        "url": "https://www.youtube.com/watch?v=0Ooj_h0Oy6A",
+        "views": 77752,
+        "upload_date": null,
+        "rank": 8,
+        "source": "youtube",
+        "score": 77.752,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2027-01-01T04:29:29Z"
+      },
+      {
+        "title": "6.6.6.6.6.6.6 और 4 चौके..एक ओवर में 66 रन का रिकॉर्ड| NAMHEY MITTAL| HPCA| VAIBHAV SOORYAVANSHI",
+        "url": "https://www.youtube.com/watch?v=ADwGI9vw2lo",
+        "views": 48373,
+        "upload_date": null,
+        "rank": 0,
+        "source": "youtube",
+        "score": 48.373,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2027-01-01T04:29:29Z"
+      },
+      {
+        "title": "IPL vs PSL: Who Is The Real No. 1 In The Money War?",
+        "url": "https://www.youtube.com/watch?v=TjEQoxpAweA",
+        "views": 40974,
         "upload_date": null,
         "rank": 1,
         "source": "youtube",
-        "score": 121.676,
+        "score": 40.974,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2027-01-01T00:28:09Z"
-      },
-      {
-        "title": "India Vs Zimbabwe 1st Odi Match Full Highlights | Ind vs Zim 1st Odi Match Full Highlights 2026",
-        "url": "https://www.youtube.com/watch?v=vOQubLlkUjI",
-        "views": 94441,
-        "upload_date": null,
-        "rank": 6,
-        "source": "youtube",
-        "score": 94.441,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2027-01-01T00:28:09Z"
+        "fetched_at": "2027-01-01T04:29:29Z"
       }
     ],
-    "updated_at": "2027-01-01T00:28:09Z",
+    "updated_at": "2027-01-01T04:29:29Z",
     "source_counts": {
       "youtube": 40
     },
@@ -2311,7 +2311,8 @@
       "https://www.youtube.com/watch?v=B4W8nSqHJO4",
       "https://www.youtube.com/watch?v=kaGO8y6jKjM",
       "https://www.youtube.com/watch?v=qTktg0spW10",
-      "https://www.youtube.com/watch?v=CO8KCFxXT3k"
+      "https://www.youtube.com/watch?v=CO8KCFxXT3k",
+      "https://www.youtube.com/watch?v=ZuO5XWRseOE"
     ]
   },
   "tech-review-bot": {
