@@ -2,61 +2,6 @@
   "sg-news-automation": {
     "suggested": [
       {
-        "title": "Australia v New Zealand 2026-27 | Second Test | Day Four Highlights",
-        "url": "https://www.youtube.com/watch?v=EOHYv8j8suU",
-        "views": 1694011,
-        "upload_date": null,
-        "rank": 2,
-        "source": "youtube",
-        "score": 1694.011,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-21T00:28:14Z"
-      },
-      {
-        "title": "Perth Scorchers v Hobart Hurricanes | Match 7 Highlights | #BBL16",
-        "url": "https://www.youtube.com/watch?v=sP2XkHfWQ1c",
-        "views": 888357,
-        "upload_date": null,
-        "rank": 6,
-        "source": "youtube",
-        "score": 888.357,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-21T00:28:14Z"
-      },
-      {
-        "title": "'No Such Thing as Retirement!' 🤯 IPL responds to Marsh BOMBSHELL 🇮🇳 🇵🇰 | Big Break | Fox cricket",
-        "url": "https://www.youtube.com/watch?v=n8ssdstOQyY",
-        "views": 367335,
-        "upload_date": null,
-        "rank": 1,
-        "source": "youtube",
-        "score": 367.335,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-21T00:28:14Z"
-      },
-      {
-        "title": "Mohammed Azharuddin slams Gambhir, picks Sachin over Sooryavanshi  | Sports Today",
-        "url": "https://www.youtube.com/watch?v=Ya2lXqnLldU",
-        "views": 304898,
-        "upload_date": null,
-        "rank": 2,
-        "source": "youtube",
-        "score": 304.898,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-21T00:28:14Z"
-      },
-      {
-        "title": "IND vs SL 3rd ODI Highlight: Shubman Gill ने बनाया World Record, Sri Lanka के खिलाफ टूटे ये रिकॉर्ड",
-        "url": "https://www.youtube.com/watch?v=UNw1FcYuarE",
-        "views": 141147,
-        "upload_date": null,
-        "rank": 9,
-        "source": "youtube",
-        "score": 141.147,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-21T00:28:14Z"
-      },
-      {
         "title": "Sydney Thunder v Adelaide Strikers | Match 3 Highlights | #BBL16",
         "url": "https://www.youtube.com/watch?v=F8Vvi5tmmiY",
         "views": 4000178,
@@ -2200,67 +2145,122 @@
         "score": 62.087,
         "score_type": "views_or_search_rank_heuristic",
         "fetched_at": "2027-01-02T02:04:17Z"
+      },
+      {
+        "title": "Yuvraj Takes India To Thrilling Win In The Final | India Prevailed, Sneaking Massive Victory",
+        "url": "https://www.youtube.com/watch?v=ZuPsqJ3FUhM",
+        "views": 185440,
+        "upload_date": null,
+        "rank": 6,
+        "source": "youtube",
+        "score": 185.44,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2027-01-02T12:28:10Z"
+      },
+      {
+        "title": "India vs Zimbabwe 1st ODI Highlights | IND vs ZIM | Today Cricket Highlight | Vaibhav | Rohit | Iyer",
+        "url": "https://www.youtube.com/watch?v=stH5oS54RZQ",
+        "views": 162668,
+        "upload_date": null,
+        "rank": 4,
+        "source": "youtube",
+        "score": 162.668,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2027-01-02T12:28:10Z"
+      },
+      {
+        "title": "Can England regroup and claim a win at Newlands? | Sky Sports Cricket Podcast",
+        "url": "https://www.youtube.com/watch?v=qP3Pk28iIZ8",
+        "views": 110991,
+        "upload_date": null,
+        "rank": 0,
+        "source": "youtube",
+        "score": 110.991,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2027-01-02T12:28:10Z"
+      },
+      {
+        "title": "India Vs Zimbabwe 1st Odi Match Full Highlights | IND VS ZIM",
+        "url": "https://www.youtube.com/watch?v=_JRxpzOcGD8",
+        "views": 95985,
+        "upload_date": null,
+        "rank": 4,
+        "source": "youtube",
+        "score": 95.985,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2027-01-02T12:28:10Z"
+      },
+      {
+        "title": "IND Vs ZIM ODI का 'New Time'? FREE में कहां देखें? किस चैनल पर Live Streaming? Star | Sony | HotStar",
+        "url": "https://www.youtube.com/watch?v=Mv4TNwc8H9c",
+        "views": 88044,
+        "upload_date": null,
+        "rank": 8,
+        "source": "youtube",
+        "score": 88.044,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2027-01-02T12:28:10Z"
       }
     ],
     "uploaded": [],
     "latest": [
       {
-        "title": "Saim Ayub 264* Historic Record! | PCB Angry With Haris Rauf? | Pakistan Cricket News | PSL 2027 |",
-        "url": "https://www.youtube.com/watch?v=D91zRiBucHk",
-        "views": 185722,
+        "title": "Yuvraj Takes India To Thrilling Win In The Final | India Prevailed, Sneaking Massive Victory",
+        "url": "https://www.youtube.com/watch?v=ZuPsqJ3FUhM",
+        "views": 185440,
         "upload_date": null,
-        "rank": 5,
+        "rank": 6,
         "source": "youtube",
-        "score": 185.722,
+        "score": 185.44,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2027-01-02T02:04:17Z"
+        "fetched_at": "2027-01-02T12:28:10Z"
       },
       {
-        "title": "IPL 2026 News : RCB & RR Venue Update! | Dhoni at 3 for CSK 🤯 | IPL 2026 Schedule | Cric Point",
-        "url": "https://www.youtube.com/watch?v=DWkhpu0VnYg",
-        "views": 130865,
+        "title": "India vs Zimbabwe 1st ODI Highlights | IND vs ZIM | Today Cricket Highlight | Vaibhav | Rohit | Iyer",
+        "url": "https://www.youtube.com/watch?v=stH5oS54RZQ",
+        "views": 162668,
+        "upload_date": null,
+        "rank": 4,
+        "source": "youtube",
+        "score": 162.668,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2027-01-02T12:28:10Z"
+      },
+      {
+        "title": "Can England regroup and claim a win at Newlands? | Sky Sports Cricket Podcast",
+        "url": "https://www.youtube.com/watch?v=qP3Pk28iIZ8",
+        "views": 110991,
         "upload_date": null,
         "rank": 0,
         "source": "youtube",
-        "score": 130.865,
+        "score": 110.991,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2027-01-02T02:04:17Z"
+        "fetched_at": "2027-01-02T12:28:10Z"
       },
       {
-        "title": "181 Chased Down! 🔥 | England Women vs India 3rd T20I Full Match",
-        "url": "https://www.youtube.com/watch?v=TgiQtPD2xJE",
-        "views": 87918,
+        "title": "India Vs Zimbabwe 1st Odi Match Full Highlights | IND VS ZIM",
+        "url": "https://www.youtube.com/watch?v=_JRxpzOcGD8",
+        "views": 95985,
         "upload_date": null,
-        "rank": 7,
+        "rank": 4,
         "source": "youtube",
-        "score": 87.918,
+        "score": 95.985,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2027-01-02T02:04:17Z"
+        "fetched_at": "2027-01-02T12:28:10Z"
       },
       {
-        "title": "Mitchell Starc Steve Smith Retirement : IND vs AUS सीरीज में नहीं खेलेंगे, जानिए सच्चाई? BGT | Test",
-        "url": "https://www.youtube.com/watch?v=Oz5p4KT2huk",
-        "views": 73119,
+        "title": "IND Vs ZIM ODI का 'New Time'? FREE में कहां देखें? किस चैनल पर Live Streaming? Star | Sony | HotStar",
+        "url": "https://www.youtube.com/watch?v=Mv4TNwc8H9c",
+        "views": 88044,
         "upload_date": null,
-        "rank": 3,
+        "rank": 8,
         "source": "youtube",
-        "score": 73.119,
+        "score": 88.044,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2027-01-02T02:04:17Z"
-      },
-      {
-        "title": "IPL 2027 : 😲 WORST team in IPL 2027 CSK? | Will Bumrah play all BGT matches? | IPL News Tamil",
-        "url": "https://www.youtube.com/watch?v=0P5lXyeTQeI",
-        "views": 62087,
-        "upload_date": null,
-        "rank": 9,
-        "source": "youtube",
-        "score": 62.087,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2027-01-02T02:04:17Z"
+        "fetched_at": "2027-01-02T12:28:10Z"
       }
     ],
-    "updated_at": "2027-01-02T02:04:17Z",
+    "updated_at": "2027-01-02T12:28:10Z",
     "source_counts": {
       "youtube": 40
     },
@@ -2313,7 +2313,8 @@
       "https://www.youtube.com/watch?v=qTktg0spW10",
       "https://www.youtube.com/watch?v=CO8KCFxXT3k",
       "https://www.youtube.com/watch?v=ZuO5XWRseOE",
-      "https://www.youtube.com/watch?v=2HOV_XePj3Y"
+      "https://www.youtube.com/watch?v=2HOV_XePj3Y",
+      "https://www.youtube.com/watch?v=wdp4KTb3CYw"
     ]
   },
   "tech-review-bot": {
