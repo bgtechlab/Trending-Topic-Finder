@@ -2,61 +2,6 @@
   "sg-news-automation": {
     "suggested": [
       {
-        "title": "🔴IND VS SL: DOMINATING CENTURIES FROM KING KOHLI AND PRINCE GILL, INDIA CLINCHES SERIES IN STYLE",
-        "url": "https://www.youtube.com/watch?v=BNE_q0g2pts",
-        "views": 466716,
-        "upload_date": null,
-        "rank": 2,
-        "source": "youtube",
-        "score": 466.716,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-20T03:21:46Z"
-      },
-      {
-        "title": "Virat Kohli ने Century क्यों नहीं की Celebrate ? Gambhir | BCCI | IND Vs Lanka ODI Highlights |",
-        "url": "https://www.youtube.com/watch?v=I0nUJcE3BeI",
-        "views": 192323,
-        "upload_date": null,
-        "rank": 1,
-        "source": "youtube",
-        "score": 192.323,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-20T03:21:46Z"
-      },
-      {
-        "title": "Siddharth Joon most expensive uncapped player in IPL history | 19,75 crore | LSG | IPL Auction",
-        "url": "https://www.youtube.com/watch?v=WCSW2C1rwRA",
-        "views": 149756,
-        "upload_date": null,
-        "rank": 4,
-        "source": "youtube",
-        "score": 149.756,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-20T03:21:46Z"
-      },
-      {
-        "title": "IPL 2026 News : RCB & RR Venue Update! | Dhoni at 3 for CSK 🤯 | IPL 2026 Schedule | Cric Point",
-        "url": "https://www.youtube.com/watch?v=DWkhpu0VnYg",
-        "views": 130836,
-        "upload_date": null,
-        "rank": 0,
-        "source": "youtube",
-        "score": 130.836,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-20T03:21:46Z"
-      },
-      {
-        "title": "Pak media crying BCCI Lifetime Ban leaving ipl for psl | jansen & marsh ban for ipl | PL vs PSL War",
-        "url": "https://www.youtube.com/watch?v=ErycM7IxKgQ",
-        "views": 119769,
-        "upload_date": null,
-        "rank": 6,
-        "source": "youtube",
-        "score": 119.769,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-20T03:21:46Z"
-      },
-      {
         "title": "Australia v New Zealand 2026-27 | Second Test | Day One Highlights",
         "url": "https://www.youtube.com/watch?v=6T-bP3J_Z0M",
         "views": 2802816,
@@ -2200,67 +2145,122 @@
         "score": 50.038,
         "score_type": "views_or_search_rank_heuristic",
         "fetched_at": "2027-01-01T13:43:13Z"
+      },
+      {
+        "title": "Adelaide Strikers v Melbourne Stars | Match 18 Highlights | #BBL16",
+        "url": "https://www.youtube.com/watch?v=vV9BMqdC0SE",
+        "views": 2451454,
+        "upload_date": null,
+        "rank": 7,
+        "source": "youtube",
+        "score": 2451.454,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2027-01-02T00:28:14Z"
+      },
+      {
+        "title": "Melbourne Renegades v Sydney Sixers | Match 19 Highlights | #BBL16",
+        "url": "https://www.youtube.com/watch?v=81omLeON1Hg",
+        "views": 959745,
+        "upload_date": null,
+        "rank": 1,
+        "source": "youtube",
+        "score": 959.745,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2027-01-02T00:28:14Z"
+      },
+      {
+        "title": "Brisbane Heat v Hobart Hurricanes | Match 20 Highlights | #BBL16",
+        "url": "https://www.youtube.com/watch?v=UdjWwTpKktE",
+        "views": 632128,
+        "upload_date": null,
+        "rank": 3,
+        "source": "youtube",
+        "score": 632.128,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2027-01-02T00:28:14Z"
+      },
+      {
+        "title": "Congress-SP Seat Sharing LIVE:  कांग्रेस ने ‘ठुकराया’ सपा का ऑफर? भड़केराहुल...सभी हैरान",
+        "url": "https://www.youtube.com/watch?v=H1L5Co-oaps",
+        "views": 330627,
+        "upload_date": null,
+        "rank": 8,
+        "source": "youtube",
+        "score": 330.627,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2027-01-02T00:28:14Z"
+      },
+      {
+        "title": "2027 में क्या क्या बवाल करने वाली है Team India? | Happy New Year | @RJRaunac​",
+        "url": "https://www.youtube.com/watch?v=4Nvk36tht6Q",
+        "views": 291093,
+        "upload_date": null,
+        "rank": 9,
+        "source": "youtube",
+        "score": 291.093,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2027-01-02T00:28:14Z"
       }
     ],
     "uploaded": [],
     "latest": [
       {
-        "title": "INDIA VS WESTINDIES CHAMPIONS TROPHY 2013 HIGHLIGHTS",
-        "url": "https://www.youtube.com/watch?v=Npl82Y-rufM",
-        "views": 790977,
+        "title": "Adelaide Strikers v Melbourne Stars | Match 18 Highlights | #BBL16",
+        "url": "https://www.youtube.com/watch?v=vV9BMqdC0SE",
+        "views": 2451454,
         "upload_date": null,
-        "rank": 3,
+        "rank": 7,
         "source": "youtube",
-        "score": 790.977,
+        "score": 2451.454,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2027-01-01T13:43:13Z"
+        "fetched_at": "2027-01-02T00:28:14Z"
       },
       {
-        "title": "SRH NAILED THE IPL AUCTION! 🔥 How Did They Get EVERYTHING RIGHT? #aakashvani",
-        "url": "https://www.youtube.com/watch?v=lvZVwUPfnB0",
-        "views": 261819,
+        "title": "Melbourne Renegades v Sydney Sixers | Match 19 Highlights | #BBL16",
+        "url": "https://www.youtube.com/watch?v=81omLeON1Hg",
+        "views": 959745,
         "upload_date": null,
         "rank": 1,
         "source": "youtube",
-        "score": 261.819,
+        "score": 959.745,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2027-01-01T13:43:13Z"
+        "fetched_at": "2027-01-02T00:28:14Z"
       },
       {
-        "title": "Melbourne Renegades vs Sydney Sixers BBL Match 19 Highlights 2027 | Big Bash League 2027",
-        "url": "https://www.youtube.com/watch?v=jF7K5TsIArc",
-        "views": 149739,
+        "title": "Brisbane Heat v Hobart Hurricanes | Match 20 Highlights | #BBL16",
+        "url": "https://www.youtube.com/watch?v=UdjWwTpKktE",
+        "views": 632128,
         "upload_date": null,
-        "rank": 2,
+        "rank": 3,
         "source": "youtube",
-        "score": 149.739,
+        "score": 632.128,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2027-01-01T13:43:13Z"
+        "fetched_at": "2027-01-02T00:28:14Z"
       },
       {
-        "title": "🔴GC CONNECT : CSK's BIGGEST BLUNDER BEFORE IPL AUCTION, ELLIS, KHALEEL TRADED, SRH IN PARTY MODE",
-        "url": "https://www.youtube.com/watch?v=vCT0MrHhrQc",
-        "views": 114069,
+        "title": "Congress-SP Seat Sharing LIVE:  कांग्रेस ने ‘ठुकराया’ सपा का ऑफर? भड़केराहुल...सभी हैरान",
+        "url": "https://www.youtube.com/watch?v=H1L5Co-oaps",
+        "views": 330627,
         "upload_date": null,
-        "rank": 5,
+        "rank": 8,
         "source": "youtube",
-        "score": 114.069,
+        "score": 330.627,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2027-01-01T13:43:13Z"
+        "fetched_at": "2027-01-02T00:28:14Z"
       },
       {
-        "title": "UAE Rejects Pakistan and PSL, Kicks Them Out of the Country! | IPL Vs PSL | India Vs Pakistan",
-        "url": "https://www.youtube.com/watch?v=6UPcv0jvJRY",
-        "views": 50038,
+        "title": "2027 में क्या क्या बवाल करने वाली है Team India? | Happy New Year | @RJRaunac​",
+        "url": "https://www.youtube.com/watch?v=4Nvk36tht6Q",
+        "views": 291093,
         "upload_date": null,
-        "rank": 0,
+        "rank": 9,
         "source": "youtube",
-        "score": 50.038,
+        "score": 291.093,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2027-01-01T13:43:13Z"
+        "fetched_at": "2027-01-02T00:28:14Z"
       }
     ],
-    "updated_at": "2027-01-01T13:43:13Z",
+    "updated_at": "2027-01-02T00:28:14Z",
     "source_counts": {
       "youtube": 40
     },
