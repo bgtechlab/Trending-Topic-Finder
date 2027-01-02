@@ -2,61 +2,6 @@
   "sg-news-automation": {
     "suggested": [
       {
-        "title": "Australia v New Zealand 2026-27 | Second Test | Day One Highlights",
-        "url": "https://www.youtube.com/watch?v=6T-bP3J_Z0M",
-        "views": 2802816,
-        "upload_date": null,
-        "rank": 3,
-        "source": "youtube",
-        "score": 2802.816,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-20T12:28:09Z"
-      },
-      {
-        "title": "IS THE IPL IN DANGER? Why Marsh, Fraser-McGurk, and Kusal Mendis are prioritizing the PSL! #IPL2027",
-        "url": "https://www.youtube.com/watch?v=OFsLp4TQVX0",
-        "views": 2086414,
-        "upload_date": null,
-        "rank": 8,
-        "source": "youtube",
-        "score": 2086.414,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-20T12:28:09Z"
-      },
-      {
-        "title": "Harsha Bhogle breaks down the economics of PSL poaching IPL foreign players",
-        "url": "https://www.youtube.com/watch?v=46_G3-UP0hI",
-        "views": 559914,
-        "upload_date": null,
-        "rank": 3,
-        "source": "youtube",
-        "score": 559.914,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-20T12:28:09Z"
-      },
-      {
-        "title": "IPL 2027: My Strongest Playing XIs for All 10 IPL Teams | Team-Wise Analysis | IPL Auction",
-        "url": "https://www.youtube.com/watch?v=3k439hXW6iU",
-        "views": 532967,
-        "upload_date": null,
-        "rank": 6,
-        "source": "youtube",
-        "score": 532.967,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-20T12:28:09Z"
-      },
-      {
-        "title": "All Sold Players Reaction After IPL 2027 Auction | Reaction of All Sold Players Today Auction",
-        "url": "https://www.youtube.com/watch?v=RYNW372Ugcg",
-        "views": 373483,
-        "upload_date": null,
-        "rank": 7,
-        "source": "youtube",
-        "score": 373.483,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2026-12-20T12:28:09Z"
-      },
-      {
         "title": "Australia v New Zealand 2026-27 | Second Test | Day Four Highlights",
         "url": "https://www.youtube.com/watch?v=EOHYv8j8suU",
         "views": 1694011,
@@ -2200,67 +2145,122 @@
         "score": 291.093,
         "score_type": "views_or_search_rank_heuristic",
         "fetched_at": "2027-01-02T00:28:14Z"
+      },
+      {
+        "title": "Saim Ayub 264* Historic Record! | PCB Angry With Haris Rauf? | Pakistan Cricket News | PSL 2027 |",
+        "url": "https://www.youtube.com/watch?v=D91zRiBucHk",
+        "views": 185722,
+        "upload_date": null,
+        "rank": 5,
+        "source": "youtube",
+        "score": 185.722,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2027-01-02T02:04:17Z"
+      },
+      {
+        "title": "IPL 2026 News : RCB & RR Venue Update! | Dhoni at 3 for CSK 🤯 | IPL 2026 Schedule | Cric Point",
+        "url": "https://www.youtube.com/watch?v=DWkhpu0VnYg",
+        "views": 130865,
+        "upload_date": null,
+        "rank": 0,
+        "source": "youtube",
+        "score": 130.865,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2027-01-02T02:04:17Z"
+      },
+      {
+        "title": "181 Chased Down! 🔥 | England Women vs India 3rd T20I Full Match",
+        "url": "https://www.youtube.com/watch?v=TgiQtPD2xJE",
+        "views": 87918,
+        "upload_date": null,
+        "rank": 7,
+        "source": "youtube",
+        "score": 87.918,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2027-01-02T02:04:17Z"
+      },
+      {
+        "title": "Mitchell Starc Steve Smith Retirement : IND vs AUS सीरीज में नहीं खेलेंगे, जानिए सच्चाई? BGT | Test",
+        "url": "https://www.youtube.com/watch?v=Oz5p4KT2huk",
+        "views": 73119,
+        "upload_date": null,
+        "rank": 3,
+        "source": "youtube",
+        "score": 73.119,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2027-01-02T02:04:17Z"
+      },
+      {
+        "title": "IPL 2027 : 😲 WORST team in IPL 2027 CSK? | Will Bumrah play all BGT matches? | IPL News Tamil",
+        "url": "https://www.youtube.com/watch?v=0P5lXyeTQeI",
+        "views": 62087,
+        "upload_date": null,
+        "rank": 9,
+        "source": "youtube",
+        "score": 62.087,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2027-01-02T02:04:17Z"
       }
     ],
     "uploaded": [],
     "latest": [
       {
-        "title": "Adelaide Strikers v Melbourne Stars | Match 18 Highlights | #BBL16",
-        "url": "https://www.youtube.com/watch?v=vV9BMqdC0SE",
-        "views": 2451454,
+        "title": "Saim Ayub 264* Historic Record! | PCB Angry With Haris Rauf? | Pakistan Cricket News | PSL 2027 |",
+        "url": "https://www.youtube.com/watch?v=D91zRiBucHk",
+        "views": 185722,
+        "upload_date": null,
+        "rank": 5,
+        "source": "youtube",
+        "score": 185.722,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2027-01-02T02:04:17Z"
+      },
+      {
+        "title": "IPL 2026 News : RCB & RR Venue Update! | Dhoni at 3 for CSK 🤯 | IPL 2026 Schedule | Cric Point",
+        "url": "https://www.youtube.com/watch?v=DWkhpu0VnYg",
+        "views": 130865,
+        "upload_date": null,
+        "rank": 0,
+        "source": "youtube",
+        "score": 130.865,
+        "score_type": "views_or_search_rank_heuristic",
+        "fetched_at": "2027-01-02T02:04:17Z"
+      },
+      {
+        "title": "181 Chased Down! 🔥 | England Women vs India 3rd T20I Full Match",
+        "url": "https://www.youtube.com/watch?v=TgiQtPD2xJE",
+        "views": 87918,
         "upload_date": null,
         "rank": 7,
         "source": "youtube",
-        "score": 2451.454,
+        "score": 87.918,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2027-01-02T00:28:14Z"
+        "fetched_at": "2027-01-02T02:04:17Z"
       },
       {
-        "title": "Melbourne Renegades v Sydney Sixers | Match 19 Highlights | #BBL16",
-        "url": "https://www.youtube.com/watch?v=81omLeON1Hg",
-        "views": 959745,
-        "upload_date": null,
-        "rank": 1,
-        "source": "youtube",
-        "score": 959.745,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2027-01-02T00:28:14Z"
-      },
-      {
-        "title": "Brisbane Heat v Hobart Hurricanes | Match 20 Highlights | #BBL16",
-        "url": "https://www.youtube.com/watch?v=UdjWwTpKktE",
-        "views": 632128,
+        "title": "Mitchell Starc Steve Smith Retirement : IND vs AUS सीरीज में नहीं खेलेंगे, जानिए सच्चाई? BGT | Test",
+        "url": "https://www.youtube.com/watch?v=Oz5p4KT2huk",
+        "views": 73119,
         "upload_date": null,
         "rank": 3,
         "source": "youtube",
-        "score": 632.128,
+        "score": 73.119,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2027-01-02T00:28:14Z"
+        "fetched_at": "2027-01-02T02:04:17Z"
       },
       {
-        "title": "Congress-SP Seat Sharing LIVE:  कांग्रेस ने ‘ठुकराया’ सपा का ऑफर? भड़केराहुल...सभी हैरान",
-        "url": "https://www.youtube.com/watch?v=H1L5Co-oaps",
-        "views": 330627,
-        "upload_date": null,
-        "rank": 8,
-        "source": "youtube",
-        "score": 330.627,
-        "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2027-01-02T00:28:14Z"
-      },
-      {
-        "title": "2027 में क्या क्या बवाल करने वाली है Team India? | Happy New Year | @RJRaunac​",
-        "url": "https://www.youtube.com/watch?v=4Nvk36tht6Q",
-        "views": 291093,
+        "title": "IPL 2027 : 😲 WORST team in IPL 2027 CSK? | Will Bumrah play all BGT matches? | IPL News Tamil",
+        "url": "https://www.youtube.com/watch?v=0P5lXyeTQeI",
+        "views": 62087,
         "upload_date": null,
         "rank": 9,
         "source": "youtube",
-        "score": 291.093,
+        "score": 62.087,
         "score_type": "views_or_search_rank_heuristic",
-        "fetched_at": "2027-01-02T00:28:14Z"
+        "fetched_at": "2027-01-02T02:04:17Z"
       }
     ],
-    "updated_at": "2027-01-02T00:28:14Z",
+    "updated_at": "2027-01-02T02:04:17Z",
     "source_counts": {
       "youtube": 40
     },
